@@ -75,9 +75,19 @@ DATA.seasons={'겨울':{days:DATA.days}};DATA.season='겨울';
 const SI={'겨울':'❄','봄':'🌸','여름':'☀','가을':'🍂'};
 function seasonOf(d){const m=d.getMonth()+1;const base=[12,1,2].includes(m)?'겨울':[3,4,5].includes(m)?'봄':[6,7,8].includes(m)?'여름':'가을';
  const order={'여름':['여름','봄'],'가을':['가을','겨울'],'봄':['봄'],'겨울':['겨울']}[base];return order.find(s=>DATA.seasons[s])||'겨울'}
-function weekIdx(d){const m=new Date(d);m.setHours(0,0,0,0);m.setDate(m.getDate()-((m.getDay()+6)%7));return Math.round((m-new Date(2026,0,5))/(7*86400000))}
+const SM={'겨울':12,'봄':3,'여름':6,'가을':9};
+function mondayOf(d){const m=new Date(d);m.setHours(12,0,0,0);m.setDate(m.getDate()-((m.getDay()+6)%7));return m}
 function weeksOf(s){return DATA.seasons[s].weeks||[DATA.seasons[s].days]}
-function applySeason(d){const s=seasonOf(d),W=weeksOf(s),n=((weekIdx(d)%W.length)+W.length)%W.length;DATA.days=W[n];DATA.season=s;DATA.weekNo=n+1;DATA.weekCnt=W.length}
+// 주의 계절은 그 주 목요일 기준(ISO 방식). 계절의 첫 목요일이 있는 주가 1주차.
+function applySeason(d){
+ const mon=mondayOf(d),thu=new Date(mon);thu.setDate(thu.getDate()+3);
+ const s=seasonOf(thu),W=weeksOf(s),sm=SM[s];
+ let y=thu.getFullYear();if(s==='겨울'&&thu.getMonth()+1<=2)y--;
+ const first=new Date(y,sm-1,1,12);const ft=new Date(first);ft.setDate(ft.getDate()+((4-first.getDay()+7)%7));
+ const anchor=new Date(ft);anchor.setDate(anchor.getDate()-3);
+ const wk=Math.round((mon-anchor)/(7*86400000));
+ const n=((wk%W.length)+W.length)%W.length;
+ DATA.days=W[n];DATA.season=s;DATA.weekNo=n+1;DATA.weekCnt=W.length}
 function seasonLabel(){return `${SI[DATA.season]} ${DATA.season}`+(DATA.weekCnt>1?` ${DATA.weekNo}주차`:'')}
 function allIng(){const set=new Set();for(const s in DATA.seasons)weeksOf(s).forEach(w=>w.forEach(d=>d.menus.forEach(m=>m.ing.forEach(i=>set.add(i)))));return [...set]}
 let st={tab:'today',weekOff:0,rec:null,date:new Date()};
@@ -114,7 +124,7 @@ function render(){
   top.innerHTML=`<div class="bar">📅 주간 식단 · ${seasonLabel()}<span class="r" onclick="st.weekOff=0;render()">오늘</span></div><div class="pill"><b onclick="st.weekOff--;render()">‹</b>${s.getMonth()+1}월 ${s.getDate()}일 ~ ${e.getMonth()+1}월 ${e.getDate()}일<b onclick="st.weekOff++;render()">›</b></div>`;
   body.innerHTML=DATA.days.map((dd,i)=>{const d=new Date(s);d.setDate(d.getDate()+i);const t=d.getTime()===td.getTime();
    return `<div class="wk ${t?'t':''}" onclick="open_(${i},0)"><div class="d">${dd.day}<br><small>${d.getMonth()+1}/${d.getDate()}</small></div><div class="th">${dd.menus[0].emoji}</div><div class="n">${dd.menus.map(m=>m.name).join('<br>')}</div><span>›</span></div>`}).join('')+
-   `<div class="note">계절 식단은 달이 바뀌면 바뀌고, 2주 순환 계절은 주마다 번갈아 나옵니다. 한 줄을 누르면 첫 번째 메뉴 레시피가 열립니다.</div>`;}
+   `<div class="note">계절은 12·3·6·9월에 바뀌고, 계절의 첫 주는 1주차입니다. 이후 1·2주차가 번갈아 나옵니다. 한 줄을 누르면 첫 번째 메뉴 레시피가 열립니다.</div>`;}
  else if(st.tab==='shop'){
   top.innerHTML=`<div class="bar">🛒 장보기</div><div class="pill" style="justify-content:center;font-size:16px">가격: KAMIS 소매 전국평균 ${DATA.priceDate}</div>`;
   const keys=Object.keys(cart);
