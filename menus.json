@@ -946,6 +946,318 @@
      ]
     }
    ]
+  },
+  "가을": {
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "days": [
+    {
+     "day": "월",
+     "menus": [
+      {
+       "name": "전어구이+무 생채",
+       "ing": [
+        "전어",
+        "무"
+       ],
+       "how": "소금 없이 전어를 굽고 채 썬 무는 식초·참깨로 무치기",
+       "warn": "전어는 충분히 익히기(회 금지), 소금 생략",
+       "emoji": "🍽",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%A0%84%EC%96%B4%EA%B5%AC%EC%9D%B4"
+      },
+      {
+       "name": "느타리 두부 볶음",
+       "ing": [
+        "느타리버섯",
+        "두부",
+        "양파"
+       ],
+       "how": "두부를 부치고 느타리·양파를 볶아 합치기",
+       "warn": "기름 적게, 저염간장 아주 소량",
+       "emoji": "🥘",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8A%90%ED%83%80%EB%A6%AC%EB%B2%84%EC%84%AF%20%EB%91%90%EB%B6%80%20%EB%B3%B6%EC%9D%8C"
+      },
+      {
+       "name": "닭안심 연근 조림",
+       "ing": [
+        "닭안심",
+        "연근",
+        "마늘"
+       ],
+       "how": "삶은 닭안심과 데친 연근을 육수에 약불로 조려 간장 소량",
+       "warn": "연근은 당질 있으니 양 조절, 조림장 절반",
+       "emoji": "🍗",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B0%EA%B7%BC%20%EB%8B%AD%20%EC%A1%B0%EB%A6%BC"
+      }
+     ]
+    },
+    {
+     "day": "화",
+     "menus": [
+      {
+       "name": "고등어 무조림(저염)",
+       "ing": [
+        "고등어",
+        "무",
+        "양파"
+       ],
+       "how": "무를 먼저 조린 뒤 고등어를 얹어 양념 절반으로 조림",
+       "warn": "양념 줄이고 육수로 보완, 국물 남기기",
+       "emoji": "🐟",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EB%AC%B4%EC%A1%B0%EB%A6%BC"
+      },
+      {
+       "name": "늙은호박 달걀찜",
+       "ing": [
+        "늙은호박",
+        "달걀"
+       ],
+       "how": "달걀물을 육수로 풀어 다진 늙은호박을 넣고 중탕으로 찌기",
+       "warn": "호박은 당질이 있어 적당량만, 소금 대신 육수",
+       "emoji": "🥚",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%EC%B0%9C"
+      },
+      {
+       "name": "소고기 느타리 볶음",
+       "ing": [
+        "소고기 우둔",
+        "느타리버섯",
+        "양파"
+       ],
+       "how": "우둔을 먼저 볶고 느타리·양파를 넣어 볶기",
+       "warn": "저염간장 소량, 기름 적게",
+       "emoji": "🥩",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B2%84%EC%84%AF%20%EB%B3%B6%EC%9D%8C"
+      }
+     ]
+    },
+    {
+     "day": "수",
+     "menus": [
+      {
+       "name": "닭 무 맑은탕",
+       "ing": [
+        "닭",
+        "무",
+        "대파"
+       ],
+       "how": "껍질 벗긴 닭과 무를 푹 끓여 기름을 걷어내기",
+       "warn": "기름 걷기, 국물은 절반만",
+       "emoji": "🍗",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%20%EB%AC%B4%20%EB%A7%91%EC%9D%80%ED%83%95"
+      },
+      {
+       "name": "두부 연근 구이",
+       "ing": [
+        "두부",
+        "연근"
+       ],
+       "how": "식초물에 담근 연근과 두부를 올리브유에 굽기",
+       "warn": "소금 대신 후추·들깨",
+       "emoji": "🥘",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B0%EA%B7%BC%20%EB%91%90%EB%B6%80%20%EA%B5%AC%EC%9D%B4"
+      },
+      {
+       "name": "삼치구이+배추 나물",
+       "ing": [
+        "삼치",
+        "배추"
+       ],
+       "how": "소금 없이 삼치를 굽고 배추는 데쳐 참깨 소량으로 무치기",
+       "warn": "양념 최소",
+       "emoji": "🐟",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4"
+      }
+     ]
+    },
+    {
+     "day": "목",
+     "menus": [
+      {
+       "name": "소고기 무국",
+       "ing": [
+        "소고기 우둔",
+        "무",
+        "대파"
+       ],
+       "how": "핏물 뺀 우둔과 무를 끓여 국간장 소량으로 마무리",
+       "warn": "국물 절반만, 건더기 위주",
+       "emoji": "🥩",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%AC%B4%EA%B5%AD"
+      },
+      {
+       "name": "느타리 달걀 볶음",
+       "ing": [
+        "느타리버섯",
+        "달걀",
+        "대파"
+       ],
+       "how": "느타리와 대파를 볶다 달걀을 풀어 익히기",
+       "warn": "달걀은 완전히 익히기, 소금 대신 후추",
+       "emoji": "🥚",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8A%90%ED%83%80%EB%A6%AC%20%EB%8B%AC%EA%B1%80%20%EB%B3%B6%EC%9D%8C"
+      },
+      {
+       "name": "돼지안심 배추 찜",
+       "ing": [
+        "돼지안심",
+        "배추",
+        "마늘"
+       ],
+       "how": "배추 사이에 얇게 썬 안심과 마늘을 끼워 쪄내기",
+       "warn": "지방 적은 부위, 소스 소금 없이",
+       "emoji": "🍽",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B0%B0%EC%B6%94%20%EB%8F%BC%EC%A7%80%EA%B3%A0%EA%B8%B0%20%EC%B0%9C"
+      }
+     ]
+    },
+    {
+     "day": "금",
+     "menus": [
+      {
+       "name": "전어구이+배추 쌈",
+       "ing": [
+        "전어",
+        "배추"
+       ],
+       "how": "소금 없이 전어를 굽고 데친 배추에 싸서 먹기",
+       "warn": "전어는 충분히 익히기, 쌈장 생략",
+       "emoji": "🥬",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%A0%84%EC%96%B4%EA%B5%AC%EC%9D%B4"
+      },
+      {
+       "name": "두부 늙은호박 조림",
+       "ing": [
+        "두부",
+        "늙은호박",
+        "양파"
+       ],
+       "how": "두부·호박·양파를 육수에 약불로 조려 간장 소량",
+       "warn": "조림장 절반, 호박은 적당량",
+       "emoji": "🥘",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8A%99%EC%9D%80%ED%98%B8%EB%B0%95%20%EB%91%90%EB%B6%80%20%EC%A1%B0%EB%A6%BC"
+      },
+      {
+       "name": "닭안심 느타리 볶음",
+       "ing": [
+        "닭안심",
+        "느타리버섯",
+        "마늘"
+       ],
+       "how": "삶아 찢은 닭안심과 느타리를 마늘과 볶기",
+       "warn": "간은 후추·마늘 위주",
+       "emoji": "🍗",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%B2%84%EC%84%AF%20%EB%B3%B6%EC%9D%8C"
+      }
+     ]
+    },
+    {
+     "day": "토",
+     "menus": [
+      {
+       "name": "고등어구이+연근 무침",
+       "ing": [
+        "고등어",
+        "연근",
+        "식초"
+       ],
+       "how": "소금 없이 고등어를 굽고 데친 연근을 식초·참깨로 무치기",
+       "warn": "고등어 소금 생략, 연근 양 조절",
+       "emoji": "🐟",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%EA%B5%AC%EC%9D%B4"
+      },
+      {
+       "name": "배추 두부 된장국",
+       "ing": [
+        "배추",
+        "두부",
+        "저염된장"
+       ],
+       "how": "멸치다시마 육수에 배추를 익히고 저염된장 풀어 두부 넣기",
+       "warn": "된장 양 줄이기, 국물 절반만",
+       "emoji": "🥘",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B0%B0%EC%B6%94%20%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC"
+      },
+      {
+       "name": "소고기 배추 전골(저염)",
+       "ing": [
+        "소고기 우둔",
+        "배추",
+        "느타리버섯"
+       ],
+       "how": "채소를 깔고 우둔을 올려 육수를 자작하게 부어 끓이기",
+       "warn": "국물은 거의 마시지 않기",
+       "emoji": "🥩",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B0%B0%EC%B6%94%20%EC%A0%84%EA%B3%A8"
+      }
+     ]
+    },
+    {
+     "day": "일",
+     "menus": [
+      {
+       "name": "삼치 무 조림(저염)",
+       "ing": [
+        "삼치",
+        "무",
+        "양파"
+       ],
+       "how": "무를 먼저 조린 뒤 삼치를 얹어 양념 절반으로 조림",
+       "warn": "양념 줄이고 육수로 보완, 국물 남기기",
+       "emoji": "🐟",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%20%EB%AC%B4%EC%A1%B0%EB%A6%BC"
+      },
+      {
+       "name": "두부 달걀 채소 부침",
+       "ing": [
+        "두부",
+        "달걀",
+        "당근"
+       ],
+       "how": "으깬 두부·달걀·다진 당근을 반죽해 올리브유에 부치기",
+       "warn": "기름 적게, 소금 대신 후추",
+       "emoji": "🥘",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EB%8B%AC%EA%B1%80%20%EB%B6%80%EC%B9%A8"
+      },
+      {
+       "name": "닭가슴살 고구마 샐러드",
+       "ing": [
+        "닭가슴살",
+        "고구마",
+        "오이"
+       ],
+       "how": "삶은 닭가슴살과 찐 고구마 소량, 오이를 식초·올리브유로 버무리기",
+       "warn": "고구마는 당질이라 작은 조각 한두 개만",
+       "emoji": "🍗",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EA%B3%A0%EA%B5%AC%EB%A7%88%20%EC%83%90%EB%9F%AC%EB%93%9C"
+      }
+     ]
+    }
+   ]
   }
  },
  "emoji": {
@@ -965,6 +1277,11 @@
   "열무": "🥬",
   "콩나물": "🌱",
   "옥수수": "🌽",
-  "민어": "🐟"
+  "민어": "🐟",
+  "전어": "🐟",
+  "연근": "🥔",
+  "늙은호박": "🎃",
+  "느타리버섯": "🍄",
+  "고구마": "🍠"
  }
 }
