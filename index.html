@@ -34,7 +34,8 @@ body{font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;background:#ff
 .tabs div{flex:1;text-align:center;padding:8px 0 10px;font-size:15px;color:#666;cursor:pointer}
 .tabs .on{color:#2f9a3f;font-weight:700;background:#e6f4e8;border-radius:12px;margin:3px}
 .th img{width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block}
-.hero img{border-radius:0}
+.hero img{border-radius:0;height:auto;aspect-ratio:1/1;object-fit:contain}
+.hero:has(img){height:auto}
 .hero{height:130px;background:linear-gradient(#fde9c8,#f6d8a4);font-size:78px}
 .tri{display:flex;background:#fbf1cf;padding:8px;text-align:center;font-size:14px}.tri div{flex:1}.tri b{font-size:17px;display:block}
 h3{font-size:19px;margin:12px 12px 4px;padding:5px 9px;background:#e1f1e3;border-radius:8px;color:#1f6a2c}
