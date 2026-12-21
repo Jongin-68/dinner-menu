@@ -110,7 +110,7 @@ function render(){
   body.innerHTML=`<div class="th hero">${m.emoji}</div>
   <div class="tri"><div>주재료<b>${m.ing.slice(0,2).join('·')}</b></div><div>조리시간<b>${m.minutes?'약 '+m.minutes+'분':'확인 필요'}</b></div><div>난이도<b>${m.level}</b></div></div>
   <h3>🧺 재료 (${m.servings||3}인분)</h3><div class="tx">${m.amts?m.amts.map(x=>`${x[0]} <b>${x[1]}</b>`).join('<br>')+(m.extra&&m.extra.length?'<br><span style="color:#5d6b63">양념·기타: '+m.extra.join(', ')+'</span>':''):links+'<br><span class="need">분량: 확인 필요</span>'}<br><span style="font-size:13px;color:#b4561b">분량·시간은 일반 가정식 기준의 참고용 추정값입니다(준비 시간 포함). 개인 식이 지침이 있으면 그에 따르세요.</span>${m.vnote?`<div class="note" style="margin:8px 0 0">✔ 검증 메모: ${m.vnote}${m.vlink?` <a href="${m.vlink}" target="_blank" rel="noopener">참고 레시피</a>`:''}</div>`:''}</div>
-  <h3>🍳 조리 순서</h3><div class="st"><i>1</i><div>${m.how}</div></div>
+  <h3>🍳 조리 순서</h3>${m.steps?(()=>{let n=0;return m.steps.map(x=>/^\[/.test(x)?`<div style="font-weight:800;margin:10px 0 4px;color:#1f7a4d">${x}</div>`:/^⚠/.test(x)?`<div class="note" style="margin:8px 0 0">${x}</div>`:`<div class="st"><i>${++n}</i><div>${x}</div></div>`).join('')+'<div style="font-size:13px;color:#b4561b;margin-top:6px">순서·불 세기·시간은 일반 가정식 기준의 참고용입니다. 고기·생선·굴은 반드시 속까지 충분히 익히세요.</div>'})():`<div class="st"><i>1</i><div>${m.how}</div></div>`}
   <h3>⚠ 질환 주의</h3><div class="tx">${m.warn}</div>
   <a class="go" href="${m.url}" target="_blank" rel="noopener">🔗 레시피 자세히 보기</a>
   <div class="go o" onclick='addCart(DATA.days[${st.rec.dayIdx}].menus[${st.rec.mi}])'>🛒 장보기에 담기</div>`;return}
