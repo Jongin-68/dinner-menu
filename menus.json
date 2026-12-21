@@ -631,6 +631,321 @@
      ]
     }
    ]
+  },
+  "여름": {
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "days": [
+    {
+     "day": "월",
+     "menus": [
+      {
+       "name": "애호박 두부 된장국",
+       "ing": [
+        "애호박",
+        "두부",
+        "양파",
+        "저염된장"
+       ],
+       "how": "멸치다시마 육수에 양파·애호박을 끓이다 저염된장을 풀고 두부를 넣어 잠깐 끓이기",
+       "warn": "된장 양 줄이기, 국물은 절반만",
+       "emoji": "🥘",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC"
+      },
+      {
+       "name": "오이 닭가슴살 냉채",
+       "ing": [
+        "오이",
+        "닭가슴살",
+        "식초"
+       ],
+       "how": "삶아 찢은 닭가슴살과 채 썬 오이를 식초·참깨 소량으로 버무리기",
+       "warn": "겨자·간장 소스는 아주 소량",
+       "emoji": "🍗",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EC%98%A4%EC%9D%B4%20%EB%83%89%EC%B1%84"
+      },
+      {
+       "name": "고등어구이+열무 겉절이",
+       "ing": [
+        "고등어",
+        "열무"
+       ],
+       "how": "소금 없이 고등어를 굽고 열무는 식초·고춧가루 약간으로 가볍게 무치기",
+       "warn": "열무 양념 짜지 않게, 고등어 소금 생략",
+       "emoji": "🐟",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%EA%B5%AC%EC%9D%B4"
+      }
+     ]
+    },
+    {
+     "day": "화",
+     "menus": [
+      {
+       "name": "콩나물 달걀국",
+       "ing": [
+        "콩나물",
+        "달걀",
+        "대파"
+       ],
+       "how": "멸치다시마 육수에 콩나물을 익히고 달걀을 풀어 대파 올리기",
+       "warn": "국간장 최소, 달걀은 완전히 익히기",
+       "emoji": "🥚",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%8B%AC%EA%B1%80%EA%B5%AD"
+      },
+      {
+       "name": "애호박 달걀 볶음",
+       "ing": [
+        "애호박",
+        "달걀",
+        "양파"
+       ],
+       "how": "애호박·양파를 볶다 달걀을 풀어 익히기",
+       "warn": "기름 적게, 소금 대신 후추",
+       "emoji": "🥚",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%EB%B3%B6%EC%9D%8C"
+      },
+      {
+       "name": "소고기 오이 볶음",
+       "ing": [
+        "소고기 우둔",
+        "오이",
+        "마늘"
+       ],
+       "how": "우둔을 먼저 볶고 오이를 마지막에 살짝 볶기",
+       "warn": "저염간장 소량, 기름 적게",
+       "emoji": "🥩",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%98%A4%EC%9D%B4%20%EB%B3%B6%EC%9D%8C"
+      }
+     ]
+    },
+    {
+     "day": "수",
+     "menus": [
+      {
+       "name": "저염 닭백숙",
+       "ing": [
+        "닭",
+        "대파",
+        "마늘"
+       ],
+       "how": "껍질 벗긴 닭을 마늘·대파와 푹 삶고 기름을 걷어내기",
+       "warn": "기름 걷기, 소금은 따로 찍어 먹지 않기",
+       "emoji": "🍗",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EB%B0%B1%EC%88%99%20%EA%BB%8D%EC%A7%88%20%EC%A0%9C%EA%B1%B0"
+      },
+      {
+       "name": "두부 오이 냉국",
+       "ing": [
+        "두부",
+        "오이",
+        "식초"
+       ],
+       "how": "차가운 육수에 채 썬 오이와 두부를 넣고 식초로 새콤하게",
+       "warn": "육수는 싱겁게, 간장·소금 거의 생략",
+       "emoji": "🥘",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%98%A4%EC%9D%B4%EB%83%89%EA%B5%AD%20%EC%A0%80%EC%97%BC"
+      },
+      {
+       "name": "열무 두부 비빔",
+       "ing": [
+        "열무",
+        "두부",
+        "들기름"
+       ],
+       "how": "데친 열무와 으깬 두부를 들기름·참깨로 비비기",
+       "warn": "고추장 생략 또는 아주 소량",
+       "emoji": "🥘",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B4%EB%AC%B4%20%EB%91%90%EB%B6%80%20%EB%B9%84%EB%B9%94"
+      }
+     ]
+    },
+    {
+     "day": "목",
+     "menus": [
+      {
+       "name": "민어 맑은탕",
+       "ing": [
+        "민어",
+        "애호박",
+        "대파"
+       ],
+       "how": "무·양파 육수에 민어를 넣고 맑게 끓여 애호박·대파 올리기",
+       "warn": "국물 절반만, 생선은 충분히 익히기",
+       "emoji": "🍲",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%AF%BC%EC%96%B4%ED%83%95%20%EB%A7%91%EC%9D%80"
+      },
+      {
+       "name": "콩나물 두부 무침",
+       "ing": [
+        "콩나물",
+        "두부"
+       ],
+       "how": "데친 콩나물과 으깬 두부를 참깨·들기름으로 무치기",
+       "warn": "콩나물은 충분히 익히기, 소금 최소",
+       "emoji": "🥘",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%91%90%EB%B6%80%20%EB%AC%B4%EC%B9%A8"
+      },
+      {
+       "name": "돼지안심 오이 샐러드",
+       "ing": [
+        "돼지안심",
+        "오이",
+        "양파"
+       ],
+       "how": "삶아 썬 돼지안심과 오이·양파를 식초·올리브유로 버무리기",
+       "warn": "지방 적은 부위, 드레싱 소금 없이",
+       "emoji": "🥗",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EC%83%90%EB%9F%AC%EB%93%9C"
+      }
+     ]
+    },
+    {
+     "day": "금",
+     "menus": [
+      {
+       "name": "삼치구이+오이 무침",
+       "ing": [
+        "삼치",
+        "오이"
+       ],
+       "how": "소금 없이 삼치를 굽고 오이는 식초·참깨로 무치기",
+       "warn": "양념 최소",
+       "emoji": "🐟",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4"
+      },
+      {
+       "name": "애호박 달걀찜",
+       "ing": [
+        "애호박",
+        "달걀",
+        "당근"
+       ],
+       "how": "달걀물에 다진 애호박·당근을 넣고 중탕으로 찌기",
+       "warn": "소금 대신 육수, 달걀은 완전히 익히기",
+       "emoji": "🥚",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%EC%B0%9C"
+      },
+      {
+       "name": "닭안심 콩나물 볶음",
+       "ing": [
+        "닭안심",
+        "콩나물",
+        "마늘"
+       ],
+       "how": "삶아 찢은 닭안심과 콩나물을 마늘과 볶기",
+       "warn": "간은 후추·마늘 위주",
+       "emoji": "🍗",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%B3%B6%EC%9D%8C"
+      }
+     ]
+    },
+    {
+     "day": "토",
+     "menus": [
+      {
+       "name": "고등어 애호박 조림(저염)",
+       "ing": [
+        "고등어",
+        "애호박",
+        "양파"
+       ],
+       "how": "양파·애호박을 깔고 고등어를 얹어 양념 절반으로 조림",
+       "warn": "양념 줄이고 육수로 보완, 국물 남기기",
+       "emoji": "🐟",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EC%95%A0%ED%98%B8%EB%B0%95%20%EC%A1%B0%EB%A6%BC"
+      },
+      {
+       "name": "열무 두부 된장국",
+       "ing": [
+        "열무",
+        "두부",
+        "저염된장"
+       ],
+       "how": "멸치다시마 육수에 열무를 익히고 저염된장 풀어 두부 넣기",
+       "warn": "된장 양 줄이기, 국물 절반만",
+       "emoji": "🥘",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B4%EB%AC%B4%20%EB%90%9C%EC%9E%A5%EA%B5%AD"
+      },
+      {
+       "name": "소고기 애호박 전골(저염)",
+       "ing": [
+        "소고기 우둔",
+        "애호박",
+        "새송이"
+       ],
+       "how": "채소를 깔고 우둔을 올려 육수를 자작하게 부어 끓이기",
+       "warn": "국물은 거의 마시지 않기",
+       "emoji": "🥩",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%95%A0%ED%98%B8%EB%B0%95%20%EC%A0%84%EA%B3%A8"
+      }
+     ]
+    },
+    {
+     "day": "일",
+     "menus": [
+      {
+       "name": "오이 미역 냉국+닭가슴살",
+       "ing": [
+        "마른미역",
+        "오이",
+        "닭가슴살"
+       ],
+       "how": "불린 미역과 채 썬 오이를 차가운 육수에 넣고 식초로 맛내기, 삶은 닭가슴살 곁들이기",
+       "warn": "육수는 싱겁게, 소금·간장 생략",
+       "emoji": "🍗",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%AF%B8%EC%97%AD%20%EC%98%A4%EC%9D%B4%20%EB%83%89%EA%B5%AD"
+      },
+      {
+       "name": "애호박 옥수수 달걀 오믈렛",
+       "ing": [
+        "달걀",
+        "옥수수",
+        "애호박"
+       ],
+       "how": "다진 애호박과 옥수수 소량을 달걀과 부치기",
+       "warn": "옥수수는 당질이라 한 숟가락 정도로",
+       "emoji": "🥚",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%20%EC%98%A4%EB%AF%88%EB%A0%9B"
+      },
+      {
+       "name": "콩나물 소고기국",
+       "ing": [
+        "콩나물",
+        "소고기 우둔",
+        "대파"
+       ],
+       "how": "핏물 뺀 우둔과 콩나물을 끓여 국간장 소량으로 마무리",
+       "warn": "국간장 최소, 국물 절반만",
+       "emoji": "🥩",
+       "level": "중간 이하",
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%82%98%EB%AC%BC%20%EC%86%8C%EA%B3%A0%EA%B8%B0%EA%B5%AD"
+      }
+     ]
+    }
+   ]
   }
  },
  "emoji": {
@@ -644,6 +959,12 @@
   "방울토마토": "🍅",
   "마른미역": "🌊",
   "레몬": "🍋",
-  "새송이": "🍄"
+  "새송이": "🍄",
+  "오이": "🥒",
+  "애호박": "🥒",
+  "열무": "🥬",
+  "콩나물": "🌱",
+  "옥수수": "🌽",
+  "민어": "🐟"
  }
 }
