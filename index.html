@@ -106,7 +106,7 @@ function open_(dayIdx,mi){st.rec={dayIdx,mi};render();document.getElementById('b
 function addCart(m){m.ing.forEach(i=>{if(!cart[i])cart[i]={on:true,qty:1};});LS.set('cart',cart);st.tab='shop';st.rec=null;render()}
 function render(){
  const top=document.getElementById('top'),body=document.getElementById('body'),tabs=document.getElementById('tabs');
- const T=[['today','🏠','오늘'],['week','📅','주간'],['shop','🛒','장보기'],['set','⚙','설정']];
+ const T=[['today','🏠','오늘'],['shop','🛒','장보기'],['week','📅','주간'],['set','⚙','설정']];
  tabs.innerHTML=T.map(t=>`<div class="${st.tab===t[0]?'on':''}" onclick="go('${t[0]}')">${t[1]}<br>${t[2]}</div>`).join('');
  if(st.rec){const m=DATA.days[st.rec.dayIdx].menus[st.rec.mi];
   top.innerHTML=`<div class="bar"><span class="back" onclick="st.rec=null;render()">‹</span>${m.name}</div>`;
