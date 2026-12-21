@@ -22,7 +22,26 @@
        "warn": "소금·국간장 최소화, 굴 완전 가열",
        "emoji": "🦪",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%AC%B4%EA%B5%B4%EA%B5%AD%20%EC%A0%80%EC%97%BC"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%AC%B4%EA%B5%B4%EA%B5%AD%20%EC%A0%80%EC%97%BC",
+       "servings": 3,
+       "amts": [
+        [
+         "굴",
+         "200g"
+        ],
+        [
+         "무",
+         "400g"
+        ],
+        [
+         "대파",
+         "1대(50g)"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 3컵(600ml)"
+       ],
+       "minutes": 20
       },
       {
        "name": "두부 표고 조림",
@@ -35,7 +54,28 @@
        "warn": "조림장 적게, 두부는 단백질원",
        "emoji": "🥘",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%EC%A1%B0%EB%A6%BC%20%EC%A0%80%EC%97%BC"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%EC%A1%B0%EB%A6%BC%20%EC%A0%80%EC%97%BC",
+       "servings": 3,
+       "amts": [
+        [
+         "두부",
+         "1모(300g)"
+        ],
+        [
+         "표고",
+         "6개(약 100g)"
+        ],
+        [
+         "양파",
+         "1/2개(100g)"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 1/2컵(100ml)",
+        "저염간장 1큰술",
+        "다진 마늘 1작은술"
+       ],
+       "minutes": 30
       },
       {
        "name": "닭안심 브로콜리 볶음",
@@ -48,7 +88,27 @@
        "warn": "껍질 제거(포화지방↓), 간은 후추·마늘 위주",
        "emoji": "🍗",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC%20%EB%B3%B6%EC%9D%8C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC%20%EB%B3%B6%EC%9D%8C",
+       "servings": 3,
+       "amts": [
+        [
+         "닭안심",
+         "250g"
+        ],
+        [
+         "브로콜리",
+         "1송이(약 300g)"
+        ],
+        [
+         "마늘",
+         "3쪽"
+        ]
+       ],
+       "extra": [
+        "올리브유 1큰술",
+        "후추 약간"
+       ],
+       "minutes": 20
       }
      ]
     },
@@ -66,7 +126,28 @@
        "warn": "양념 줄이고 멸치육수로 보완, 국물은 남기기",
        "emoji": "🐟",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EB%AC%B4%EC%A1%B0%EB%A6%BC"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EB%AC%B4%EC%A1%B0%EB%A6%BC",
+       "servings": 3,
+       "amts": [
+        [
+         "고등어",
+         "1마리(손질 후 약 400g)"
+        ],
+        [
+         "무",
+         "400g"
+        ],
+        [
+         "양파",
+         "1/2개(100g)"
+        ]
+       ],
+       "extra": [
+        "물 또는 멸치다시마 육수 1/2컵(100ml)",
+        "저염간장 1큰술",
+        "다진 마늘 1작은술"
+       ],
+       "minutes": 30
       },
       {
        "name": "시금치 달걀볶음",
@@ -79,7 +160,24 @@
        "warn": "소금 대신 참깨·들기름 소량",
        "emoji": "🥚",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%8B%9C%EA%B8%88%EC%B9%98%20%EB%8B%AC%EA%B1%80%EB%B3%B6%EC%9D%8C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%8B%9C%EA%B8%88%EC%B9%98%20%EB%8B%AC%EA%B1%80%EB%B3%B6%EC%9D%8C",
+       "servings": 3,
+       "amts": [
+        [
+         "시금치",
+         "300g"
+        ],
+        [
+         "달걀",
+         "4개"
+        ],
+        [
+         "양파",
+         "1/2개(100g)"
+        ]
+       ],
+       "extra": [],
+       "minutes": 20
       },
       {
        "name": "소고기 무 맑은국",
@@ -92,7 +190,27 @@
        "warn": "국물 섭취량 줄이고 건더기 위주",
        "emoji": "🥩",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%AC%B4%EA%B5%AD"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%AC%B4%EA%B5%AD",
+       "servings": 3,
+       "amts": [
+        [
+         "소고기 우둔",
+         "250g"
+        ],
+        [
+         "무",
+         "400g"
+        ],
+        [
+         "대파",
+         "1대(50g)"
+        ]
+       ],
+       "extra": [
+        "저염간장 1작은술",
+        "저염 국간장 1작은술"
+       ],
+       "minutes": 30
       }
      ]
     },
@@ -111,7 +229,30 @@
        "warn": "국물 절반만, 고춧가루·젓갈 줄이기",
        "emoji": "🐟",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8C%80%EA%B5%AC%ED%83%95%20%EB%A7%91%EC%9D%80"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8C%80%EA%B5%AC%ED%83%95%20%EB%A7%91%EC%9D%80",
+       "servings": 3,
+       "amts": [
+        [
+         "대구",
+         "300g"
+        ],
+        [
+         "무",
+         "200g"
+        ],
+        [
+         "미나리",
+         "100g"
+        ],
+        [
+         "두부",
+         "1/2모(150g)"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 3컵(600ml)"
+       ],
+       "minutes": 20
       },
       {
        "name": "콩비지찌개",
@@ -124,7 +265,26 @@
        "warn": "저염 새우젓·된장 소량",
        "emoji": "🥘",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%B9%84%EC%A7%80%EC%B0%8C%EA%B0%9C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%B9%84%EC%A7%80%EC%B0%8C%EA%B0%9C",
+       "servings": 3,
+       "amts": [
+        [
+         "콩비지",
+         "300g"
+        ],
+        [
+         "배추",
+         "200g"
+        ],
+        [
+         "표고",
+         "4개(약 70g)"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 1/2컵(100ml)"
+       ],
+       "minutes": 25
       },
       {
        "name": "돼지안심 수육+배추쌈",
@@ -137,7 +297,24 @@
        "warn": "쌈장 대신 양파·마늘 소스, 지방 적은 부위",
        "emoji": "🍖",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EC%88%98%EC%9C%A1"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EC%88%98%EC%9C%A1",
+       "servings": 3,
+       "amts": [
+        [
+         "돼지안심",
+         "250g"
+        ],
+        [
+         "배추",
+         "400g"
+        ],
+        [
+         "쌈장(저염)",
+         "1큰술"
+        ]
+       ],
+       "extra": [],
+       "minutes": 15
       }
      ]
     },
@@ -154,7 +331,24 @@
        "warn": "생채는 설탕 대신 사과즙 소량",
        "emoji": "🐟",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4",
+       "servings": 3,
+       "amts": [
+        [
+         "삼치",
+         "3토막(약 300g)"
+        ],
+        [
+         "무",
+         "400g"
+        ]
+       ],
+       "extra": [
+        "식초 1큰술",
+        "볶은 참깨 1큰술",
+        "올리브유 1작은술(팬 코팅용, 소금 없이)"
+       ],
+       "minutes": 20
       },
       {
        "name": "두부 부침+브로콜리 무침",
@@ -167,7 +361,26 @@
        "warn": "기름 적게",
        "emoji": "🥘",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%EB%B6%80%EC%B9%A8%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%EB%B6%80%EC%B9%A8%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC",
+       "servings": 3,
+       "amts": [
+        [
+         "두부",
+         "1모(300g)"
+        ],
+        [
+         "브로콜리",
+         "1송이(약 300g)"
+        ],
+        [
+         "들기름",
+         "1큰술"
+        ]
+       ],
+       "extra": [
+        "볶은 참깨 1큰술"
+       ],
+       "minutes": 15
       },
       {
        "name": "닭무조림",
@@ -180,7 +393,28 @@
        "warn": "양념 절반, 국물 남기기",
        "emoji": "🍗",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%20%EB%AC%B4%20%EC%A1%B0%EB%A6%BC"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%20%EB%AC%B4%20%EC%A1%B0%EB%A6%BC",
+       "servings": 3,
+       "amts": [
+        [
+         "닭가슴살",
+         "250g"
+        ],
+        [
+         "무",
+         "400g"
+        ],
+        [
+         "당근",
+         "1/3개(50g)"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 1/2컵(100ml)",
+        "저염간장 1큰술",
+        "다진 마늘 1작은술"
+       ],
+       "minutes": 30
       }
      ]
     },
@@ -197,7 +431,22 @@
        "warn": "나물 양념 최소",
        "emoji": "🐟",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B0%80%EC%9E%90%EB%AF%B8%EA%B5%AC%EC%9D%B4"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B0%80%EC%9E%90%EB%AF%B8%EA%B5%AC%EC%9D%B4",
+       "servings": 3,
+       "amts": [
+        [
+         "가자미",
+         "3마리(소)"
+        ],
+        [
+         "시금치",
+         "300g"
+        ]
+       ],
+       "extra": [
+        "올리브유 1작은술(팬 코팅용, 소금 없이)"
+       ],
+       "minutes": 20
       },
       {
        "name": "달걀 채소찜",
@@ -211,7 +460,28 @@
        "warn": "소금 대신 육수로 희석",
        "emoji": "🥚",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EA%B1%80%EC%B0%9C%20%EC%B1%84%EC%86%8C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EA%B1%80%EC%B0%9C%20%EC%B1%84%EC%86%8C",
+       "servings": 3,
+       "amts": [
+        [
+         "달걀",
+         "4개"
+        ],
+        [
+         "당근",
+         "1/3개(50g)"
+        ],
+        [
+         "애호박",
+         "1/2개(150g)"
+        ],
+        [
+         "새송이",
+         "2개(약 130g)"
+        ]
+       ],
+       "extra": [],
+       "minutes": 20
       },
       {
        "name": "소고기 우엉 채소 볶음",
@@ -224,7 +494,24 @@
        "warn": "우엉 당질 있으니 양 조절",
        "emoji": "🥩",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%9A%B0%EC%97%89%20%EB%B3%B6%EC%9D%8C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%9A%B0%EC%97%89%20%EB%B3%B6%EC%9D%8C",
+       "servings": 3,
+       "amts": [
+        [
+         "소고기 우둔",
+         "250g"
+        ],
+        [
+         "우엉",
+         "150g"
+        ],
+        [
+         "파프리카",
+         "1/2개"
+        ]
+       ],
+       "extra": [],
+       "minutes": 20
       }
      ]
     },
@@ -242,7 +529,27 @@
        "warn": "꼬막은 충분히 가열, 양념장 소량",
        "emoji": "🐚",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%BC%AC%EB%A7%89%EB%AC%B4%EC%B9%A8"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%BC%AC%EB%A7%89%EB%AC%B4%EC%B9%A8",
+       "servings": 3,
+       "amts": [
+        [
+         "꼬막",
+         "400g"
+        ],
+        [
+         "오이",
+         "1개(150g)"
+        ],
+        [
+         "양파",
+         "1/2개(100g)"
+        ]
+       ],
+       "extra": [
+        "식초 1큰술",
+        "고춧가루 1/2작은술"
+       ],
+       "minutes": 15
       },
       {
        "name": "두부 배추 된장국",
@@ -255,7 +562,26 @@
        "warn": "국물 양 줄이기",
        "emoji": "🥘",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B0%B0%EC%B6%94%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B0%B0%EC%B6%94%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC",
+       "servings": 3,
+       "amts": [
+        [
+         "두부",
+         "1모(300g)"
+        ],
+        [
+         "배추",
+         "400g"
+        ],
+        [
+         "저염된장",
+         "1큰술"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 3컵(600ml)"
+       ],
+       "minutes": 20
       },
       {
        "name": "닭곰탕(무 듬뿍)",
@@ -268,7 +594,24 @@
        "warn": "기름 걷기, 소금 별도 간 금지",
        "emoji": "🍗",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B3%B0%ED%83%95%20%EA%B8%B0%EB%A6%84%20%EC%A0%9C%EA%B1%B0"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B3%B0%ED%83%95%20%EA%B8%B0%EB%A6%84%20%EC%A0%9C%EA%B1%B0",
+       "servings": 3,
+       "amts": [
+        [
+         "닭",
+         "1/2마리(약 600g, 껍질 제거)"
+        ],
+        [
+         "무",
+         "400g"
+        ],
+        [
+         "대파",
+         "1대(50g)"
+        ]
+       ],
+       "extra": [],
+       "minutes": 50
       }
      ]
     },
@@ -286,7 +629,26 @@
        "warn": "국물 절반만, 생선은 충분히 익히기",
        "emoji": "🍽",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%99%ED%83%9C%EC%A7%80%EB%A6%AC"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%99%ED%83%9C%EC%A7%80%EB%A6%AC",
+       "servings": 3,
+       "amts": [
+        [
+         "명태",
+         "300g"
+        ],
+        [
+         "무",
+         "400g"
+        ],
+        [
+         "쑥갓",
+         "50g"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 3컵(600ml)"
+       ],
+       "minutes": 20
       },
       {
        "name": "브로콜리 두부 샐러드",
@@ -299,7 +661,27 @@
        "warn": "드레싱 소금 없이",
        "emoji": "🥘",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC%20%EC%83%90%EB%9F%AC%EB%93%9C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC%20%EC%83%90%EB%9F%AC%EB%93%9C",
+       "servings": 3,
+       "amts": [
+        [
+         "두부",
+         "1모(300g)"
+        ],
+        [
+         "브로콜리",
+         "1송이(약 300g)"
+        ],
+        [
+         "달걀",
+         "2개"
+        ]
+       ],
+       "extra": [
+        "올리브유 1큰술",
+        "레몬즙 1큰술"
+       ],
+       "minutes": 15
       },
       {
        "name": "소고기 배추 전골(저염)",
@@ -312,7 +694,26 @@
        "warn": "국물은 거의 마시지 않기",
        "emoji": "🥩",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B0%B0%EC%B6%94%20%EC%A0%84%EA%B3%A8"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B0%B0%EC%B6%94%20%EC%A0%84%EA%B3%A8",
+       "servings": 3,
+       "amts": [
+        [
+         "소고기 우둔",
+         "250g"
+        ],
+        [
+         "배추",
+         "400g"
+        ],
+        [
+         "버섯",
+         "100g"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 2컵(400ml)"
+       ],
+       "minutes": 25
       }
      ]
     }
@@ -333,7 +734,26 @@
         "warn": "소금·국간장 최소화, 굴 완전 가열",
         "emoji": "🦪",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%AC%B4%EA%B5%B4%EA%B5%AD%20%EC%A0%80%EC%97%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%AC%B4%EA%B5%B4%EA%B5%AD%20%EC%A0%80%EC%97%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "굴",
+          "200g"
+         ],
+         [
+          "무",
+          "400g"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "두부 표고 조림",
@@ -346,7 +766,28 @@
         "warn": "조림장 적게, 두부는 단백질원",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%EC%A1%B0%EB%A6%BC%20%EC%A0%80%EC%97%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%EC%A1%B0%EB%A6%BC%20%EC%A0%80%EC%97%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "표고",
+          "6개(약 100g)"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 1/2컵(100ml)",
+         "저염간장 1큰술",
+         "다진 마늘 1작은술"
+        ],
+        "minutes": 30
        },
        {
         "name": "닭안심 브로콜리 볶음",
@@ -359,7 +800,27 @@
         "warn": "껍질 제거(포화지방↓), 간은 후추·마늘 위주",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "닭안심",
+          "250g"
+         ],
+         [
+          "브로콜리",
+          "1송이(약 300g)"
+         ],
+         [
+          "마늘",
+          "3쪽"
+         ]
+        ],
+        "extra": [
+         "올리브유 1큰술",
+         "후추 약간"
+        ],
+        "minutes": 20
        }
       ]
      },
@@ -377,7 +838,28 @@
         "warn": "양념 줄이고 멸치육수로 보완, 국물은 남기기",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EB%AC%B4%EC%A1%B0%EB%A6%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EB%AC%B4%EC%A1%B0%EB%A6%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "고등어",
+          "1마리(손질 후 약 400g)"
+         ],
+         [
+          "무",
+          "400g"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "물 또는 멸치다시마 육수 1/2컵(100ml)",
+         "저염간장 1큰술",
+         "다진 마늘 1작은술"
+        ],
+        "minutes": 30
        },
        {
         "name": "시금치 달걀볶음",
@@ -390,7 +872,24 @@
         "warn": "소금 대신 참깨·들기름 소량",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%8B%9C%EA%B8%88%EC%B9%98%20%EB%8B%AC%EA%B1%80%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%8B%9C%EA%B8%88%EC%B9%98%20%EB%8B%AC%EA%B1%80%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "시금치",
+          "300g"
+         ],
+         [
+          "달걀",
+          "4개"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [],
+        "minutes": 20
        },
        {
         "name": "소고기 무 맑은국",
@@ -403,7 +902,27 @@
         "warn": "국물 섭취량 줄이고 건더기 위주",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%AC%B4%EA%B5%AD"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%AC%B4%EA%B5%AD",
+        "servings": 3,
+        "amts": [
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "무",
+          "400g"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "저염간장 1작은술",
+         "저염 국간장 1작은술"
+        ],
+        "minutes": 30
        }
       ]
      },
@@ -422,7 +941,30 @@
         "warn": "국물 절반만, 고춧가루·젓갈 줄이기",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8C%80%EA%B5%AC%ED%83%95%20%EB%A7%91%EC%9D%80"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8C%80%EA%B5%AC%ED%83%95%20%EB%A7%91%EC%9D%80",
+        "servings": 3,
+        "amts": [
+         [
+          "대구",
+          "300g"
+         ],
+         [
+          "무",
+          "200g"
+         ],
+         [
+          "미나리",
+          "100g"
+         ],
+         [
+          "두부",
+          "1/2모(150g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "콩비지찌개",
@@ -435,7 +977,26 @@
         "warn": "저염 새우젓·된장 소량",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%B9%84%EC%A7%80%EC%B0%8C%EA%B0%9C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%B9%84%EC%A7%80%EC%B0%8C%EA%B0%9C",
+        "servings": 3,
+        "amts": [
+         [
+          "콩비지",
+          "300g"
+         ],
+         [
+          "배추",
+          "200g"
+         ],
+         [
+          "표고",
+          "4개(약 70g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 1/2컵(100ml)"
+        ],
+        "minutes": 25
        },
        {
         "name": "돼지안심 수육+배추쌈",
@@ -448,7 +1009,24 @@
         "warn": "쌈장 대신 양파·마늘 소스, 지방 적은 부위",
         "emoji": "🍖",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EC%88%98%EC%9C%A1"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EC%88%98%EC%9C%A1",
+        "servings": 3,
+        "amts": [
+         [
+          "돼지안심",
+          "250g"
+         ],
+         [
+          "배추",
+          "400g"
+         ],
+         [
+          "쌈장(저염)",
+          "1큰술"
+         ]
+        ],
+        "extra": [],
+        "minutes": 15
        }
       ]
      },
@@ -465,7 +1043,24 @@
         "warn": "생채는 설탕 대신 사과즙 소량",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "삼치",
+          "3토막(약 300g)"
+         ],
+         [
+          "무",
+          "400g"
+         ]
+        ],
+        "extra": [
+         "식초 1큰술",
+         "볶은 참깨 1큰술",
+         "올리브유 1작은술(팬 코팅용, 소금 없이)"
+        ],
+        "minutes": 20
        },
        {
         "name": "두부 부침+브로콜리 무침",
@@ -478,7 +1073,26 @@
         "warn": "기름 적게",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%EB%B6%80%EC%B9%A8%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%EB%B6%80%EC%B9%A8%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC",
+        "servings": 3,
+        "amts": [
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "브로콜리",
+          "1송이(약 300g)"
+         ],
+         [
+          "들기름",
+          "1큰술"
+         ]
+        ],
+        "extra": [
+         "볶은 참깨 1큰술"
+        ],
+        "minutes": 15
        },
        {
         "name": "닭무조림",
@@ -491,7 +1105,28 @@
         "warn": "양념 절반, 국물 남기기",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%20%EB%AC%B4%20%EC%A1%B0%EB%A6%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%20%EB%AC%B4%20%EC%A1%B0%EB%A6%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "닭가슴살",
+          "250g"
+         ],
+         [
+          "무",
+          "400g"
+         ],
+         [
+          "당근",
+          "1/3개(50g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 1/2컵(100ml)",
+         "저염간장 1큰술",
+         "다진 마늘 1작은술"
+        ],
+        "minutes": 30
        }
       ]
      },
@@ -508,7 +1143,22 @@
         "warn": "나물 양념 최소",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B0%80%EC%9E%90%EB%AF%B8%EA%B5%AC%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B0%80%EC%9E%90%EB%AF%B8%EA%B5%AC%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "가자미",
+          "3마리(소)"
+         ],
+         [
+          "시금치",
+          "300g"
+         ]
+        ],
+        "extra": [
+         "올리브유 1작은술(팬 코팅용, 소금 없이)"
+        ],
+        "minutes": 20
        },
        {
         "name": "달걀 채소찜",
@@ -522,7 +1172,28 @@
         "warn": "소금 대신 육수로 희석",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EA%B1%80%EC%B0%9C%20%EC%B1%84%EC%86%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EA%B1%80%EC%B0%9C%20%EC%B1%84%EC%86%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "달걀",
+          "4개"
+         ],
+         [
+          "당근",
+          "1/3개(50g)"
+         ],
+         [
+          "애호박",
+          "1/2개(150g)"
+         ],
+         [
+          "새송이",
+          "2개(약 130g)"
+         ]
+        ],
+        "extra": [],
+        "minutes": 20
        },
        {
         "name": "소고기 우엉 채소 볶음",
@@ -535,7 +1206,24 @@
         "warn": "우엉 당질 있으니 양 조절",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%9A%B0%EC%97%89%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%9A%B0%EC%97%89%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "우엉",
+          "150g"
+         ],
+         [
+          "파프리카",
+          "1/2개"
+         ]
+        ],
+        "extra": [],
+        "minutes": 20
        }
       ]
      },
@@ -553,7 +1241,27 @@
         "warn": "꼬막은 충분히 가열, 양념장 소량",
         "emoji": "🐚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%BC%AC%EB%A7%89%EB%AC%B4%EC%B9%A8"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%BC%AC%EB%A7%89%EB%AC%B4%EC%B9%A8",
+        "servings": 3,
+        "amts": [
+         [
+          "꼬막",
+          "400g"
+         ],
+         [
+          "오이",
+          "1개(150g)"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "식초 1큰술",
+         "고춧가루 1/2작은술"
+        ],
+        "minutes": 15
        },
        {
         "name": "두부 배추 된장국",
@@ -566,7 +1274,26 @@
         "warn": "국물 양 줄이기",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B0%B0%EC%B6%94%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B0%B0%EC%B6%94%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "배추",
+          "400g"
+         ],
+         [
+          "저염된장",
+          "1큰술"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "닭곰탕(무 듬뿍)",
@@ -579,7 +1306,24 @@
         "warn": "기름 걷기, 소금 별도 간 금지",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B3%B0%ED%83%95%20%EA%B8%B0%EB%A6%84%20%EC%A0%9C%EA%B1%B0"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B3%B0%ED%83%95%20%EA%B8%B0%EB%A6%84%20%EC%A0%9C%EA%B1%B0",
+        "servings": 3,
+        "amts": [
+         [
+          "닭",
+          "1/2마리(약 600g, 껍질 제거)"
+         ],
+         [
+          "무",
+          "400g"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [],
+        "minutes": 50
        }
       ]
      },
@@ -597,7 +1341,26 @@
         "warn": "국물 절반만, 생선은 충분히 익히기",
         "emoji": "🍽",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%99%ED%83%9C%EC%A7%80%EB%A6%AC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%99%ED%83%9C%EC%A7%80%EB%A6%AC",
+        "servings": 3,
+        "amts": [
+         [
+          "명태",
+          "300g"
+         ],
+         [
+          "무",
+          "400g"
+         ],
+         [
+          "쑥갓",
+          "50g"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "브로콜리 두부 샐러드",
@@ -610,7 +1373,27 @@
         "warn": "드레싱 소금 없이",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC%20%EC%83%90%EB%9F%AC%EB%93%9C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC%20%EC%83%90%EB%9F%AC%EB%93%9C",
+        "servings": 3,
+        "amts": [
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "브로콜리",
+          "1송이(약 300g)"
+         ],
+         [
+          "달걀",
+          "2개"
+         ]
+        ],
+        "extra": [
+         "올리브유 1큰술",
+         "레몬즙 1큰술"
+        ],
+        "minutes": 15
        },
        {
         "name": "소고기 배추 전골(저염)",
@@ -623,7 +1406,26 @@
         "warn": "국물은 거의 마시지 않기",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B0%B0%EC%B6%94%20%EC%A0%84%EA%B3%A8"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B0%B0%EC%B6%94%20%EC%A0%84%EA%B3%A8",
+        "servings": 3,
+        "amts": [
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "배추",
+          "400g"
+         ],
+         [
+          "버섯",
+          "100g"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 2컵(400ml)"
+        ],
+        "minutes": 25
        }
       ]
      }
@@ -643,7 +1445,26 @@
         "warn": "국간장 최소, 굴은 완전 가열, 국물 절반만",
         "emoji": "🦪",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B5%B4%20%EB%AF%B8%EC%97%AD%EA%B5%AD"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B5%B4%20%EB%AF%B8%EC%97%AD%EA%B5%AD",
+        "servings": 3,
+        "amts": [
+         [
+          "굴",
+          "200g"
+         ],
+         [
+          "마른미역",
+          "15g(불리기 전)"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 30
        },
        {
         "name": "시금치 두부 무침",
@@ -656,7 +1477,26 @@
         "warn": "소금 대신 참깨, 시금치는 물기 꼭 짜기",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%8B%9C%EA%B8%88%EC%B9%98%20%EB%91%90%EB%B6%80%20%EB%AC%B4%EC%B9%A8"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%8B%9C%EA%B8%88%EC%B9%98%20%EB%91%90%EB%B6%80%20%EB%AC%B4%EC%B9%A8",
+        "servings": 3,
+        "amts": [
+         [
+          "시금치",
+          "300g"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "들기름",
+          "1큰술"
+         ]
+        ],
+        "extra": [
+         "볶은 참깨 1큰술"
+        ],
+        "minutes": 15
        },
        {
         "name": "소고기 브로콜리 볶음",
@@ -669,7 +1509,24 @@
         "warn": "저염간장 소량, 기름 적게",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "브로콜리",
+          "1송이(약 300g)"
+         ],
+         [
+          "마늘",
+          "3쪽"
+         ]
+        ],
+        "extra": [],
+        "minutes": 20
        }
       ]
      },
@@ -687,7 +1544,28 @@
         "warn": "양념 줄이고 육수로 보완, 국물 남기기",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8C%80%EA%B5%AC%20%EB%AC%B4%EC%A1%B0%EB%A6%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8C%80%EA%B5%AC%20%EB%AC%B4%EC%A1%B0%EB%A6%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "대구",
+          "300g"
+         ],
+         [
+          "무",
+          "400g"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "물 또는 멸치다시마 육수 1/2컵(100ml)",
+         "저염간장 1큰술",
+         "다진 마늘 1작은술"
+        ],
+        "minutes": 30
        },
        {
         "name": "배추 달걀국",
@@ -700,7 +1578,26 @@
         "warn": "국간장 최소, 달걀은 완전히 익히기",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B0%B0%EC%B6%94%20%EB%8B%AC%EA%B1%80%EA%B5%AD"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B0%B0%EC%B6%94%20%EB%8B%AC%EA%B1%80%EA%B5%AD",
+        "servings": 3,
+        "amts": [
+         [
+          "배추",
+          "400g"
+         ],
+         [
+          "달걀",
+          "3개"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "닭가슴살 시금치 샐러드",
@@ -713,7 +1610,27 @@
         "warn": "드레싱 소금 없이",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EC%8B%9C%EA%B8%88%EC%B9%98%20%EC%83%90%EB%9F%AC%EB%93%9C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EC%8B%9C%EA%B8%88%EC%B9%98%20%EC%83%90%EB%9F%AC%EB%93%9C",
+        "servings": 3,
+        "amts": [
+         [
+          "닭가슴살",
+          "250g"
+         ],
+         [
+          "시금치",
+          "300g"
+         ],
+         [
+          "당근",
+          "1/3개(50g)"
+         ]
+        ],
+        "extra": [
+         "식초 1큰술",
+         "올리브유 1큰술"
+        ],
+        "minutes": 15
        }
       ]
      },
@@ -731,7 +1648,28 @@
         "warn": "양념 줄이고 육수로 보완, 국물 남기기",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%20%EB%AC%B4%EC%A1%B0%EB%A6%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%20%EB%AC%B4%EC%A1%B0%EB%A6%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "삼치",
+          "3토막(약 300g)"
+         ],
+         [
+          "무",
+          "400g"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "물 또는 멸치다시마 육수 1/2컵(100ml)",
+         "저염간장 1큰술",
+         "다진 마늘 1작은술"
+        ],
+        "minutes": 30
        },
        {
         "name": "두부 시금치 된장국",
@@ -744,7 +1682,26 @@
         "warn": "된장 양 줄이기, 국물 절반만",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%8B%9C%EA%B8%88%EC%B9%98%20%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%8B%9C%EA%B8%88%EC%B9%98%20%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "시금치",
+          "300g"
+         ],
+         [
+          "저염된장",
+          "1큰술"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "돼지안심 브로콜리 볶음",
@@ -757,7 +1714,26 @@
         "warn": "지방 적은 부위, 소금 대신 후추",
         "emoji": "🍽",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "돼지안심",
+          "250g"
+         ],
+         [
+          "브로콜리",
+          "1송이(약 300g)"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "후추 약간"
+        ],
+        "minutes": 20
        }
       ]
      },
@@ -774,7 +1750,23 @@
         "warn": "꼬막은 충분히 가열, 양념장 소량",
         "emoji": "🐚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%BC%AC%EB%A7%89%20%EB%AF%B8%EB%82%98%EB%A6%AC%20%EB%AC%B4%EC%B9%A8"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%BC%AC%EB%A7%89%20%EB%AF%B8%EB%82%98%EB%A6%AC%20%EB%AC%B4%EC%B9%A8",
+        "servings": 3,
+        "amts": [
+         [
+          "꼬막",
+          "400g"
+         ],
+         [
+          "미나리",
+          "150g"
+         ]
+        ],
+        "extra": [
+         "식초 1큰술",
+         "고춧가루 1/2작은술"
+        ],
+        "minutes": 15
        },
        {
         "name": "달걀 무 조림(저염)",
@@ -787,7 +1779,28 @@
         "warn": "조림장 절반, 달걀은 완숙",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EA%B1%80%20%EB%AC%B4%EC%A1%B0%EB%A6%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EA%B1%80%20%EB%AC%B4%EC%A1%B0%EB%A6%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "달걀",
+          "4개"
+         ],
+         [
+          "무",
+          "400g"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 1/2컵(100ml)",
+         "저염간장 1큰술",
+         "다진 마늘 1작은술"
+        ],
+        "minutes": 30
        },
        {
         "name": "닭 배추 전골",
@@ -800,7 +1813,26 @@
         "warn": "국물은 거의 마시지 않기",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EB%B0%B0%EC%B6%94%20%EC%A0%84%EA%B3%A8"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EB%B0%B0%EC%B6%94%20%EC%A0%84%EA%B3%A8",
+        "servings": 3,
+        "amts": [
+         [
+          "닭가슴살",
+          "250g"
+         ],
+         [
+          "배추",
+          "400g"
+         ],
+         [
+          "새송이",
+          "2개(약 130g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 2컵(400ml)"
+        ],
+        "minutes": 25
        }
       ]
      },
@@ -817,7 +1849,22 @@
         "warn": "고등어 소금 생략, 나물 간은 아주 약하게",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%EA%B5%AC%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%EA%B5%AC%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "고등어",
+          "1마리(손질 후 약 400g)"
+         ],
+         [
+          "무",
+          "400g"
+         ]
+        ],
+        "extra": [
+         "올리브유 1작은술(팬 코팅용, 소금 없이)"
+        ],
+        "minutes": 20
        },
        {
         "name": "콩비지 배추국",
@@ -830,7 +1877,26 @@
         "warn": "저염 새우젓·된장 소량",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%B9%84%EC%A7%80%20%EB%B0%B0%EC%B6%94%EA%B5%AD"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%B9%84%EC%A7%80%20%EB%B0%B0%EC%B6%94%EA%B5%AD",
+        "servings": 3,
+        "amts": [
+         [
+          "콩비지",
+          "300g"
+         ],
+         [
+          "배추",
+          "400g"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "소고기 미나리 볶음",
@@ -843,7 +1909,24 @@
         "warn": "저염간장 소량, 기름 적게",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%AF%B8%EB%82%98%EB%A6%AC%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%AF%B8%EB%82%98%EB%A6%AC%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "미나리",
+          "150g"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [],
+        "minutes": 20
        }
       ]
      },
@@ -861,7 +1944,28 @@
         "warn": "양념 줄이고 육수로 보완, 국물 남기기",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B0%80%EC%9E%90%EB%AF%B8%20%EB%AC%B4%EC%A1%B0%EB%A6%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B0%80%EC%9E%90%EB%AF%B8%20%EB%AC%B4%EC%A1%B0%EB%A6%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "가자미",
+          "3마리(소)"
+         ],
+         [
+          "무",
+          "400g"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "물 또는 멸치다시마 육수 1/2컵(100ml)",
+         "저염간장 1큰술",
+         "다진 마늘 1작은술"
+        ],
+        "minutes": 30
        },
        {
         "name": "두부 브로콜리 달걀 볶음",
@@ -874,7 +1978,26 @@
         "warn": "기름 적게, 소금 대신 후추",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC%20%EB%8B%AC%EA%B1%80%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC%20%EB%8B%AC%EA%B1%80%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "브로콜리",
+          "1송이(약 300g)"
+         ],
+         [
+          "달걀",
+          "4개"
+         ]
+        ],
+        "extra": [
+         "후추 약간"
+        ],
+        "minutes": 20
        },
        {
         "name": "닭안심 배추 찜",
@@ -887,7 +2010,24 @@
         "warn": "소스 소금 없이, 껍질 없이",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%B0%B0%EC%B6%94%EC%B0%9C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%B0%B0%EC%B6%94%EC%B0%9C",
+        "servings": 3,
+        "amts": [
+         [
+          "닭안심",
+          "250g"
+         ],
+         [
+          "배추",
+          "400g"
+         ],
+         [
+          "마늘",
+          "3쪽"
+         ]
+        ],
+        "extra": [],
+        "minutes": 25
        }
       ]
      },
@@ -905,7 +2045,26 @@
         "warn": "국물 절반만, 생선은 충분히 익히기",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8C%80%EA%B5%AC%20%EB%A7%91%EC%9D%80%EA%B5%AD"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8C%80%EA%B5%AC%20%EB%A7%91%EC%9D%80%EA%B5%AD",
+        "servings": 3,
+        "amts": [
+         [
+          "대구",
+          "300g"
+         ],
+         [
+          "시금치",
+          "300g"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "두부 새송이 구이",
@@ -917,7 +2076,24 @@
         "warn": "기름 적게, 소스 생략",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EC%83%88%EC%86%A1%EC%9D%B4%20%EA%B5%AC%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EC%83%88%EC%86%A1%EC%9D%B4%20%EA%B5%AC%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "새송이",
+          "3개(약 200g)"
+         ]
+        ],
+        "extra": [
+         "볶은 참깨 1큰술",
+         "올리브유 1큰술",
+         "후추 약간"
+        ],
+        "minutes": 20
        },
        {
         "name": "소고기 배추 샤브(저염)",
@@ -930,7 +2106,26 @@
         "warn": "소스 소금 없이(식초·레몬), 국물은 마시지 않기",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B0%B0%EC%B6%94%20%EC%83%A4%EB%B8%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B0%B0%EC%B6%94%20%EC%83%A4%EB%B8%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "배추",
+          "400g"
+         ],
+         [
+          "느타리버섯",
+          "100g"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 2컵(400ml)"
+        ],
+        "minutes": 25
        }
       ]
      }
@@ -960,7 +2155,30 @@
        "warn": "된장 양 줄이기, 국물은 절반만",
        "emoji": "🥘",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%83%89%EC%9D%B4%20%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%83%89%EC%9D%B4%20%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC",
+       "servings": 3,
+       "amts": [
+        [
+         "냉이",
+         "150g"
+        ],
+        [
+         "두부",
+         "1모(300g)"
+        ],
+        [
+         "무",
+         "200g"
+        ],
+        [
+         "저염된장",
+         "1큰술"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 3컵(600ml)"
+       ],
+       "minutes": 20
       },
       {
        "name": "달래 달걀찜",
@@ -973,7 +2191,26 @@
        "warn": "소금 대신 육수와 달래 향으로",
        "emoji": "🥚",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EB%9E%98%20%EB%8B%AC%EA%B1%80%EC%B0%9C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EB%9E%98%20%EB%8B%AC%EA%B1%80%EC%B0%9C",
+       "servings": 3,
+       "amts": [
+        [
+         "달래",
+         "100g"
+        ],
+        [
+         "달걀",
+         "4개"
+        ],
+        [
+         "새송이",
+         "2개(약 130g)"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 1/2컵(100ml)"
+       ],
+       "minutes": 20
       },
       {
        "name": "닭안심 양배추 볶음",
@@ -986,7 +2223,27 @@
        "warn": "간은 후추·마늘 위주, 기름 적게",
        "emoji": "🍗",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EC%96%91%EB%B0%B0%EC%B6%94%20%EB%B3%B6%EC%9D%8C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EC%96%91%EB%B0%B0%EC%B6%94%20%EB%B3%B6%EC%9D%8C",
+       "servings": 3,
+       "amts": [
+        [
+         "닭안심",
+         "250g"
+        ],
+        [
+         "양배추",
+         "300g"
+        ],
+        [
+         "마늘",
+         "3쪽"
+        ]
+       ],
+       "extra": [
+        "올리브유 1큰술",
+        "후추 약간"
+       ],
+       "minutes": 20
       }
      ]
     },
@@ -1005,7 +2262,30 @@
        "warn": "국물 절반만, 고춧가루·젓갈 줄이기",
        "emoji": "🐟",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%84%EB%8B%A4%EB%A6%AC%20%EB%A7%91%EC%9D%80%ED%83%95"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%84%EB%8B%A4%EB%A6%AC%20%EB%A7%91%EC%9D%80%ED%83%95",
+       "servings": 3,
+       "amts": [
+        [
+         "도다리",
+         "300g"
+        ],
+        [
+         "무",
+         "400g"
+        ],
+        [
+         "대파",
+         "1대(50g)"
+        ],
+        [
+         "쑥갓",
+         "50g"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 3컵(600ml)"
+       ],
+       "minutes": 20
       },
       {
        "name": "봄동 겉절이+두부 부침",
@@ -1018,7 +2298,27 @@
        "warn": "겉절이 양념 짜지 않게, 설탕 대신 사과즙 소량",
        "emoji": "🥘",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B4%84%EB%8F%99%20%EA%B2%89%EC%A0%88%EC%9D%B4"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B4%84%EB%8F%99%20%EA%B2%89%EC%A0%88%EC%9D%B4",
+       "servings": 3,
+       "amts": [
+        [
+         "봄동",
+         "300g"
+        ],
+        [
+         "두부",
+         "1모(300g)"
+        ],
+        [
+         "들기름",
+         "1큰술"
+        ]
+       ],
+       "extra": [
+        "식초 1큰술",
+        "볶은 참깨 1큰술"
+       ],
+       "minutes": 15
       },
       {
        "name": "소고기 달래 채소 볶음",
@@ -1031,7 +2331,24 @@
        "warn": "저염간장 소량, 기름 적게",
        "emoji": "🥩",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%8B%AC%EB%9E%98%20%EB%B3%B6%EC%9D%8C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%8B%AC%EB%9E%98%20%EB%B3%B6%EC%9D%8C",
+       "servings": 3,
+       "amts": [
+        [
+         "소고기 우둔",
+         "250g"
+        ],
+        [
+         "달래",
+         "100g"
+        ],
+        [
+         "양파",
+         "1/2개(100g)"
+        ]
+       ],
+       "extra": [],
+       "minutes": 20
       }
      ]
     },
@@ -1048,7 +2365,23 @@
        "warn": "두릅은 충분히 데치기, 고등어는 소금 생략",
        "emoji": "🐟",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%EA%B5%AC%EC%9D%B4"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%EA%B5%AC%EC%9D%B4",
+       "servings": 3,
+       "amts": [
+        [
+         "고등어",
+         "1마리(손질 후 약 400g)"
+        ],
+        [
+         "두릅",
+         "200g"
+        ]
+       ],
+       "extra": [
+        "식초 1큰술",
+        "올리브유 1작은술(팬 코팅용, 소금 없이)"
+       ],
+       "minutes": 20
       },
       {
        "name": "양배추 두부 쌈",
@@ -1061,7 +2394,24 @@
        "warn": "쌈장 아주 소량",
        "emoji": "🥘",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%96%91%EB%B0%B0%EC%B6%94%EC%8C%88%20%EB%91%90%EB%B6%80"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%96%91%EB%B0%B0%EC%B6%94%EC%8C%88%20%EB%91%90%EB%B6%80",
+       "servings": 3,
+       "amts": [
+        [
+         "양배추",
+         "300g"
+        ],
+        [
+         "두부",
+         "1모(300g)"
+        ],
+        [
+         "쌈장(저염)",
+         "1큰술"
+        ]
+       ],
+       "extra": [],
+       "minutes": 15
       },
       {
        "name": "닭가슴살 봄동 샐러드",
@@ -1074,7 +2424,27 @@
        "warn": "드레싱 소금 없이",
        "emoji": "🍗",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EC%83%90%EB%9F%AC%EB%93%9C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EC%83%90%EB%9F%AC%EB%93%9C",
+       "servings": 3,
+       "amts": [
+        [
+         "닭가슴살",
+         "250g"
+        ],
+        [
+         "봄동",
+         "300g"
+        ],
+        [
+         "방울토마토",
+         "6개"
+        ]
+       ],
+       "extra": [
+        "올리브유 1큰술",
+        "레몬즙 1큰술"
+       ],
+       "minutes": 15
       }
      ]
     },
@@ -1092,7 +2462,26 @@
        "warn": "국간장 최소, 국물 절반만",
        "emoji": "🥚",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%83%89%EC%9D%B4%20%EB%8B%AC%EA%B1%80%EA%B5%AD"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%83%89%EC%9D%B4%20%EB%8B%AC%EA%B1%80%EA%B5%AD",
+       "servings": 3,
+       "amts": [
+        [
+         "냉이",
+         "150g"
+        ],
+        [
+         "달걀",
+         "3개"
+        ],
+        [
+         "대파",
+         "1대(50g)"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 3컵(600ml)"
+       ],
+       "minutes": 20
       },
       {
        "name": "도다리구이+양배추 샐러드",
@@ -1105,7 +2494,26 @@
        "warn": "생선 소금 생략",
        "emoji": "🐟",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%84%EB%8B%A4%EB%A6%AC%EA%B5%AC%EC%9D%B4"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%84%EB%8B%A4%EB%A6%AC%EA%B5%AC%EC%9D%B4",
+       "servings": 3,
+       "amts": [
+        [
+         "도다리",
+         "300g"
+        ],
+        [
+         "양배추",
+         "300g"
+        ],
+        [
+         "레몬",
+         "1/2개"
+        ]
+       ],
+       "extra": [
+        "올리브유 1작은술(팬 코팅용, 소금 없이)"
+       ],
+       "minutes": 20
       },
       {
        "name": "돼지안심 양배추 수육",
@@ -1118,7 +2526,24 @@
        "warn": "지방 적은 부위, 쌈장 대신 마늘 소스",
        "emoji": "🍖",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EC%88%98%EC%9C%A1"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EC%88%98%EC%9C%A1",
+       "servings": 3,
+       "amts": [
+        [
+         "돼지안심",
+         "250g"
+        ],
+        [
+         "양배추",
+         "300g"
+        ],
+        [
+         "마늘",
+         "3쪽"
+        ]
+       ],
+       "extra": [],
+       "minutes": 25
       }
      ]
     },
@@ -1135,7 +2560,23 @@
        "warn": "양념 최소",
        "emoji": "🐟",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4",
+       "servings": 3,
+       "amts": [
+        [
+         "삼치",
+         "3토막(약 300g)"
+        ],
+        [
+         "봄동",
+         "300g"
+        ]
+       ],
+       "extra": [
+        "볶은 참깨 1큰술",
+        "올리브유 1작은술(팬 코팅용, 소금 없이)"
+       ],
+       "minutes": 20
       },
       {
        "name": "두부 달래 양념 비빔",
@@ -1147,7 +2588,23 @@
        "warn": "간장은 한 스푼 이하",
        "emoji": "🥘",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EB%9E%98%20%EB%91%90%EB%B6%80"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EB%9E%98%20%EB%91%90%EB%B6%80",
+       "servings": 3,
+       "amts": [
+        [
+         "두부",
+         "1모(300g)"
+        ],
+        [
+         "달래",
+         "100g"
+        ]
+       ],
+       "extra": [
+        "저염간장 1작은술",
+        "참기름 1작은술"
+       ],
+       "minutes": 15
       },
       {
        "name": "닭 양배추 맑은 수프",
@@ -1160,7 +2617,26 @@
        "warn": "국물 위주로 짜지 않게",
        "emoji": "🍗",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%20%EC%96%91%EB%B0%B0%EC%B6%94%20%EC%88%98%ED%94%84"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%20%EC%96%91%EB%B0%B0%EC%B6%94%20%EC%88%98%ED%94%84",
+       "servings": 3,
+       "amts": [
+        [
+         "닭가슴살",
+         "250g"
+        ],
+        [
+         "양배추",
+         "300g"
+        ],
+        [
+         "당근",
+         "1/3개(50g)"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 3컵(600ml)"
+       ],
+       "minutes": 20
       }
      ]
     },
@@ -1177,7 +2653,23 @@
        "warn": "두릅은 충분히 데치기",
        "emoji": "🥘",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%A6%85%20%EB%91%90%EB%B6%80%20%EB%AC%B4%EC%B9%A8"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%A6%85%20%EB%91%90%EB%B6%80%20%EB%AC%B4%EC%B9%A8",
+       "servings": 3,
+       "amts": [
+        [
+         "두릅",
+         "200g"
+        ],
+        [
+         "두부",
+         "1모(300g)"
+        ]
+       ],
+       "extra": [
+        "볶은 참깨 1큰술",
+        "들기름 1큰술"
+       ],
+       "minutes": 15
       },
       {
        "name": "도다리 미역국",
@@ -1190,7 +2682,26 @@
        "warn": "국간장 최소, 국물 절반만",
        "emoji": "🐟",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%84%EB%8B%A4%EB%A6%AC%20%EB%AF%B8%EC%97%AD%EA%B5%AD"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%84%EB%8B%A4%EB%A6%AC%20%EB%AF%B8%EC%97%AD%EA%B5%AD",
+       "servings": 3,
+       "amts": [
+        [
+         "도다리",
+         "300g"
+        ],
+        [
+         "마른미역",
+         "15g(불리기 전)"
+        ],
+        [
+         "대파",
+         "1대(50g)"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 3컵(600ml)"
+       ],
+       "minutes": 30
       },
       {
        "name": "소고기 양배추 전골(저염)",
@@ -1203,7 +2714,26 @@
        "warn": "국물은 거의 마시지 않기",
        "emoji": "🥩",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%96%91%EB%B0%B0%EC%B6%94%20%EC%A0%84%EA%B3%A8"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%96%91%EB%B0%B0%EC%B6%94%20%EC%A0%84%EA%B3%A8",
+       "servings": 3,
+       "amts": [
+        [
+         "소고기 우둔",
+         "250g"
+        ],
+        [
+         "양배추",
+         "300g"
+        ],
+        [
+         "새송이",
+         "2개(약 130g)"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 2컵(400ml)"
+       ],
+       "minutes": 25
       }
      ]
     },
@@ -1221,7 +2751,28 @@
        "warn": "양념 줄이고 육수로 보완, 국물 남기기",
        "emoji": "🐟",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EC%A1%B0%EB%A6%BC%20%EC%A0%80%EC%97%BC"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EC%A1%B0%EB%A6%BC%20%EC%A0%80%EC%97%BC",
+       "servings": 3,
+       "amts": [
+        [
+         "고등어",
+         "1마리(손질 후 약 400g)"
+        ],
+        [
+         "양배추",
+         "300g"
+        ],
+        [
+         "양파",
+         "1/2개(100g)"
+        ]
+       ],
+       "extra": [
+        "물 또는 멸치다시마 육수 1/2컵(100ml)",
+        "저염간장 1큰술",
+        "다진 마늘 1작은술"
+       ],
+       "minutes": 30
       },
       {
        "name": "두릅 달걀 채소찜",
@@ -1234,7 +2785,24 @@
        "warn": "소금 대신 육수",
        "emoji": "🥚",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EA%B1%80%EC%B0%9C%20%EC%B1%84%EC%86%8C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EA%B1%80%EC%B0%9C%20%EC%B1%84%EC%86%8C",
+       "servings": 3,
+       "amts": [
+        [
+         "두릅",
+         "200g"
+        ],
+        [
+         "달걀",
+         "4개"
+        ],
+        [
+         "당근",
+         "1/3개(50g)"
+        ]
+       ],
+       "extra": [],
+       "minutes": 20
       },
       {
        "name": "닭안심 냉이 볶음",
@@ -1247,7 +2815,26 @@
        "warn": "간은 후추·마늘 위주",
        "emoji": "🍗",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%83%89%EC%9D%B4"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%83%89%EC%9D%B4",
+       "servings": 3,
+       "amts": [
+        [
+         "닭안심",
+         "250g"
+        ],
+        [
+         "냉이",
+         "150g"
+        ],
+        [
+         "마늘",
+         "3쪽"
+        ]
+       ],
+       "extra": [
+        "후추 약간"
+       ],
+       "minutes": 20
       }
      ]
     }
@@ -1269,7 +2856,30 @@
         "warn": "된장 양 줄이기, 국물은 절반만",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%83%89%EC%9D%B4%20%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%83%89%EC%9D%B4%20%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "냉이",
+          "150g"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "무",
+          "200g"
+         ],
+         [
+          "저염된장",
+          "1큰술"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "달래 달걀찜",
@@ -1282,7 +2892,26 @@
         "warn": "소금 대신 육수와 달래 향으로",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EB%9E%98%20%EB%8B%AC%EA%B1%80%EC%B0%9C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EB%9E%98%20%EB%8B%AC%EA%B1%80%EC%B0%9C",
+        "servings": 3,
+        "amts": [
+         [
+          "달래",
+          "100g"
+         ],
+         [
+          "달걀",
+          "4개"
+         ],
+         [
+          "새송이",
+          "2개(약 130g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 1/2컵(100ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "닭안심 양배추 볶음",
@@ -1295,7 +2924,27 @@
         "warn": "간은 후추·마늘 위주, 기름 적게",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EC%96%91%EB%B0%B0%EC%B6%94%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EC%96%91%EB%B0%B0%EC%B6%94%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "닭안심",
+          "250g"
+         ],
+         [
+          "양배추",
+          "300g"
+         ],
+         [
+          "마늘",
+          "3쪽"
+         ]
+        ],
+        "extra": [
+         "올리브유 1큰술",
+         "후추 약간"
+        ],
+        "minutes": 20
        }
       ]
      },
@@ -1314,7 +2963,30 @@
         "warn": "국물 절반만, 고춧가루·젓갈 줄이기",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%84%EB%8B%A4%EB%A6%AC%20%EB%A7%91%EC%9D%80%ED%83%95"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%84%EB%8B%A4%EB%A6%AC%20%EB%A7%91%EC%9D%80%ED%83%95",
+        "servings": 3,
+        "amts": [
+         [
+          "도다리",
+          "300g"
+         ],
+         [
+          "무",
+          "400g"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ],
+         [
+          "쑥갓",
+          "50g"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "봄동 겉절이+두부 부침",
@@ -1327,7 +2999,27 @@
         "warn": "겉절이 양념 짜지 않게, 설탕 대신 사과즙 소량",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B4%84%EB%8F%99%20%EA%B2%89%EC%A0%88%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B4%84%EB%8F%99%20%EA%B2%89%EC%A0%88%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "봄동",
+          "300g"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "들기름",
+          "1큰술"
+         ]
+        ],
+        "extra": [
+         "식초 1큰술",
+         "볶은 참깨 1큰술"
+        ],
+        "minutes": 15
        },
        {
         "name": "소고기 달래 채소 볶음",
@@ -1340,7 +3032,24 @@
         "warn": "저염간장 소량, 기름 적게",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%8B%AC%EB%9E%98%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%8B%AC%EB%9E%98%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "달래",
+          "100g"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [],
+        "minutes": 20
        }
       ]
      },
@@ -1357,7 +3066,23 @@
         "warn": "두릅은 충분히 데치기, 고등어는 소금 생략",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%EA%B5%AC%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%EA%B5%AC%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "고등어",
+          "1마리(손질 후 약 400g)"
+         ],
+         [
+          "두릅",
+          "200g"
+         ]
+        ],
+        "extra": [
+         "식초 1큰술",
+         "올리브유 1작은술(팬 코팅용, 소금 없이)"
+        ],
+        "minutes": 20
        },
        {
         "name": "양배추 두부 쌈",
@@ -1370,7 +3095,24 @@
         "warn": "쌈장 아주 소량",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%96%91%EB%B0%B0%EC%B6%94%EC%8C%88%20%EB%91%90%EB%B6%80"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%96%91%EB%B0%B0%EC%B6%94%EC%8C%88%20%EB%91%90%EB%B6%80",
+        "servings": 3,
+        "amts": [
+         [
+          "양배추",
+          "300g"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "쌈장(저염)",
+          "1큰술"
+         ]
+        ],
+        "extra": [],
+        "minutes": 15
        },
        {
         "name": "닭가슴살 봄동 샐러드",
@@ -1383,7 +3125,27 @@
         "warn": "드레싱 소금 없이",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EC%83%90%EB%9F%AC%EB%93%9C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EC%83%90%EB%9F%AC%EB%93%9C",
+        "servings": 3,
+        "amts": [
+         [
+          "닭가슴살",
+          "250g"
+         ],
+         [
+          "봄동",
+          "300g"
+         ],
+         [
+          "방울토마토",
+          "6개"
+         ]
+        ],
+        "extra": [
+         "올리브유 1큰술",
+         "레몬즙 1큰술"
+        ],
+        "minutes": 15
        }
       ]
      },
@@ -1401,7 +3163,26 @@
         "warn": "국간장 최소, 국물 절반만",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%83%89%EC%9D%B4%20%EB%8B%AC%EA%B1%80%EA%B5%AD"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%83%89%EC%9D%B4%20%EB%8B%AC%EA%B1%80%EA%B5%AD",
+        "servings": 3,
+        "amts": [
+         [
+          "냉이",
+          "150g"
+         ],
+         [
+          "달걀",
+          "3개"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "도다리구이+양배추 샐러드",
@@ -1414,7 +3195,26 @@
         "warn": "생선 소금 생략",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%84%EB%8B%A4%EB%A6%AC%EA%B5%AC%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%84%EB%8B%A4%EB%A6%AC%EA%B5%AC%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "도다리",
+          "300g"
+         ],
+         [
+          "양배추",
+          "300g"
+         ],
+         [
+          "레몬",
+          "1/2개"
+         ]
+        ],
+        "extra": [
+         "올리브유 1작은술(팬 코팅용, 소금 없이)"
+        ],
+        "minutes": 20
        },
        {
         "name": "돼지안심 양배추 수육",
@@ -1427,7 +3227,24 @@
         "warn": "지방 적은 부위, 쌈장 대신 마늘 소스",
         "emoji": "🍖",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EC%88%98%EC%9C%A1"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EC%88%98%EC%9C%A1",
+        "servings": 3,
+        "amts": [
+         [
+          "돼지안심",
+          "250g"
+         ],
+         [
+          "양배추",
+          "300g"
+         ],
+         [
+          "마늘",
+          "3쪽"
+         ]
+        ],
+        "extra": [],
+        "minutes": 25
        }
       ]
      },
@@ -1444,7 +3261,23 @@
         "warn": "양념 최소",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "삼치",
+          "3토막(약 300g)"
+         ],
+         [
+          "봄동",
+          "300g"
+         ]
+        ],
+        "extra": [
+         "볶은 참깨 1큰술",
+         "올리브유 1작은술(팬 코팅용, 소금 없이)"
+        ],
+        "minutes": 20
        },
        {
         "name": "두부 달래 양념 비빔",
@@ -1456,7 +3289,23 @@
         "warn": "간장은 한 스푼 이하",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EB%9E%98%20%EB%91%90%EB%B6%80"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EB%9E%98%20%EB%91%90%EB%B6%80",
+        "servings": 3,
+        "amts": [
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "달래",
+          "100g"
+         ]
+        ],
+        "extra": [
+         "저염간장 1작은술",
+         "참기름 1작은술"
+        ],
+        "minutes": 15
        },
        {
         "name": "닭 양배추 맑은 수프",
@@ -1469,7 +3318,26 @@
         "warn": "국물 위주로 짜지 않게",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%20%EC%96%91%EB%B0%B0%EC%B6%94%20%EC%88%98%ED%94%84"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%20%EC%96%91%EB%B0%B0%EC%B6%94%20%EC%88%98%ED%94%84",
+        "servings": 3,
+        "amts": [
+         [
+          "닭가슴살",
+          "250g"
+         ],
+         [
+          "양배추",
+          "300g"
+         ],
+         [
+          "당근",
+          "1/3개(50g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        }
       ]
      },
@@ -1486,7 +3354,23 @@
         "warn": "두릅은 충분히 데치기",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%A6%85%20%EB%91%90%EB%B6%80%20%EB%AC%B4%EC%B9%A8"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%A6%85%20%EB%91%90%EB%B6%80%20%EB%AC%B4%EC%B9%A8",
+        "servings": 3,
+        "amts": [
+         [
+          "두릅",
+          "200g"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ]
+        ],
+        "extra": [
+         "볶은 참깨 1큰술",
+         "들기름 1큰술"
+        ],
+        "minutes": 15
        },
        {
         "name": "도다리 미역국",
@@ -1499,7 +3383,26 @@
         "warn": "국간장 최소, 국물 절반만",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%84%EB%8B%A4%EB%A6%AC%20%EB%AF%B8%EC%97%AD%EA%B5%AD"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%84%EB%8B%A4%EB%A6%AC%20%EB%AF%B8%EC%97%AD%EA%B5%AD",
+        "servings": 3,
+        "amts": [
+         [
+          "도다리",
+          "300g"
+         ],
+         [
+          "마른미역",
+          "15g(불리기 전)"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 30
        },
        {
         "name": "소고기 양배추 전골(저염)",
@@ -1512,7 +3415,26 @@
         "warn": "국물은 거의 마시지 않기",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%96%91%EB%B0%B0%EC%B6%94%20%EC%A0%84%EA%B3%A8"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%96%91%EB%B0%B0%EC%B6%94%20%EC%A0%84%EA%B3%A8",
+        "servings": 3,
+        "amts": [
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "양배추",
+          "300g"
+         ],
+         [
+          "새송이",
+          "2개(약 130g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 2컵(400ml)"
+        ],
+        "minutes": 25
        }
       ]
      },
@@ -1530,7 +3452,28 @@
         "warn": "양념 줄이고 육수로 보완, 국물 남기기",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EC%A1%B0%EB%A6%BC%20%EC%A0%80%EC%97%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EC%A1%B0%EB%A6%BC%20%EC%A0%80%EC%97%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "고등어",
+          "1마리(손질 후 약 400g)"
+         ],
+         [
+          "양배추",
+          "300g"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "물 또는 멸치다시마 육수 1/2컵(100ml)",
+         "저염간장 1큰술",
+         "다진 마늘 1작은술"
+        ],
+        "minutes": 30
        },
        {
         "name": "두릅 달걀 채소찜",
@@ -1543,7 +3486,24 @@
         "warn": "소금 대신 육수",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EA%B1%80%EC%B0%9C%20%EC%B1%84%EC%86%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EA%B1%80%EC%B0%9C%20%EC%B1%84%EC%86%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "두릅",
+          "200g"
+         ],
+         [
+          "달걀",
+          "4개"
+         ],
+         [
+          "당근",
+          "1/3개(50g)"
+         ]
+        ],
+        "extra": [],
+        "minutes": 20
        },
        {
         "name": "닭안심 냉이 볶음",
@@ -1556,7 +3516,26 @@
         "warn": "간은 후추·마늘 위주",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%83%89%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%83%89%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "닭안심",
+          "250g"
+         ],
+         [
+          "냉이",
+          "150g"
+         ],
+         [
+          "마늘",
+          "3쪽"
+         ]
+        ],
+        "extra": [
+         "후추 약간"
+        ],
+        "minutes": 20
        }
       ]
      }
@@ -1576,7 +3555,26 @@
         "warn": "된장 양 줄이기, 국물 절반만",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B4%84%EB%8F%99%20%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B4%84%EB%8F%99%20%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "봄동",
+          "300g"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "저염된장",
+          "1큰술"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "도다리 무 조림(저염)",
@@ -1589,7 +3587,28 @@
         "warn": "양념 줄이고 육수로 보완, 국물 남기기",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%84%EB%8B%A4%EB%A6%AC%20%EB%AC%B4%EC%A1%B0%EB%A6%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%84%EB%8B%A4%EB%A6%AC%20%EB%AC%B4%EC%A1%B0%EB%A6%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "도다리",
+          "300g"
+         ],
+         [
+          "무",
+          "400g"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "물 또는 멸치다시마 육수 1/2컵(100ml)",
+         "저염간장 1큰술",
+         "다진 마늘 1작은술"
+        ],
+        "minutes": 30
        },
        {
         "name": "닭가슴살 양배추 롤",
@@ -1602,7 +3621,24 @@
         "warn": "소스 소금 없이(식초·레몬)",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%96%91%EB%B0%B0%EC%B6%94%EB%A1%A4%20%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%96%91%EB%B0%B0%EC%B6%94%EB%A1%A4%20%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "닭가슴살",
+          "250g"
+         ],
+         [
+          "양배추",
+          "300g"
+         ],
+         [
+          "당근",
+          "1/3개(50g)"
+         ]
+        ],
+        "extra": [],
+        "minutes": 25
        }
       ]
      },
@@ -1620,7 +3656,26 @@
         "warn": "국간장 최소, 국물 절반만",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%83%89%EC%9D%B4%EA%B5%AD%20%EB%A7%91%EC%9D%80"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%83%89%EC%9D%B4%EA%B5%AD%20%EB%A7%91%EC%9D%80",
+        "servings": 3,
+        "amts": [
+         [
+          "냉이",
+          "150g"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "두릅 소고기 볶음",
@@ -1633,7 +3688,26 @@
         "warn": "두릅은 충분히 데치기, 기름 적게",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%A6%85%20%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%A6%85%20%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "두릅",
+          "200g"
+         ],
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "저염간장 1작은술"
+        ],
+        "minutes": 20
        },
        {
         "name": "달래 두부 부침",
@@ -1646,7 +3720,24 @@
         "warn": "기름 적게, 소금 대신 달래 향",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EB%9E%98%20%EB%91%90%EB%B6%80%20%EB%B6%80%EC%B9%A8"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EB%9E%98%20%EB%91%90%EB%B6%80%20%EB%B6%80%EC%B9%A8",
+        "servings": 3,
+        "amts": [
+         [
+          "달래",
+          "100g"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "들기름",
+          "1큰술"
+         ]
+        ],
+        "extra": [],
+        "minutes": 20
        }
       ]
      },
@@ -1663,7 +3754,24 @@
         "warn": "고등어 소금 생략, 겉절이 양념 약하게",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%EA%B5%AC%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%EA%B5%AC%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "고등어",
+          "1마리(손질 후 약 400g)"
+         ],
+         [
+          "봄동",
+          "300g"
+         ]
+        ],
+        "extra": [
+         "식초 1큰술",
+         "볶은 참깨 1큰술",
+         "올리브유 1작은술(팬 코팅용, 소금 없이)"
+        ],
+        "minutes": 20
        },
        {
         "name": "양배추 달걀 볶음",
@@ -1676,7 +3784,26 @@
         "warn": "기름 적게, 소금 대신 후추",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%96%91%EB%B0%B0%EC%B6%94%20%EB%8B%AC%EA%B1%80%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%96%91%EB%B0%B0%EC%B6%94%20%EB%8B%AC%EA%B1%80%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "양배추",
+          "300g"
+         ],
+         [
+          "달걀",
+          "4개"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "후추 약간"
+        ],
+        "minutes": 20
        },
        {
         "name": "돼지안심 냉이 볶음",
@@ -1689,7 +3816,26 @@
         "warn": "지방 적은 부위, 간은 후추·마늘 위주",
         "emoji": "🍽",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EB%83%89%EC%9D%B4%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EB%83%89%EC%9D%B4%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "돼지안심",
+          "250g"
+         ],
+         [
+          "냉이",
+          "150g"
+         ],
+         [
+          "마늘",
+          "3쪽"
+         ]
+        ],
+        "extra": [
+         "후추 약간"
+        ],
+        "minutes": 20
        }
       ]
      },
@@ -1707,7 +3853,26 @@
         "warn": "국물 절반만, 생선은 충분히 익히기",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%84%EB%8B%A4%EB%A6%AC%20%EB%A7%91%EC%9D%80%ED%83%95"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%84%EB%8B%A4%EB%A6%AC%20%EB%A7%91%EC%9D%80%ED%83%95",
+        "servings": 3,
+        "amts": [
+         [
+          "도다리",
+          "300g"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "봄동 달걀찜",
@@ -1720,7 +3885,26 @@
         "warn": "소금 대신 육수, 달걀은 완전히 익히기",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B4%84%EB%8F%99%20%EB%8B%AC%EA%B1%80%EC%B0%9C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B4%84%EB%8F%99%20%EB%8B%AC%EA%B1%80%EC%B0%9C",
+        "servings": 3,
+        "amts": [
+         [
+          "봄동",
+          "300g"
+         ],
+         [
+          "달걀",
+          "4개"
+         ],
+         [
+          "당근",
+          "1/3개(50g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 1/2컵(100ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "소고기 양배추 볶음",
@@ -1733,7 +3917,24 @@
         "warn": "저염간장 소량, 기름 적게",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%96%91%EB%B0%B0%EC%B6%94%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%96%91%EB%B0%B0%EC%B6%94%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "양배추",
+          "300g"
+         ],
+         [
+          "새송이",
+          "2개(약 130g)"
+         ]
+        ],
+        "extra": [],
+        "minutes": 20
        }
       ]
      },
@@ -1750,7 +3951,24 @@
         "warn": "양념장 간장은 한 스푼 이하",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "삼치",
+          "3토막(약 300g)"
+         ],
+         [
+          "달래",
+          "100g"
+         ]
+        ],
+        "extra": [
+         "식초 1큰술",
+         "볶은 참깨 1큰술",
+         "올리브유 1작은술(팬 코팅용, 소금 없이)"
+        ],
+        "minutes": 20
        },
        {
         "name": "두릅 두부 구이",
@@ -1762,7 +3980,24 @@
         "warn": "두릅은 충분히 익히기, 소스 생략",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%A6%85%20%EB%91%90%EB%B6%80"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%A6%85%20%EB%91%90%EB%B6%80",
+        "servings": 3,
+        "amts": [
+         [
+          "두릅",
+          "200g"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ]
+        ],
+        "extra": [
+         "볶은 참깨 1큰술",
+         "올리브유 1큰술",
+         "후추 약간"
+        ],
+        "minutes": 20
        },
        {
         "name": "닭안심 봄동 볶음",
@@ -1775,7 +4010,26 @@
         "warn": "간은 후추·마늘 위주",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%B4%84%EB%8F%99%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%B4%84%EB%8F%99%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "닭안심",
+          "250g"
+         ],
+         [
+          "봄동",
+          "300g"
+         ],
+         [
+          "마늘",
+          "3쪽"
+         ]
+        ],
+        "extra": [
+         "후추 약간"
+        ],
+        "minutes": 20
        }
       ]
      },
@@ -1793,7 +4047,26 @@
         "warn": "기름 적게, 소금 대신 후추",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%83%89%EC%9D%B4%20%EB%8B%AC%EA%B1%80%EB%A7%90%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%83%89%EC%9D%B4%20%EB%8B%AC%EA%B1%80%EB%A7%90%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "냉이",
+          "150g"
+         ],
+         [
+          "달걀",
+          "4개"
+         ],
+         [
+          "당근",
+          "1/3개(50g)"
+         ]
+        ],
+        "extra": [
+         "후추 약간"
+        ],
+        "minutes": 15
        },
        {
         "name": "양배추 두부 된장국",
@@ -1806,7 +4079,26 @@
         "warn": "된장 양 줄이기, 국물 절반만",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%96%91%EB%B0%B0%EC%B6%94%20%EB%90%9C%EC%9E%A5%EA%B5%AD"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%96%91%EB%B0%B0%EC%B6%94%20%EB%90%9C%EC%9E%A5%EA%B5%AD",
+        "servings": 3,
+        "amts": [
+         [
+          "양배추",
+          "300g"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "저염된장",
+          "1큰술"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "소고기 봄동 샤브(저염)",
@@ -1819,7 +4111,26 @@
         "warn": "소스 소금 없이(식초·레몬), 국물은 마시지 않기",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B4%84%EB%8F%99%20%EC%83%A4%EB%B8%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B4%84%EB%8F%99%20%EC%83%A4%EB%B8%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "봄동",
+          "300g"
+         ],
+         [
+          "새송이",
+          "2개(약 130g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 2컵(400ml)"
+        ],
+        "minutes": 25
        }
       ]
      },
@@ -1837,7 +4148,24 @@
         "warn": "소금 없이, 소스는 식초·레몬",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%20%EC%96%91%EB%B0%B0%EC%B6%94%20%EC%B0%9C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%20%EC%96%91%EB%B0%B0%EC%B6%94%20%EC%B0%9C",
+        "servings": 3,
+        "amts": [
+         [
+          "삼치",
+          "3토막(약 300g)"
+         ],
+         [
+          "양배추",
+          "300g"
+         ],
+         [
+          "마늘",
+          "3쪽"
+         ]
+        ],
+        "extra": [],
+        "minutes": 25
        },
        {
         "name": "달래 새송이 오믈렛",
@@ -1850,7 +4178,24 @@
         "warn": "기름 적게, 달걀은 완전히 익히기",
         "emoji": "🍽",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EB%9E%98%20%EB%8B%AC%EA%B1%80%20%EC%98%A4%EB%AF%88%EB%A0%9B"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EB%9E%98%20%EB%8B%AC%EA%B1%80%20%EC%98%A4%EB%AF%88%EB%A0%9B",
+        "servings": 3,
+        "amts": [
+         [
+          "달래",
+          "100g"
+         ],
+         [
+          "달걀",
+          "2개"
+         ],
+         [
+          "새송이",
+          "3개(약 200g)"
+         ]
+        ],
+        "extra": [],
+        "minutes": 15
        },
        {
         "name": "닭안심 두릅 볶음",
@@ -1863,7 +4208,26 @@
         "warn": "두릅은 충분히 데치기, 간은 후추 위주",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%91%90%EB%A6%85%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%91%90%EB%A6%85%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "닭안심",
+          "250g"
+         ],
+         [
+          "두릅",
+          "200g"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "후추 약간"
+        ],
+        "minutes": 20
        }
       ]
      }
@@ -1893,7 +4257,30 @@
        "warn": "된장 양 줄이기, 국물은 절반만",
        "emoji": "🥘",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC",
+       "servings": 3,
+       "amts": [
+        [
+         "애호박",
+         "1개(300g)"
+        ],
+        [
+         "두부",
+         "1모(300g)"
+        ],
+        [
+         "양파",
+         "1/2개(100g)"
+        ],
+        [
+         "저염된장",
+         "1큰술"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 3컵(600ml)"
+       ],
+       "minutes": 20
       },
       {
        "name": "오이 닭가슴살 냉채",
@@ -1906,7 +4293,26 @@
        "warn": "겨자·간장 소스는 아주 소량",
        "emoji": "🍗",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EC%98%A4%EC%9D%B4%20%EB%83%89%EC%B1%84"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EC%98%A4%EC%9D%B4%20%EB%83%89%EC%B1%84",
+       "servings": 3,
+       "amts": [
+        [
+         "오이",
+         "2개(300g)"
+        ],
+        [
+         "닭가슴살",
+         "250g"
+        ],
+        [
+         "식초",
+         "1큰술"
+        ]
+       ],
+       "extra": [
+        "볶은 참깨 1큰술"
+       ],
+       "minutes": 15
       },
       {
        "name": "고등어구이+열무 겉절이",
@@ -1918,7 +4324,24 @@
        "warn": "열무 양념 짜지 않게, 고등어 소금 생략",
        "emoji": "🐟",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%EA%B5%AC%EC%9D%B4"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%EA%B5%AC%EC%9D%B4",
+       "servings": 3,
+       "amts": [
+        [
+         "고등어",
+         "1마리(손질 후 약 400g)"
+        ],
+        [
+         "열무",
+         "300g"
+        ]
+       ],
+       "extra": [
+        "식초 1큰술",
+        "고춧가루 1/2작은술",
+        "올리브유 1작은술(팬 코팅용, 소금 없이)"
+       ],
+       "minutes": 20
       }
      ]
     },
@@ -1936,7 +4359,26 @@
        "warn": "국간장 최소, 달걀은 완전히 익히기",
        "emoji": "🥚",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%8B%AC%EA%B1%80%EA%B5%AD"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%8B%AC%EA%B1%80%EA%B5%AD",
+       "servings": 3,
+       "amts": [
+        [
+         "콩나물",
+         "300g"
+        ],
+        [
+         "달걀",
+         "3개"
+        ],
+        [
+         "대파",
+         "1대(50g)"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 3컵(600ml)"
+       ],
+       "minutes": 20
       },
       {
        "name": "애호박 달걀 볶음",
@@ -1949,7 +4391,26 @@
        "warn": "기름 적게, 소금 대신 후추",
        "emoji": "🥚",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%EB%B3%B6%EC%9D%8C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%EB%B3%B6%EC%9D%8C",
+       "servings": 3,
+       "amts": [
+        [
+         "애호박",
+         "1개(300g)"
+        ],
+        [
+         "달걀",
+         "4개"
+        ],
+        [
+         "양파",
+         "1/2개(100g)"
+        ]
+       ],
+       "extra": [
+        "후추 약간"
+       ],
+       "minutes": 20
       },
       {
        "name": "소고기 오이 볶음",
@@ -1962,7 +4423,24 @@
        "warn": "저염간장 소량, 기름 적게",
        "emoji": "🥩",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%98%A4%EC%9D%B4%20%EB%B3%B6%EC%9D%8C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%98%A4%EC%9D%B4%20%EB%B3%B6%EC%9D%8C",
+       "servings": 3,
+       "amts": [
+        [
+         "소고기 우둔",
+         "250g"
+        ],
+        [
+         "오이",
+         "2개(300g)"
+        ],
+        [
+         "마늘",
+         "3쪽"
+        ]
+       ],
+       "extra": [],
+       "minutes": 20
       }
      ]
     },
@@ -1980,7 +4458,24 @@
        "warn": "기름 걷기, 소금은 따로 찍어 먹지 않기",
        "emoji": "🍗",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EB%B0%B1%EC%88%99%20%EA%BB%8D%EC%A7%88%20%EC%A0%9C%EA%B1%B0"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EB%B0%B1%EC%88%99%20%EA%BB%8D%EC%A7%88%20%EC%A0%9C%EA%B1%B0",
+       "servings": 3,
+       "amts": [
+        [
+         "닭",
+         "1마리(약 800g, 껍질 제거)"
+        ],
+        [
+         "대파",
+         "1대(50g)"
+        ],
+        [
+         "마늘",
+         "3쪽"
+        ]
+       ],
+       "extra": [],
+       "minutes": 60
       },
       {
        "name": "두부 오이 냉국",
@@ -1993,7 +4488,26 @@
        "warn": "육수는 싱겁게, 간장·소금 거의 생략",
        "emoji": "🥘",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%98%A4%EC%9D%B4%EB%83%89%EA%B5%AD%20%EC%A0%80%EC%97%BC"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%98%A4%EC%9D%B4%EB%83%89%EA%B5%AD%20%EC%A0%80%EC%97%BC",
+       "servings": 3,
+       "amts": [
+        [
+         "두부",
+         "1모(300g)"
+        ],
+        [
+         "오이",
+         "2개(300g)"
+        ],
+        [
+         "식초",
+         "1큰술"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 3컵(600ml)"
+       ],
+       "minutes": 20
       },
       {
        "name": "열무 두부 비빔",
@@ -2006,7 +4520,26 @@
        "warn": "고추장 생략 또는 아주 소량",
        "emoji": "🥘",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B4%EB%AC%B4%20%EB%91%90%EB%B6%80%20%EB%B9%84%EB%B9%94"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B4%EB%AC%B4%20%EB%91%90%EB%B6%80%20%EB%B9%84%EB%B9%94",
+       "servings": 3,
+       "amts": [
+        [
+         "열무",
+         "300g"
+        ],
+        [
+         "두부",
+         "1모(300g)"
+        ],
+        [
+         "들기름",
+         "1큰술"
+        ]
+       ],
+       "extra": [
+        "볶은 참깨 1큰술"
+       ],
+       "minutes": 15
       }
      ]
     },
@@ -2024,7 +4557,26 @@
        "warn": "국물 절반만, 생선은 충분히 익히기",
        "emoji": "🍲",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%AF%BC%EC%96%B4%ED%83%95%20%EB%A7%91%EC%9D%80"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%AF%BC%EC%96%B4%ED%83%95%20%EB%A7%91%EC%9D%80",
+       "servings": 3,
+       "amts": [
+        [
+         "민어",
+         "300g"
+        ],
+        [
+         "애호박",
+         "1/2개(150g)"
+        ],
+        [
+         "대파",
+         "1대(50g)"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 3컵(600ml)"
+       ],
+       "minutes": 20
       },
       {
        "name": "콩나물 두부 무침",
@@ -2036,7 +4588,23 @@
        "warn": "콩나물은 충분히 익히기, 소금 최소",
        "emoji": "🥘",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%91%90%EB%B6%80%20%EB%AC%B4%EC%B9%A8"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%91%90%EB%B6%80%20%EB%AC%B4%EC%B9%A8",
+       "servings": 3,
+       "amts": [
+        [
+         "콩나물",
+         "300g"
+        ],
+        [
+         "두부",
+         "1모(300g)"
+        ]
+       ],
+       "extra": [
+        "볶은 참깨 1큰술",
+        "들기름 1큰술"
+       ],
+       "minutes": 15
       },
       {
        "name": "돼지안심 오이 샐러드",
@@ -2049,7 +4617,27 @@
        "warn": "지방 적은 부위, 드레싱 소금 없이",
        "emoji": "🥗",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EC%83%90%EB%9F%AC%EB%93%9C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EC%83%90%EB%9F%AC%EB%93%9C",
+       "servings": 3,
+       "amts": [
+        [
+         "돼지안심",
+         "250g"
+        ],
+        [
+         "오이",
+         "2개(300g)"
+        ],
+        [
+         "양파",
+         "1/2개(100g)"
+        ]
+       ],
+       "extra": [
+        "식초 1큰술",
+        "올리브유 1큰술"
+       ],
+       "minutes": 15
       }
      ]
     },
@@ -2066,7 +4654,24 @@
        "warn": "양념 최소",
        "emoji": "🐟",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4",
+       "servings": 3,
+       "amts": [
+        [
+         "삼치",
+         "3토막(약 300g)"
+        ],
+        [
+         "오이",
+         "2개(300g)"
+        ]
+       ],
+       "extra": [
+        "식초 1큰술",
+        "볶은 참깨 1큰술",
+        "올리브유 1작은술(팬 코팅용, 소금 없이)"
+       ],
+       "minutes": 20
       },
       {
        "name": "애호박 달걀찜",
@@ -2079,7 +4684,24 @@
        "warn": "소금 대신 육수, 달걀은 완전히 익히기",
        "emoji": "🥚",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%EC%B0%9C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%EC%B0%9C",
+       "servings": 3,
+       "amts": [
+        [
+         "애호박",
+         "1개(300g)"
+        ],
+        [
+         "달걀",
+         "4개"
+        ],
+        [
+         "당근",
+         "1/3개(50g)"
+        ]
+       ],
+       "extra": [],
+       "minutes": 20
       },
       {
        "name": "닭안심 콩나물 볶음",
@@ -2092,7 +4714,26 @@
        "warn": "간은 후추·마늘 위주",
        "emoji": "🍗",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%B3%B6%EC%9D%8C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%B3%B6%EC%9D%8C",
+       "servings": 3,
+       "amts": [
+        [
+         "닭안심",
+         "250g"
+        ],
+        [
+         "콩나물",
+         "300g"
+        ],
+        [
+         "마늘",
+         "3쪽"
+        ]
+       ],
+       "extra": [
+        "후추 약간"
+       ],
+       "minutes": 15
       }
      ]
     },
@@ -2110,7 +4751,28 @@
        "warn": "양념 줄이고 육수로 보완, 국물 남기기",
        "emoji": "🐟",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EC%95%A0%ED%98%B8%EB%B0%95%20%EC%A1%B0%EB%A6%BC"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EC%95%A0%ED%98%B8%EB%B0%95%20%EC%A1%B0%EB%A6%BC",
+       "servings": 3,
+       "amts": [
+        [
+         "고등어",
+         "1마리(손질 후 약 400g)"
+        ],
+        [
+         "애호박",
+         "1개(300g)"
+        ],
+        [
+         "양파",
+         "1/2개(100g)"
+        ]
+       ],
+       "extra": [
+        "물 또는 멸치다시마 육수 1/2컵(100ml)",
+        "저염간장 1큰술",
+        "다진 마늘 1작은술"
+       ],
+       "minutes": 30
       },
       {
        "name": "열무 두부 된장국",
@@ -2123,7 +4785,26 @@
        "warn": "된장 양 줄이기, 국물 절반만",
        "emoji": "🥘",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B4%EB%AC%B4%20%EB%90%9C%EC%9E%A5%EA%B5%AD"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B4%EB%AC%B4%20%EB%90%9C%EC%9E%A5%EA%B5%AD",
+       "servings": 3,
+       "amts": [
+        [
+         "열무",
+         "300g"
+        ],
+        [
+         "두부",
+         "1모(300g)"
+        ],
+        [
+         "저염된장",
+         "1큰술"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 3컵(600ml)"
+       ],
+       "minutes": 20
       },
       {
        "name": "소고기 애호박 전골(저염)",
@@ -2136,7 +4817,26 @@
        "warn": "국물은 거의 마시지 않기",
        "emoji": "🥩",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%95%A0%ED%98%B8%EB%B0%95%20%EC%A0%84%EA%B3%A8"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%95%A0%ED%98%B8%EB%B0%95%20%EC%A0%84%EA%B3%A8",
+       "servings": 3,
+       "amts": [
+        [
+         "소고기 우둔",
+         "250g"
+        ],
+        [
+         "애호박",
+         "1개(300g)"
+        ],
+        [
+         "새송이",
+         "2개(약 130g)"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 2컵(400ml)"
+       ],
+       "minutes": 25
       }
      ]
     },
@@ -2154,7 +4854,27 @@
        "warn": "육수는 싱겁게, 소금·간장 생략",
        "emoji": "🍗",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%AF%B8%EC%97%AD%20%EC%98%A4%EC%9D%B4%20%EB%83%89%EA%B5%AD"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%AF%B8%EC%97%AD%20%EC%98%A4%EC%9D%B4%20%EB%83%89%EA%B5%AD",
+       "servings": 3,
+       "amts": [
+        [
+         "마른미역",
+         "15g(불리기 전)"
+        ],
+        [
+         "오이",
+         "2개(300g)"
+        ],
+        [
+         "닭가슴살",
+         "250g"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 3컵(600ml)",
+        "식초 1큰술"
+       ],
+       "minutes": 20
       },
       {
        "name": "애호박 옥수수 달걀 오믈렛",
@@ -2167,7 +4887,24 @@
        "warn": "옥수수는 당질이라 한 숟가락 정도로",
        "emoji": "🥚",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%20%EC%98%A4%EB%AF%88%EB%A0%9B"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%20%EC%98%A4%EB%AF%88%EB%A0%9B",
+       "servings": 3,
+       "amts": [
+        [
+         "달걀",
+         "4개"
+        ],
+        [
+         "옥수수",
+         "3큰술(소량)"
+        ],
+        [
+         "애호박",
+         "1개(300g)"
+        ]
+       ],
+       "extra": [],
+       "minutes": 15
       },
       {
        "name": "콩나물 소고기국",
@@ -2180,7 +4917,27 @@
        "warn": "국간장 최소, 국물 절반만",
        "emoji": "🥩",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%82%98%EB%AC%BC%20%EC%86%8C%EA%B3%A0%EA%B8%B0%EA%B5%AD"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%82%98%EB%AC%BC%20%EC%86%8C%EA%B3%A0%EA%B8%B0%EA%B5%AD",
+       "servings": 3,
+       "amts": [
+        [
+         "콩나물",
+         "300g"
+        ],
+        [
+         "소고기 우둔",
+         "250g"
+        ],
+        [
+         "대파",
+         "1대(50g)"
+        ]
+       ],
+       "extra": [
+        "저염간장 1작은술",
+        "저염 국간장 1작은술"
+       ],
+       "minutes": 20
       }
      ]
     }
@@ -2202,7 +4959,30 @@
         "warn": "된장 양 줄이기, 국물은 절반만",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "애호박",
+          "1개(300g)"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ],
+         [
+          "저염된장",
+          "1큰술"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "오이 닭가슴살 냉채",
@@ -2215,7 +4995,26 @@
         "warn": "겨자·간장 소스는 아주 소량",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EC%98%A4%EC%9D%B4%20%EB%83%89%EC%B1%84"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EC%98%A4%EC%9D%B4%20%EB%83%89%EC%B1%84",
+        "servings": 3,
+        "amts": [
+         [
+          "오이",
+          "2개(300g)"
+         ],
+         [
+          "닭가슴살",
+          "250g"
+         ],
+         [
+          "식초",
+          "1큰술"
+         ]
+        ],
+        "extra": [
+         "볶은 참깨 1큰술"
+        ],
+        "minutes": 15
        },
        {
         "name": "고등어구이+열무 겉절이",
@@ -2227,7 +5026,24 @@
         "warn": "열무 양념 짜지 않게, 고등어 소금 생략",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%EA%B5%AC%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%EA%B5%AC%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "고등어",
+          "1마리(손질 후 약 400g)"
+         ],
+         [
+          "열무",
+          "300g"
+         ]
+        ],
+        "extra": [
+         "식초 1큰술",
+         "고춧가루 1/2작은술",
+         "올리브유 1작은술(팬 코팅용, 소금 없이)"
+        ],
+        "minutes": 20
        }
       ]
      },
@@ -2245,7 +5061,26 @@
         "warn": "국간장 최소, 달걀은 완전히 익히기",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%8B%AC%EA%B1%80%EA%B5%AD"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%8B%AC%EA%B1%80%EA%B5%AD",
+        "servings": 3,
+        "amts": [
+         [
+          "콩나물",
+          "300g"
+         ],
+         [
+          "달걀",
+          "3개"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "애호박 달걀 볶음",
@@ -2258,7 +5093,26 @@
         "warn": "기름 적게, 소금 대신 후추",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "애호박",
+          "1개(300g)"
+         ],
+         [
+          "달걀",
+          "4개"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "후추 약간"
+        ],
+        "minutes": 20
        },
        {
         "name": "소고기 오이 볶음",
@@ -2271,7 +5125,24 @@
         "warn": "저염간장 소량, 기름 적게",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%98%A4%EC%9D%B4%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%98%A4%EC%9D%B4%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "오이",
+          "2개(300g)"
+         ],
+         [
+          "마늘",
+          "3쪽"
+         ]
+        ],
+        "extra": [],
+        "minutes": 20
        }
       ]
      },
@@ -2289,7 +5160,24 @@
         "warn": "기름 걷기, 소금은 따로 찍어 먹지 않기",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EB%B0%B1%EC%88%99%20%EA%BB%8D%EC%A7%88%20%EC%A0%9C%EA%B1%B0"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EB%B0%B1%EC%88%99%20%EA%BB%8D%EC%A7%88%20%EC%A0%9C%EA%B1%B0",
+        "servings": 3,
+        "amts": [
+         [
+          "닭",
+          "1마리(약 800g, 껍질 제거)"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ],
+         [
+          "마늘",
+          "3쪽"
+         ]
+        ],
+        "extra": [],
+        "minutes": 60
        },
        {
         "name": "두부 오이 냉국",
@@ -2302,7 +5190,26 @@
         "warn": "육수는 싱겁게, 간장·소금 거의 생략",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%98%A4%EC%9D%B4%EB%83%89%EA%B5%AD%20%EC%A0%80%EC%97%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%98%A4%EC%9D%B4%EB%83%89%EA%B5%AD%20%EC%A0%80%EC%97%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "오이",
+          "2개(300g)"
+         ],
+         [
+          "식초",
+          "1큰술"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "열무 두부 비빔",
@@ -2315,7 +5222,26 @@
         "warn": "고추장 생략 또는 아주 소량",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B4%EB%AC%B4%20%EB%91%90%EB%B6%80%20%EB%B9%84%EB%B9%94"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B4%EB%AC%B4%20%EB%91%90%EB%B6%80%20%EB%B9%84%EB%B9%94",
+        "servings": 3,
+        "amts": [
+         [
+          "열무",
+          "300g"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "들기름",
+          "1큰술"
+         ]
+        ],
+        "extra": [
+         "볶은 참깨 1큰술"
+        ],
+        "minutes": 15
        }
       ]
      },
@@ -2333,7 +5259,26 @@
         "warn": "국물 절반만, 생선은 충분히 익히기",
         "emoji": "🍲",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%AF%BC%EC%96%B4%ED%83%95%20%EB%A7%91%EC%9D%80"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%AF%BC%EC%96%B4%ED%83%95%20%EB%A7%91%EC%9D%80",
+        "servings": 3,
+        "amts": [
+         [
+          "민어",
+          "300g"
+         ],
+         [
+          "애호박",
+          "1/2개(150g)"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "콩나물 두부 무침",
@@ -2345,7 +5290,23 @@
         "warn": "콩나물은 충분히 익히기, 소금 최소",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%91%90%EB%B6%80%20%EB%AC%B4%EC%B9%A8"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%91%90%EB%B6%80%20%EB%AC%B4%EC%B9%A8",
+        "servings": 3,
+        "amts": [
+         [
+          "콩나물",
+          "300g"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ]
+        ],
+        "extra": [
+         "볶은 참깨 1큰술",
+         "들기름 1큰술"
+        ],
+        "minutes": 15
        },
        {
         "name": "돼지안심 오이 샐러드",
@@ -2358,7 +5319,27 @@
         "warn": "지방 적은 부위, 드레싱 소금 없이",
         "emoji": "🥗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EC%83%90%EB%9F%AC%EB%93%9C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EC%83%90%EB%9F%AC%EB%93%9C",
+        "servings": 3,
+        "amts": [
+         [
+          "돼지안심",
+          "250g"
+         ],
+         [
+          "오이",
+          "2개(300g)"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "식초 1큰술",
+         "올리브유 1큰술"
+        ],
+        "minutes": 15
        }
       ]
      },
@@ -2375,7 +5356,24 @@
         "warn": "양념 최소",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "삼치",
+          "3토막(약 300g)"
+         ],
+         [
+          "오이",
+          "2개(300g)"
+         ]
+        ],
+        "extra": [
+         "식초 1큰술",
+         "볶은 참깨 1큰술",
+         "올리브유 1작은술(팬 코팅용, 소금 없이)"
+        ],
+        "minutes": 20
        },
        {
         "name": "애호박 달걀찜",
@@ -2388,7 +5386,24 @@
         "warn": "소금 대신 육수, 달걀은 완전히 익히기",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%EC%B0%9C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%EC%B0%9C",
+        "servings": 3,
+        "amts": [
+         [
+          "애호박",
+          "1개(300g)"
+         ],
+         [
+          "달걀",
+          "4개"
+         ],
+         [
+          "당근",
+          "1/3개(50g)"
+         ]
+        ],
+        "extra": [],
+        "minutes": 20
        },
        {
         "name": "닭안심 콩나물 볶음",
@@ -2401,7 +5416,26 @@
         "warn": "간은 후추·마늘 위주",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "닭안심",
+          "250g"
+         ],
+         [
+          "콩나물",
+          "300g"
+         ],
+         [
+          "마늘",
+          "3쪽"
+         ]
+        ],
+        "extra": [
+         "후추 약간"
+        ],
+        "minutes": 15
        }
       ]
      },
@@ -2419,7 +5453,28 @@
         "warn": "양념 줄이고 육수로 보완, 국물 남기기",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EC%95%A0%ED%98%B8%EB%B0%95%20%EC%A1%B0%EB%A6%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EC%95%A0%ED%98%B8%EB%B0%95%20%EC%A1%B0%EB%A6%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "고등어",
+          "1마리(손질 후 약 400g)"
+         ],
+         [
+          "애호박",
+          "1개(300g)"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "물 또는 멸치다시마 육수 1/2컵(100ml)",
+         "저염간장 1큰술",
+         "다진 마늘 1작은술"
+        ],
+        "minutes": 30
        },
        {
         "name": "열무 두부 된장국",
@@ -2432,7 +5487,26 @@
         "warn": "된장 양 줄이기, 국물 절반만",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B4%EB%AC%B4%20%EB%90%9C%EC%9E%A5%EA%B5%AD"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B4%EB%AC%B4%20%EB%90%9C%EC%9E%A5%EA%B5%AD",
+        "servings": 3,
+        "amts": [
+         [
+          "열무",
+          "300g"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "저염된장",
+          "1큰술"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "소고기 애호박 전골(저염)",
@@ -2445,7 +5519,26 @@
         "warn": "국물은 거의 마시지 않기",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%95%A0%ED%98%B8%EB%B0%95%20%EC%A0%84%EA%B3%A8"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%95%A0%ED%98%B8%EB%B0%95%20%EC%A0%84%EA%B3%A8",
+        "servings": 3,
+        "amts": [
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "애호박",
+          "1개(300g)"
+         ],
+         [
+          "새송이",
+          "2개(약 130g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 2컵(400ml)"
+        ],
+        "minutes": 25
        }
       ]
      },
@@ -2463,7 +5556,27 @@
         "warn": "육수는 싱겁게, 소금·간장 생략",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%AF%B8%EC%97%AD%20%EC%98%A4%EC%9D%B4%20%EB%83%89%EA%B5%AD"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%AF%B8%EC%97%AD%20%EC%98%A4%EC%9D%B4%20%EB%83%89%EA%B5%AD",
+        "servings": 3,
+        "amts": [
+         [
+          "마른미역",
+          "15g(불리기 전)"
+         ],
+         [
+          "오이",
+          "2개(300g)"
+         ],
+         [
+          "닭가슴살",
+          "250g"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)",
+         "식초 1큰술"
+        ],
+        "minutes": 20
        },
        {
         "name": "애호박 옥수수 달걀 오믈렛",
@@ -2476,7 +5589,24 @@
         "warn": "옥수수는 당질이라 한 숟가락 정도로",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%20%EC%98%A4%EB%AF%88%EB%A0%9B"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%20%EC%98%A4%EB%AF%88%EB%A0%9B",
+        "servings": 3,
+        "amts": [
+         [
+          "달걀",
+          "4개"
+         ],
+         [
+          "옥수수",
+          "3큰술(소량)"
+         ],
+         [
+          "애호박",
+          "1개(300g)"
+         ]
+        ],
+        "extra": [],
+        "minutes": 15
        },
        {
         "name": "콩나물 소고기국",
@@ -2489,7 +5619,27 @@
         "warn": "국간장 최소, 국물 절반만",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%82%98%EB%AC%BC%20%EC%86%8C%EA%B3%A0%EA%B8%B0%EA%B5%AD"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%82%98%EB%AC%BC%20%EC%86%8C%EA%B3%A0%EA%B8%B0%EA%B5%AD",
+        "servings": 3,
+        "amts": [
+         [
+          "콩나물",
+          "300g"
+         ],
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "저염간장 1작은술",
+         "저염 국간장 1작은술"
+        ],
+        "minutes": 20
        }
       ]
      }
@@ -2509,7 +5659,26 @@
         "warn": "국간장 최소, 달걀은 완전히 익히기",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%EA%B5%AD"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%EA%B5%AD",
+        "servings": 3,
+        "amts": [
+         [
+          "애호박",
+          "1개(300g)"
+         ],
+         [
+          "달걀",
+          "3개"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "닭가슴살 콩나물 냉채",
@@ -2522,7 +5691,27 @@
         "warn": "콩나물은 충분히 익히기, 소스 소금 없이",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%83%89%EC%B1%84"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%83%89%EC%B1%84",
+        "servings": 3,
+        "amts": [
+         [
+          "닭가슴살",
+          "250g"
+         ],
+         [
+          "콩나물",
+          "300g"
+         ],
+         [
+          "오이",
+          "1개(150g)"
+         ]
+        ],
+        "extra": [
+         "식초 1큰술",
+         "볶은 참깨 1큰술"
+        ],
+        "minutes": 15
        },
        {
         "name": "소고기 애호박 볶음",
@@ -2535,7 +5724,24 @@
         "warn": "저염간장 소량, 기름 적게",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "애호박",
+          "1개(300g)"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [],
+        "minutes": 20
        }
       ]
      },
@@ -2553,7 +5759,28 @@
         "warn": "양념 줄이고 육수로 보완, 국물 남기기",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EC%97%B4%EB%AC%B4%20%EC%A1%B0%EB%A6%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EC%97%B4%EB%AC%B4%20%EC%A1%B0%EB%A6%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "고등어",
+          "1마리(손질 후 약 400g)"
+         ],
+         [
+          "열무",
+          "300g"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "물 또는 멸치다시마 육수 1/2컵(100ml)",
+         "저염간장 1큰술",
+         "다진 마늘 1작은술"
+        ],
+        "minutes": 30
        },
        {
         "name": "두부 애호박 부침",
@@ -2565,7 +5792,23 @@
         "warn": "기름 적게, 소금 대신 후추",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%B6%80%EC%B9%A8"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%B6%80%EC%B9%A8",
+        "servings": 3,
+        "amts": [
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "애호박",
+          "1개(300g)"
+         ]
+        ],
+        "extra": [
+         "올리브유 1큰술",
+         "후추 약간"
+        ],
+        "minutes": 20
        },
        {
         "name": "닭가슴살 오이 냉국",
@@ -2578,7 +5821,26 @@
         "warn": "육수는 싱겁게, 간장·소금 생략",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EC%98%A4%EC%9D%B4%EB%83%89%EA%B5%AD"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EC%98%A4%EC%9D%B4%EB%83%89%EA%B5%AD",
+        "servings": 3,
+        "amts": [
+         [
+          "닭가슴살",
+          "250g"
+         ],
+         [
+          "오이",
+          "2개(300g)"
+         ],
+         [
+          "식초",
+          "1큰술"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        }
       ]
      },
@@ -2596,7 +5858,26 @@
         "warn": "국물 절반만, 생선은 충분히 익히기",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%AF%BC%EC%96%B4%ED%83%95%20%EB%A7%91%EC%9D%80"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%AF%BC%EC%96%B4%ED%83%95%20%EB%A7%91%EC%9D%80",
+        "servings": 3,
+        "amts": [
+         [
+          "민어",
+          "300g"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "콩나물 달걀찜",
@@ -2609,7 +5890,26 @@
         "warn": "콩나물은 충분히 익히기, 소금 대신 육수",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%8B%AC%EA%B1%80%EC%B0%9C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%8B%AC%EA%B1%80%EC%B0%9C",
+        "servings": 3,
+        "amts": [
+         [
+          "콩나물",
+          "300g"
+         ],
+         [
+          "달걀",
+          "4개"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 1/2컵(100ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "돼지안심 애호박 볶음",
@@ -2622,7 +5922,26 @@
         "warn": "지방 적은 부위, 간은 후추·마늘 위주",
         "emoji": "🍽",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "돼지안심",
+          "250g"
+         ],
+         [
+          "애호박",
+          "1개(300g)"
+         ],
+         [
+          "마늘",
+          "3쪽"
+         ]
+        ],
+        "extra": [
+         "후추 약간"
+        ],
+        "minutes": 20
        }
       ]
      },
@@ -2639,7 +5958,24 @@
         "warn": "열무 양념 짜지 않게, 삼치 소금 생략",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "삼치",
+          "3토막(약 300g)"
+         ],
+         [
+          "열무",
+          "300g"
+         ]
+        ],
+        "extra": [
+         "식초 1큰술",
+         "고춧가루 1/2작은술",
+         "올리브유 1작은술(팬 코팅용, 소금 없이)"
+        ],
+        "minutes": 20
        },
        {
         "name": "오이 두부 샐러드",
@@ -2652,7 +5988,26 @@
         "warn": "드레싱 소금 없이",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%98%A4%EC%9D%B4%20%EB%91%90%EB%B6%80%20%EC%83%90%EB%9F%AC%EB%93%9C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%98%A4%EC%9D%B4%20%EB%91%90%EB%B6%80%20%EC%83%90%EB%9F%AC%EB%93%9C",
+        "servings": 3,
+        "amts": [
+         [
+          "오이",
+          "2개(300g)"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "식초",
+          "1큰술"
+         ]
+        ],
+        "extra": [
+         "올리브유 1큰술"
+        ],
+        "minutes": 15
        },
        {
         "name": "닭안심 애호박 볶음",
@@ -2665,7 +6020,26 @@
         "warn": "껍질 없이, 간은 후추 위주",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EC%95%A0%ED%98%B8%EB%B0%95%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "닭안심",
+          "250g"
+         ],
+         [
+          "애호박",
+          "1개(300g)"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "후추 약간"
+        ],
+        "minutes": 20
        }
       ]
      },
@@ -2683,7 +6057,26 @@
         "warn": "국간장 최소, 국물 절반만",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%91%90%EB%B6%80%EA%B5%AD"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%91%90%EB%B6%80%EA%B5%AD",
+        "servings": 3,
+        "amts": [
+         [
+          "콩나물",
+          "300g"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "소고기 오이 샐러드",
@@ -2696,7 +6089,27 @@
         "warn": "드레싱 소금 없이, 소고기는 충분히 익히기",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%98%A4%EC%9D%B4%20%EC%83%90%EB%9F%AC%EB%93%9C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%98%A4%EC%9D%B4%20%EC%83%90%EB%9F%AC%EB%93%9C",
+        "servings": 3,
+        "amts": [
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "오이",
+          "2개(300g)"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "식초 1큰술",
+         "올리브유 1큰술"
+        ],
+        "minutes": 15
        },
        {
         "name": "열무 달걀 비빔",
@@ -2709,7 +6122,26 @@
         "warn": "고추장 생략 또는 아주 소량",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B4%EB%AC%B4%20%EB%B9%84%EB%B9%94"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B4%EB%AC%B4%20%EB%B9%84%EB%B9%94",
+        "servings": 3,
+        "amts": [
+         [
+          "열무",
+          "300g"
+         ],
+         [
+          "달걀",
+          "4개"
+         ],
+         [
+          "들기름",
+          "1큰술"
+         ]
+        ],
+        "extra": [
+         "볶은 참깨 1큰술"
+        ],
+        "minutes": 15
        }
       ]
      },
@@ -2727,7 +6159,28 @@
         "warn": "양념 줄이고 육수로 보완, 국물 남기기",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B0%80%EC%9E%90%EB%AF%B8%20%EC%95%A0%ED%98%B8%EB%B0%95%20%EC%A1%B0%EB%A6%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B0%80%EC%9E%90%EB%AF%B8%20%EC%95%A0%ED%98%B8%EB%B0%95%20%EC%A1%B0%EB%A6%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "가자미",
+          "3마리(소)"
+         ],
+         [
+          "애호박",
+          "1개(300g)"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "물 또는 멸치다시마 육수 1/2컵(100ml)",
+         "저염간장 1큰술",
+         "다진 마늘 1작은술"
+        ],
+        "minutes": 30
        },
        {
         "name": "미역 두부 냉국",
@@ -2740,7 +6193,27 @@
         "warn": "육수는 싱겁게, 소금·간장 생략",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%AF%B8%EC%97%AD%EB%83%89%EA%B5%AD%20%EB%91%90%EB%B6%80"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%AF%B8%EC%97%AD%EB%83%89%EA%B5%AD%20%EB%91%90%EB%B6%80",
+        "servings": 3,
+        "amts": [
+         [
+          "마른미역",
+          "15g(불리기 전)"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "오이",
+          "1개(150g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)",
+         "식초 1큰술"
+        ],
+        "minutes": 20
        },
        {
         "name": "닭 콩나물 맑은탕",
@@ -2753,7 +6226,24 @@
         "warn": "기름 걷기, 콩나물 충분히 익히기",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%20%EC%BD%A9%EB%82%98%EB%AC%BC%20%ED%83%95"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%20%EC%BD%A9%EB%82%98%EB%AC%BC%20%ED%83%95",
+        "servings": 3,
+        "amts": [
+         [
+          "닭",
+          "1/2마리(약 600g, 껍질 제거)"
+         ],
+         [
+          "콩나물",
+          "300g"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [],
+        "minutes": 20
        }
       ]
      },
@@ -2771,7 +6261,24 @@
         "warn": "양념 줄이기, 국물 남기기",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EC%BD%A9%EB%82%98%EB%AC%BC%20%EC%B0%9C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EC%BD%A9%EB%82%98%EB%AC%BC%20%EC%B0%9C",
+        "servings": 3,
+        "amts": [
+         [
+          "고등어",
+          "1마리(손질 후 약 400g)"
+         ],
+         [
+          "콩나물",
+          "300g"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [],
+        "minutes": 25
        },
        {
         "name": "옥수수 두부 달걀 볶음",
@@ -2784,7 +6291,24 @@
         "warn": "옥수수는 당질이라 소량만",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EB%8B%AC%EA%B1%80%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EB%8B%AC%EA%B1%80%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "달걀",
+          "4개"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "옥수수",
+          "3큰술(소량)"
+         ]
+        ],
+        "extra": [],
+        "minutes": 20
        },
        {
         "name": "소고기 콩나물 볶음",
@@ -2797,7 +6321,24 @@
         "warn": "저염간장 소량, 콩나물은 충분히 익히기",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%BD%A9%EB%82%98%EB%AC%BC%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "콩나물",
+          "300g"
+         ],
+         [
+          "마늘",
+          "3쪽"
+         ]
+        ],
+        "extra": [],
+        "minutes": 15
        }
       ]
      }
@@ -2825,7 +6366,24 @@
        "warn": "전어는 충분히 익히기(회 금지), 소금 생략",
        "emoji": "🍽",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%A0%84%EC%96%B4%EA%B5%AC%EC%9D%B4"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%A0%84%EC%96%B4%EA%B5%AC%EC%9D%B4",
+       "servings": 3,
+       "amts": [
+        [
+         "전어",
+         "6마리(소, 약 300g)"
+        ],
+        [
+         "무",
+         "400g"
+        ]
+       ],
+       "extra": [
+        "식초 1큰술",
+        "볶은 참깨 1큰술",
+        "올리브유 1작은술(팬 코팅용, 소금 없이)"
+       ],
+       "minutes": 20
       },
       {
        "name": "느타리 두부 볶음",
@@ -2838,7 +6396,24 @@
        "warn": "기름 적게, 저염간장 아주 소량",
        "emoji": "🥘",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8A%90%ED%83%80%EB%A6%AC%EB%B2%84%EC%84%AF%20%EB%91%90%EB%B6%80%20%EB%B3%B6%EC%9D%8C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8A%90%ED%83%80%EB%A6%AC%EB%B2%84%EC%84%AF%20%EB%91%90%EB%B6%80%20%EB%B3%B6%EC%9D%8C",
+       "servings": 3,
+       "amts": [
+        [
+         "느타리버섯",
+         "200g"
+        ],
+        [
+         "두부",
+         "1모(300g)"
+        ],
+        [
+         "양파",
+         "1/2개(100g)"
+        ]
+       ],
+       "extra": [],
+       "minutes": 20
       },
       {
        "name": "닭안심 연근 조림",
@@ -2851,7 +6426,28 @@
        "warn": "연근은 당질 있으니 양 조절, 조림장 절반",
        "emoji": "🍗",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B0%EA%B7%BC%20%EB%8B%AD%20%EC%A1%B0%EB%A6%BC"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B0%EA%B7%BC%20%EB%8B%AD%20%EC%A1%B0%EB%A6%BC",
+       "servings": 3,
+       "amts": [
+        [
+         "닭안심",
+         "250g"
+        ],
+        [
+         "연근",
+         "200g"
+        ],
+        [
+         "마늘",
+         "3쪽"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 1/2컵(100ml)",
+        "저염간장 1큰술",
+        "다진 마늘 1작은술"
+       ],
+       "minutes": 30
       }
      ]
     },
@@ -2869,7 +6465,28 @@
        "warn": "양념 줄이고 육수로 보완, 국물 남기기",
        "emoji": "🐟",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EB%AC%B4%EC%A1%B0%EB%A6%BC"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EB%AC%B4%EC%A1%B0%EB%A6%BC",
+       "servings": 3,
+       "amts": [
+        [
+         "고등어",
+         "1마리(손질 후 약 400g)"
+        ],
+        [
+         "무",
+         "400g"
+        ],
+        [
+         "양파",
+         "1/2개(100g)"
+        ]
+       ],
+       "extra": [
+        "물 또는 멸치다시마 육수 1/2컵(100ml)",
+        "저염간장 1큰술",
+        "다진 마늘 1작은술"
+       ],
+       "minutes": 30
       },
       {
        "name": "늙은호박 달걀찜",
@@ -2881,7 +6498,22 @@
        "warn": "호박은 당질이 있어 적당량만, 소금 대신 육수",
        "emoji": "🥚",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%EC%B0%9C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%EC%B0%9C",
+       "servings": 3,
+       "amts": [
+        [
+         "늙은호박",
+         "300g"
+        ],
+        [
+         "달걀",
+         "4개"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 1/2컵(100ml)"
+       ],
+       "minutes": 20
       },
       {
        "name": "소고기 느타리 볶음",
@@ -2894,7 +6526,24 @@
        "warn": "저염간장 소량, 기름 적게",
        "emoji": "🥩",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B2%84%EC%84%AF%20%EB%B3%B6%EC%9D%8C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B2%84%EC%84%AF%20%EB%B3%B6%EC%9D%8C",
+       "servings": 3,
+       "amts": [
+        [
+         "소고기 우둔",
+         "250g"
+        ],
+        [
+         "느타리버섯",
+         "100g"
+        ],
+        [
+         "양파",
+         "1/2개(100g)"
+        ]
+       ],
+       "extra": [],
+       "minutes": 20
       }
      ]
     },
@@ -2912,7 +6561,24 @@
        "warn": "기름 걷기, 국물은 절반만",
        "emoji": "🍗",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%20%EB%AC%B4%20%EB%A7%91%EC%9D%80%ED%83%95"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%20%EB%AC%B4%20%EB%A7%91%EC%9D%80%ED%83%95",
+       "servings": 3,
+       "amts": [
+        [
+         "닭",
+         "1/2마리(약 600g, 껍질 제거)"
+        ],
+        [
+         "무",
+         "400g"
+        ],
+        [
+         "대파",
+         "1대(50g)"
+        ]
+       ],
+       "extra": [],
+       "minutes": 20
       },
       {
        "name": "두부 연근 구이",
@@ -2924,7 +6590,24 @@
        "warn": "소금 대신 후추·들깨",
        "emoji": "🥘",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B0%EA%B7%BC%20%EB%91%90%EB%B6%80%20%EA%B5%AC%EC%9D%B4"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B0%EA%B7%BC%20%EB%91%90%EB%B6%80%20%EA%B5%AC%EC%9D%B4",
+       "servings": 3,
+       "amts": [
+        [
+         "두부",
+         "1모(300g)"
+        ],
+        [
+         "연근",
+         "200g"
+        ]
+       ],
+       "extra": [
+        "식초 1큰술",
+        "올리브유 1큰술",
+        "후추 약간"
+       ],
+       "minutes": 20
       },
       {
        "name": "삼치구이+배추 나물",
@@ -2936,7 +6619,23 @@
        "warn": "양념 최소",
        "emoji": "🐟",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4",
+       "servings": 3,
+       "amts": [
+        [
+         "삼치",
+         "3토막(약 300g)"
+        ],
+        [
+         "배추",
+         "400g"
+        ]
+       ],
+       "extra": [
+        "볶은 참깨 1큰술",
+        "올리브유 1작은술(팬 코팅용, 소금 없이)"
+       ],
+       "minutes": 20
       }
      ]
     },
@@ -2954,7 +6653,27 @@
        "warn": "국물 절반만, 건더기 위주",
        "emoji": "🥩",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%AC%B4%EA%B5%AD"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%AC%B4%EA%B5%AD",
+       "servings": 3,
+       "amts": [
+        [
+         "소고기 우둔",
+         "250g"
+        ],
+        [
+         "무",
+         "400g"
+        ],
+        [
+         "대파",
+         "1대(50g)"
+        ]
+       ],
+       "extra": [
+        "저염간장 1작은술",
+        "저염 국간장 1작은술"
+       ],
+       "minutes": 30
       },
       {
        "name": "느타리 달걀 볶음",
@@ -2967,7 +6686,26 @@
        "warn": "달걀은 완전히 익히기, 소금 대신 후추",
        "emoji": "🥚",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8A%90%ED%83%80%EB%A6%AC%20%EB%8B%AC%EA%B1%80%20%EB%B3%B6%EC%9D%8C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8A%90%ED%83%80%EB%A6%AC%20%EB%8B%AC%EA%B1%80%20%EB%B3%B6%EC%9D%8C",
+       "servings": 3,
+       "amts": [
+        [
+         "느타리버섯",
+         "200g"
+        ],
+        [
+         "달걀",
+         "4개"
+        ],
+        [
+         "대파",
+         "1대(50g)"
+        ]
+       ],
+       "extra": [
+        "후추 약간"
+       ],
+       "minutes": 20
       },
       {
        "name": "돼지안심 배추 찜",
@@ -2980,7 +6718,24 @@
        "warn": "지방 적은 부위, 소스 소금 없이",
        "emoji": "🍽",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B0%B0%EC%B6%94%20%EB%8F%BC%EC%A7%80%EA%B3%A0%EA%B8%B0%20%EC%B0%9C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B0%B0%EC%B6%94%20%EB%8F%BC%EC%A7%80%EA%B3%A0%EA%B8%B0%20%EC%B0%9C",
+       "servings": 3,
+       "amts": [
+        [
+         "돼지안심",
+         "250g"
+        ],
+        [
+         "배추",
+         "400g"
+        ],
+        [
+         "마늘",
+         "3쪽"
+        ]
+       ],
+       "extra": [],
+       "minutes": 25
       }
      ]
     },
@@ -2997,7 +6752,22 @@
        "warn": "전어는 충분히 익히기, 쌈장 생략",
        "emoji": "🥬",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%A0%84%EC%96%B4%EA%B5%AC%EC%9D%B4"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%A0%84%EC%96%B4%EA%B5%AC%EC%9D%B4",
+       "servings": 3,
+       "amts": [
+        [
+         "전어",
+         "6마리(소, 약 300g)"
+        ],
+        [
+         "배추",
+         "400g"
+        ]
+       ],
+       "extra": [
+        "올리브유 1작은술(팬 코팅용, 소금 없이)"
+       ],
+       "minutes": 20
       },
       {
        "name": "두부 늙은호박 조림",
@@ -3010,7 +6780,28 @@
        "warn": "조림장 절반, 호박은 적당량",
        "emoji": "🥘",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8A%99%EC%9D%80%ED%98%B8%EB%B0%95%20%EB%91%90%EB%B6%80%20%EC%A1%B0%EB%A6%BC"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8A%99%EC%9D%80%ED%98%B8%EB%B0%95%20%EB%91%90%EB%B6%80%20%EC%A1%B0%EB%A6%BC",
+       "servings": 3,
+       "amts": [
+        [
+         "두부",
+         "1모(300g)"
+        ],
+        [
+         "늙은호박",
+         "300g"
+        ],
+        [
+         "양파",
+         "1/2개(100g)"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 1/2컵(100ml)",
+        "저염간장 1큰술",
+        "다진 마늘 1작은술"
+       ],
+       "minutes": 30
       },
       {
        "name": "닭안심 느타리 볶음",
@@ -3023,7 +6814,26 @@
        "warn": "간은 후추·마늘 위주",
        "emoji": "🍗",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%B2%84%EC%84%AF%20%EB%B3%B6%EC%9D%8C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%B2%84%EC%84%AF%20%EB%B3%B6%EC%9D%8C",
+       "servings": 3,
+       "amts": [
+        [
+         "닭안심",
+         "250g"
+        ],
+        [
+         "느타리버섯",
+         "100g"
+        ],
+        [
+         "마늘",
+         "3쪽"
+        ]
+       ],
+       "extra": [
+        "후추 약간"
+       ],
+       "minutes": 20
       }
      ]
     },
@@ -3041,7 +6851,27 @@
        "warn": "고등어 소금 생략, 연근 양 조절",
        "emoji": "🐟",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%EA%B5%AC%EC%9D%B4"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%EA%B5%AC%EC%9D%B4",
+       "servings": 3,
+       "amts": [
+        [
+         "고등어",
+         "1마리(손질 후 약 400g)"
+        ],
+        [
+         "연근",
+         "200g"
+        ],
+        [
+         "식초",
+         "1큰술"
+        ]
+       ],
+       "extra": [
+        "볶은 참깨 1큰술",
+        "올리브유 1작은술(팬 코팅용, 소금 없이)"
+       ],
+       "minutes": 20
       },
       {
        "name": "배추 두부 된장국",
@@ -3054,7 +6884,26 @@
        "warn": "된장 양 줄이기, 국물 절반만",
        "emoji": "🥘",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B0%B0%EC%B6%94%20%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B0%B0%EC%B6%94%20%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC",
+       "servings": 3,
+       "amts": [
+        [
+         "배추",
+         "400g"
+        ],
+        [
+         "두부",
+         "1모(300g)"
+        ],
+        [
+         "저염된장",
+         "1큰술"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 3컵(600ml)"
+       ],
+       "minutes": 20
       },
       {
        "name": "소고기 배추 전골(저염)",
@@ -3067,7 +6916,26 @@
        "warn": "국물은 거의 마시지 않기",
        "emoji": "🥩",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B0%B0%EC%B6%94%20%EC%A0%84%EA%B3%A8"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B0%B0%EC%B6%94%20%EC%A0%84%EA%B3%A8",
+       "servings": 3,
+       "amts": [
+        [
+         "소고기 우둔",
+         "250g"
+        ],
+        [
+         "배추",
+         "400g"
+        ],
+        [
+         "느타리버섯",
+         "100g"
+        ]
+       ],
+       "extra": [
+        "멸치다시마 육수 2컵(400ml)"
+       ],
+       "minutes": 25
       }
      ]
     },
@@ -3085,7 +6953,28 @@
        "warn": "양념 줄이고 육수로 보완, 국물 남기기",
        "emoji": "🐟",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%20%EB%AC%B4%EC%A1%B0%EB%A6%BC"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%20%EB%AC%B4%EC%A1%B0%EB%A6%BC",
+       "servings": 3,
+       "amts": [
+        [
+         "삼치",
+         "3토막(약 300g)"
+        ],
+        [
+         "무",
+         "400g"
+        ],
+        [
+         "양파",
+         "1/2개(100g)"
+        ]
+       ],
+       "extra": [
+        "물 또는 멸치다시마 육수 1/2컵(100ml)",
+        "저염간장 1큰술",
+        "다진 마늘 1작은술"
+       ],
+       "minutes": 30
       },
       {
        "name": "두부 달걀 채소 부침",
@@ -3098,7 +6987,27 @@
        "warn": "기름 적게, 소금 대신 후추",
        "emoji": "🥘",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EB%8B%AC%EA%B1%80%20%EB%B6%80%EC%B9%A8"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EB%8B%AC%EA%B1%80%20%EB%B6%80%EC%B9%A8",
+       "servings": 3,
+       "amts": [
+        [
+         "두부",
+         "1모(300g)"
+        ],
+        [
+         "달걀",
+         "4개"
+        ],
+        [
+         "당근",
+         "1/3개(50g)"
+        ]
+       ],
+       "extra": [
+        "올리브유 1큰술",
+        "후추 약간"
+       ],
+       "minutes": 20
       },
       {
        "name": "닭가슴살 고구마 샐러드",
@@ -3111,7 +7020,27 @@
        "warn": "고구마는 당질이라 작은 조각 한두 개만",
        "emoji": "🍗",
        "level": "중간 이하",
-       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EA%B3%A0%EA%B5%AC%EB%A7%88%20%EC%83%90%EB%9F%AC%EB%93%9C"
+       "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EA%B3%A0%EA%B5%AC%EB%A7%88%20%EC%83%90%EB%9F%AC%EB%93%9C",
+       "servings": 3,
+       "amts": [
+        [
+         "닭가슴살",
+         "250g"
+        ],
+        [
+         "고구마",
+         "작은 것 1/2개(100g)"
+        ],
+        [
+         "오이",
+         "1개(150g)"
+        ]
+       ],
+       "extra": [
+        "식초 1큰술",
+        "올리브유 1큰술"
+       ],
+       "minutes": 15
       }
      ]
     }
@@ -3131,7 +7060,24 @@
         "warn": "전어는 충분히 익히기(회 금지), 소금 생략",
         "emoji": "🍽",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%A0%84%EC%96%B4%EA%B5%AC%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%A0%84%EC%96%B4%EA%B5%AC%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "전어",
+          "6마리(소, 약 300g)"
+         ],
+         [
+          "무",
+          "400g"
+         ]
+        ],
+        "extra": [
+         "식초 1큰술",
+         "볶은 참깨 1큰술",
+         "올리브유 1작은술(팬 코팅용, 소금 없이)"
+        ],
+        "minutes": 20
        },
        {
         "name": "느타리 두부 볶음",
@@ -3144,7 +7090,24 @@
         "warn": "기름 적게, 저염간장 아주 소량",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8A%90%ED%83%80%EB%A6%AC%EB%B2%84%EC%84%AF%20%EB%91%90%EB%B6%80%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8A%90%ED%83%80%EB%A6%AC%EB%B2%84%EC%84%AF%20%EB%91%90%EB%B6%80%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "느타리버섯",
+          "200g"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [],
+        "minutes": 20
        },
        {
         "name": "닭안심 연근 조림",
@@ -3157,7 +7120,28 @@
         "warn": "연근은 당질 있으니 양 조절, 조림장 절반",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B0%EA%B7%BC%20%EB%8B%AD%20%EC%A1%B0%EB%A6%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B0%EA%B7%BC%20%EB%8B%AD%20%EC%A1%B0%EB%A6%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "닭안심",
+          "250g"
+         ],
+         [
+          "연근",
+          "200g"
+         ],
+         [
+          "마늘",
+          "3쪽"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 1/2컵(100ml)",
+         "저염간장 1큰술",
+         "다진 마늘 1작은술"
+        ],
+        "minutes": 30
        }
       ]
      },
@@ -3175,7 +7159,28 @@
         "warn": "양념 줄이고 육수로 보완, 국물 남기기",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EB%AC%B4%EC%A1%B0%EB%A6%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EB%AC%B4%EC%A1%B0%EB%A6%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "고등어",
+          "1마리(손질 후 약 400g)"
+         ],
+         [
+          "무",
+          "400g"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "물 또는 멸치다시마 육수 1/2컵(100ml)",
+         "저염간장 1큰술",
+         "다진 마늘 1작은술"
+        ],
+        "minutes": 30
        },
        {
         "name": "늙은호박 달걀찜",
@@ -3187,7 +7192,22 @@
         "warn": "호박은 당질이 있어 적당량만, 소금 대신 육수",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%EC%B0%9C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%EC%B0%9C",
+        "servings": 3,
+        "amts": [
+         [
+          "늙은호박",
+          "300g"
+         ],
+         [
+          "달걀",
+          "4개"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 1/2컵(100ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "소고기 느타리 볶음",
@@ -3200,7 +7220,24 @@
         "warn": "저염간장 소량, 기름 적게",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B2%84%EC%84%AF%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B2%84%EC%84%AF%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "느타리버섯",
+          "100g"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [],
+        "minutes": 20
        }
       ]
      },
@@ -3218,7 +7255,24 @@
         "warn": "기름 걷기, 국물은 절반만",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%20%EB%AC%B4%20%EB%A7%91%EC%9D%80%ED%83%95"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%20%EB%AC%B4%20%EB%A7%91%EC%9D%80%ED%83%95",
+        "servings": 3,
+        "amts": [
+         [
+          "닭",
+          "1/2마리(약 600g, 껍질 제거)"
+         ],
+         [
+          "무",
+          "400g"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [],
+        "minutes": 20
        },
        {
         "name": "두부 연근 구이",
@@ -3230,7 +7284,24 @@
         "warn": "소금 대신 후추·들깨",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B0%EA%B7%BC%20%EB%91%90%EB%B6%80%20%EA%B5%AC%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B0%EA%B7%BC%20%EB%91%90%EB%B6%80%20%EA%B5%AC%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "연근",
+          "200g"
+         ]
+        ],
+        "extra": [
+         "식초 1큰술",
+         "올리브유 1큰술",
+         "후추 약간"
+        ],
+        "minutes": 20
        },
        {
         "name": "삼치구이+배추 나물",
@@ -3242,7 +7313,23 @@
         "warn": "양념 최소",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "삼치",
+          "3토막(약 300g)"
+         ],
+         [
+          "배추",
+          "400g"
+         ]
+        ],
+        "extra": [
+         "볶은 참깨 1큰술",
+         "올리브유 1작은술(팬 코팅용, 소금 없이)"
+        ],
+        "minutes": 20
        }
       ]
      },
@@ -3260,7 +7347,27 @@
         "warn": "국물 절반만, 건더기 위주",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%AC%B4%EA%B5%AD"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%AC%B4%EA%B5%AD",
+        "servings": 3,
+        "amts": [
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "무",
+          "400g"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "저염간장 1작은술",
+         "저염 국간장 1작은술"
+        ],
+        "minutes": 30
        },
        {
         "name": "느타리 달걀 볶음",
@@ -3273,7 +7380,26 @@
         "warn": "달걀은 완전히 익히기, 소금 대신 후추",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8A%90%ED%83%80%EB%A6%AC%20%EB%8B%AC%EA%B1%80%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8A%90%ED%83%80%EB%A6%AC%20%EB%8B%AC%EA%B1%80%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "느타리버섯",
+          "200g"
+         ],
+         [
+          "달걀",
+          "4개"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "후추 약간"
+        ],
+        "minutes": 20
        },
        {
         "name": "돼지안심 배추 찜",
@@ -3286,7 +7412,24 @@
         "warn": "지방 적은 부위, 소스 소금 없이",
         "emoji": "🍽",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B0%B0%EC%B6%94%20%EB%8F%BC%EC%A7%80%EA%B3%A0%EA%B8%B0%20%EC%B0%9C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B0%B0%EC%B6%94%20%EB%8F%BC%EC%A7%80%EA%B3%A0%EA%B8%B0%20%EC%B0%9C",
+        "servings": 3,
+        "amts": [
+         [
+          "돼지안심",
+          "250g"
+         ],
+         [
+          "배추",
+          "400g"
+         ],
+         [
+          "마늘",
+          "3쪽"
+         ]
+        ],
+        "extra": [],
+        "minutes": 25
        }
       ]
      },
@@ -3303,7 +7446,22 @@
         "warn": "전어는 충분히 익히기, 쌈장 생략",
         "emoji": "🥬",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%A0%84%EC%96%B4%EA%B5%AC%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%A0%84%EC%96%B4%EA%B5%AC%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "전어",
+          "6마리(소, 약 300g)"
+         ],
+         [
+          "배추",
+          "400g"
+         ]
+        ],
+        "extra": [
+         "올리브유 1작은술(팬 코팅용, 소금 없이)"
+        ],
+        "minutes": 20
        },
        {
         "name": "두부 늙은호박 조림",
@@ -3316,7 +7474,28 @@
         "warn": "조림장 절반, 호박은 적당량",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8A%99%EC%9D%80%ED%98%B8%EB%B0%95%20%EB%91%90%EB%B6%80%20%EC%A1%B0%EB%A6%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8A%99%EC%9D%80%ED%98%B8%EB%B0%95%20%EB%91%90%EB%B6%80%20%EC%A1%B0%EB%A6%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "늙은호박",
+          "300g"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 1/2컵(100ml)",
+         "저염간장 1큰술",
+         "다진 마늘 1작은술"
+        ],
+        "minutes": 30
        },
        {
         "name": "닭안심 느타리 볶음",
@@ -3329,7 +7508,26 @@
         "warn": "간은 후추·마늘 위주",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%B2%84%EC%84%AF%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%B2%84%EC%84%AF%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "닭안심",
+          "250g"
+         ],
+         [
+          "느타리버섯",
+          "100g"
+         ],
+         [
+          "마늘",
+          "3쪽"
+         ]
+        ],
+        "extra": [
+         "후추 약간"
+        ],
+        "minutes": 20
        }
       ]
      },
@@ -3347,7 +7545,27 @@
         "warn": "고등어 소금 생략, 연근 양 조절",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%EA%B5%AC%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%EA%B5%AC%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "고등어",
+          "1마리(손질 후 약 400g)"
+         ],
+         [
+          "연근",
+          "200g"
+         ],
+         [
+          "식초",
+          "1큰술"
+         ]
+        ],
+        "extra": [
+         "볶은 참깨 1큰술",
+         "올리브유 1작은술(팬 코팅용, 소금 없이)"
+        ],
+        "minutes": 20
        },
        {
         "name": "배추 두부 된장국",
@@ -3360,7 +7578,26 @@
         "warn": "된장 양 줄이기, 국물 절반만",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B0%B0%EC%B6%94%20%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B0%B0%EC%B6%94%20%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "배추",
+          "400g"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "저염된장",
+          "1큰술"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "소고기 배추 전골(저염)",
@@ -3373,7 +7610,26 @@
         "warn": "국물은 거의 마시지 않기",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B0%B0%EC%B6%94%20%EC%A0%84%EA%B3%A8"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B0%B0%EC%B6%94%20%EC%A0%84%EA%B3%A8",
+        "servings": 3,
+        "amts": [
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "배추",
+          "400g"
+         ],
+         [
+          "느타리버섯",
+          "100g"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 2컵(400ml)"
+        ],
+        "minutes": 25
        }
       ]
      },
@@ -3391,7 +7647,28 @@
         "warn": "양념 줄이고 육수로 보완, 국물 남기기",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%20%EB%AC%B4%EC%A1%B0%EB%A6%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%20%EB%AC%B4%EC%A1%B0%EB%A6%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "삼치",
+          "3토막(약 300g)"
+         ],
+         [
+          "무",
+          "400g"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "물 또는 멸치다시마 육수 1/2컵(100ml)",
+         "저염간장 1큰술",
+         "다진 마늘 1작은술"
+        ],
+        "minutes": 30
        },
        {
         "name": "두부 달걀 채소 부침",
@@ -3404,7 +7681,27 @@
         "warn": "기름 적게, 소금 대신 후추",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EB%8B%AC%EA%B1%80%20%EB%B6%80%EC%B9%A8"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EB%8B%AC%EA%B1%80%20%EB%B6%80%EC%B9%A8",
+        "servings": 3,
+        "amts": [
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "달걀",
+          "4개"
+         ],
+         [
+          "당근",
+          "1/3개(50g)"
+         ]
+        ],
+        "extra": [
+         "올리브유 1큰술",
+         "후추 약간"
+        ],
+        "minutes": 20
        },
        {
         "name": "닭가슴살 고구마 샐러드",
@@ -3417,7 +7714,27 @@
         "warn": "고구마는 당질이라 작은 조각 한두 개만",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EA%B3%A0%EA%B5%AC%EB%A7%88%20%EC%83%90%EB%9F%AC%EB%93%9C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EA%B3%A0%EA%B5%AC%EB%A7%88%20%EC%83%90%EB%9F%AC%EB%93%9C",
+        "servings": 3,
+        "amts": [
+         [
+          "닭가슴살",
+          "250g"
+         ],
+         [
+          "고구마",
+          "작은 것 1/2개(100g)"
+         ],
+         [
+          "오이",
+          "1개(150g)"
+         ]
+        ],
+        "extra": [
+         "식초 1큰술",
+         "올리브유 1큰술"
+        ],
+        "minutes": 15
        }
       ]
      }
@@ -3436,7 +7753,24 @@
         "warn": "전어는 충분히 익히기(회 금지), 겉절이 양념 약하게",
         "emoji": "🍽",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%A0%84%EC%96%B4%EA%B5%AC%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%A0%84%EC%96%B4%EA%B5%AC%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "전어",
+          "6마리(소, 약 300g)"
+         ],
+         [
+          "배추",
+          "400g"
+         ]
+        ],
+        "extra": [
+         "식초 1큰술",
+         "볶은 참깨 1큰술",
+         "올리브유 1작은술(팬 코팅용, 소금 없이)"
+        ],
+        "minutes": 20
        },
        {
         "name": "느타리 달걀국",
@@ -3449,7 +7783,26 @@
         "warn": "국간장 최소, 달걀은 완전히 익히기",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B2%84%EC%84%AF%20%EB%8B%AC%EA%B1%80%EA%B5%AD"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B2%84%EC%84%AF%20%EB%8B%AC%EA%B1%80%EA%B5%AD",
+        "servings": 3,
+        "amts": [
+         [
+          "느타리버섯",
+          "200g"
+         ],
+         [
+          "달걀",
+          "3개"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "닭안심 늙은호박 볶음",
@@ -3462,7 +7815,24 @@
         "warn": "호박은 당질이 있어 적당량만",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%ED%98%B8%EB%B0%95%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%ED%98%B8%EB%B0%95%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "닭안심",
+          "250g"
+         ],
+         [
+          "늙은호박",
+          "300g"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [],
+        "minutes": 20
        }
       ]
      },
@@ -3480,7 +7850,28 @@
         "warn": "양념 줄이고 육수로 보완, 국물 남기기",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EB%B0%B0%EC%B6%94%EC%A1%B0%EB%A6%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EB%B0%B0%EC%B6%94%EC%A1%B0%EB%A6%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "고등어",
+          "1마리(손질 후 약 400g)"
+         ],
+         [
+          "배추",
+          "400g"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "물 또는 멸치다시마 육수 1/2컵(100ml)",
+         "저염간장 1큰술",
+         "다진 마늘 1작은술"
+        ],
+        "minutes": 30
        },
        {
         "name": "두부 느타리 전골",
@@ -3493,7 +7884,26 @@
         "warn": "국물은 거의 마시지 않기",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EB%B2%84%EC%84%AF%20%EC%A0%84%EA%B3%A8"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EB%B2%84%EC%84%AF%20%EC%A0%84%EA%B3%A8",
+        "servings": 3,
+        "amts": [
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "느타리버섯",
+          "100g"
+         ],
+         [
+          "배추",
+          "200g"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 2컵(400ml)"
+        ],
+        "minutes": 25
        },
        {
         "name": "소고기 연근 볶음",
@@ -3506,7 +7916,26 @@
         "warn": "연근은 당질 있어 양 조절, 기름 적게",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%97%B0%EA%B7%BC%20%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%97%B0%EA%B7%BC%20%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "연근",
+          "200g"
+         ],
+         [
+          "마늘",
+          "3쪽"
+         ]
+        ],
+        "extra": [
+         "저염간장 1작은술"
+        ],
+        "minutes": 20
        }
       ]
      },
@@ -3523,7 +7952,22 @@
         "warn": "양념 최소, 삼치 소금 생략",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "삼치",
+          "3토막(약 300g)"
+         ],
+         [
+          "느타리버섯",
+          "100g"
+         ]
+        ],
+        "extra": [
+         "올리브유 1큰술"
+        ],
+        "minutes": 20
        },
        {
         "name": "늙은호박 두부 된장국",
@@ -3536,7 +7980,26 @@
         "warn": "된장 양 줄이기, 호박 적당량, 국물 절반만",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%ED%98%B8%EB%B0%95%20%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%ED%98%B8%EB%B0%95%20%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "늙은호박",
+          "300g"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "저염된장",
+          "1큰술"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 3컵(600ml)"
+        ],
+        "minutes": 20
        },
        {
         "name": "돼지안심 무 조림",
@@ -3549,7 +8012,28 @@
         "warn": "조림장 절반, 국물 남기기",
         "emoji": "🍽",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EB%AC%B4%20%EC%A1%B0%EB%A6%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EB%AC%B4%20%EC%A1%B0%EB%A6%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "돼지안심",
+          "250g"
+         ],
+         [
+          "무",
+          "400g"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 1/2컵(100ml)",
+         "저염간장 1큰술",
+         "다진 마늘 1작은술"
+        ],
+        "minutes": 30
        }
       ]
      },
@@ -3567,7 +8051,24 @@
         "warn": "기름 걷기, 연근 양 조절, 국물 절반만",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%20%EC%97%B0%EA%B7%BC%20%ED%83%95"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%20%EC%97%B0%EA%B7%BC%20%ED%83%95",
+        "servings": 3,
+        "amts": [
+         [
+          "닭",
+          "1/2마리(약 600g, 껍질 제거)"
+         ],
+         [
+          "연근",
+          "200g"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [],
+        "minutes": 20
        },
        {
         "name": "배추 달걀 볶음",
@@ -3580,7 +8081,26 @@
         "warn": "기름 적게, 소금 대신 후추",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B0%B0%EC%B6%94%20%EB%8B%AC%EA%B1%80%EB%B3%B6%EC%9D%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B0%B0%EC%B6%94%20%EB%8B%AC%EA%B1%80%EB%B3%B6%EC%9D%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "배추",
+          "400g"
+         ],
+         [
+          "달걀",
+          "4개"
+         ],
+         [
+          "대파",
+          "1대(50g)"
+         ]
+        ],
+        "extra": [
+         "후추 약간"
+        ],
+        "minutes": 20
        },
        {
         "name": "소고기 느타리 샤브(저염)",
@@ -3593,7 +8113,26 @@
         "warn": "소스 소금 없이(식초·레몬), 국물은 마시지 않기",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B2%84%EC%84%AF%20%EC%83%A4%EB%B8%8C"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B2%84%EC%84%AF%20%EC%83%A4%EB%B8%8C",
+        "servings": 3,
+        "amts": [
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "느타리버섯",
+          "100g"
+         ],
+         [
+          "배추",
+          "200g"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 2컵(400ml)"
+        ],
+        "minutes": 25
        }
       ]
      },
@@ -3610,7 +8149,24 @@
         "warn": "고등어 소금 생략, 무 생채 양념 약하게",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%EA%B5%AC%EC%9D%B4"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%EA%B5%AC%EC%9D%B4",
+        "servings": 3,
+        "amts": [
+         [
+          "고등어",
+          "1마리(손질 후 약 400g)"
+         ],
+         [
+          "무",
+          "400g"
+         ]
+        ],
+        "extra": [
+         "식초 1큰술",
+         "볶은 참깨 1큰술",
+         "올리브유 1작은술(팬 코팅용, 소금 없이)"
+        ],
+        "minutes": 20
        },
        {
         "name": "연근 두부 완자",
@@ -3623,7 +8179,24 @@
         "warn": "연근은 당질 있어 적당량, 기름 적게",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B0%EA%B7%BC%20%EB%91%90%EB%B6%80%20%EC%99%84%EC%9E%90"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%97%B0%EA%B7%BC%20%EB%91%90%EB%B6%80%20%EC%99%84%EC%9E%90",
+        "servings": 3,
+        "amts": [
+         [
+          "연근",
+          "200g"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "달걀",
+          "2개"
+         ]
+        ],
+        "extra": [],
+        "minutes": 30
        },
        {
         "name": "닭가슴살 배추 쌈",
@@ -3635,7 +8208,20 @@
         "warn": "쌈장 생략, 소스는 식초·레몬",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EB%B0%B0%EC%B6%94%EC%8C%88"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B0%80%EC%8A%B4%EC%82%B4%20%EB%B0%B0%EC%B6%94%EC%8C%88",
+        "servings": 3,
+        "amts": [
+         [
+          "닭가슴살",
+          "250g"
+         ],
+         [
+          "배추",
+          "400g"
+         ]
+        ],
+        "extra": [],
+        "minutes": 15
        }
       ]
      },
@@ -3653,7 +8239,28 @@
         "warn": "양념 줄이고 육수로 보완, 국물 남기기",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%20%EB%B0%B0%EC%B6%94%20%EC%A1%B0%EB%A6%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%20%EB%B0%B0%EC%B6%94%20%EC%A1%B0%EB%A6%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "삼치",
+          "3토막(약 300g)"
+         ],
+         [
+          "배추",
+          "400g"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "물 또는 멸치다시마 육수 1/2컵(100ml)",
+         "저염간장 1큰술",
+         "다진 마늘 1작은술"
+        ],
+        "minutes": 30
        },
        {
         "name": "늙은호박 달걀 부침",
@@ -3665,7 +8272,22 @@
         "warn": "호박은 당질이 있어 적당량, 기름 적게",
         "emoji": "🥚",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%20%EB%B6%80%EC%B9%A8"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%ED%98%B8%EB%B0%95%20%EB%8B%AC%EA%B1%80%20%EB%B6%80%EC%B9%A8",
+        "servings": 3,
+        "amts": [
+         [
+          "늙은호박",
+          "300g"
+         ],
+         [
+          "달걀",
+          "4개"
+         ]
+        ],
+        "extra": [
+         "올리브유 1큰술"
+        ],
+        "minutes": 20
        },
        {
         "name": "소고기 배추 된장국(저염)",
@@ -3678,7 +8300,24 @@
         "warn": "된장 양 줄이기, 건더기 위주",
         "emoji": "🥩",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B0%B0%EC%B6%94%20%EB%90%9C%EC%9E%A5%EA%B5%AD"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B0%B0%EC%B6%94%20%EB%90%9C%EC%9E%A5%EA%B5%AD",
+        "servings": 3,
+        "amts": [
+         [
+          "소고기 우둔",
+          "250g"
+         ],
+         [
+          "배추",
+          "400g"
+         ],
+         [
+          "저염된장",
+          "1큰술"
+         ]
+        ],
+        "extra": [],
+        "minutes": 30
        }
       ]
      },
@@ -3696,7 +8335,28 @@
         "warn": "연근은 당질 있어 양 조절, 국물 남기기",
         "emoji": "🐟",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EC%97%B0%EA%B7%BC%20%EC%A1%B0%EB%A6%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EC%97%B0%EA%B7%BC%20%EC%A1%B0%EB%A6%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "고등어",
+          "1마리(손질 후 약 400g)"
+         ],
+         [
+          "연근",
+          "200g"
+         ],
+         [
+          "양파",
+          "1/2개(100g)"
+         ]
+        ],
+        "extra": [
+         "물 또는 멸치다시마 육수 1/2컵(100ml)",
+         "저염간장 1큰술",
+         "다진 마늘 1작은술"
+        ],
+        "minutes": 30
        },
        {
         "name": "느타리 두부 달걀 부침",
@@ -3709,7 +8369,27 @@
         "warn": "기름 적게, 소금 대신 후추",
         "emoji": "🥘",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EB%B2%84%EC%84%AF%20%EB%B6%80%EC%B9%A8"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EB%B2%84%EC%84%AF%20%EB%B6%80%EC%B9%A8",
+        "servings": 3,
+        "amts": [
+         [
+          "느타리버섯",
+          "200g"
+         ],
+         [
+          "두부",
+          "1모(300g)"
+         ],
+         [
+          "달걀",
+          "4개"
+         ]
+        ],
+        "extra": [
+         "올리브유 1큰술",
+         "후추 약간"
+        ],
+        "minutes": 20
        },
        {
         "name": "닭안심 무 조림",
@@ -3722,7 +8402,28 @@
         "warn": "조림장 절반, 국물 남기기",
         "emoji": "🍗",
         "level": "중간 이하",
-        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%AC%B4%EC%A1%B0%EB%A6%BC"
+        "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%AC%B4%EC%A1%B0%EB%A6%BC",
+        "servings": 3,
+        "amts": [
+         [
+          "닭안심",
+          "250g"
+         ],
+         [
+          "무",
+          "400g"
+         ],
+         [
+          "마늘",
+          "3쪽"
+         ]
+        ],
+        "extra": [
+         "멸치다시마 육수 1/2컵(100ml)",
+         "저염간장 1큰술",
+         "다진 마늘 1작은술"
+        ],
+        "minutes": 30
        }
       ]
      }
