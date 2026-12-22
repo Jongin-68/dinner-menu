@@ -101,7 +101,8 @@ const fmt=n=>n.toLocaleString('ko-KR');
 function menusFor(d){return DATA.days[(d.getDay()+6)%7].menus}   // DATA.days: 월..일
 function weekStart(off){const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()-((d.getDay()+6)%7)+off*7);return d}
 function price(ing){const p=DATA.prices[ing];const u=prices[ing];if(u!=null)return{unit:(p&&p.unit)||'1개',won:u,src:'직접 입력'};return p?{unit:p.unit,won:p.won,src:p.src}:null}
-function go(tab){st.tab=tab;st.rec=null;render();document.getElementById('body').scrollTop=0}
+function moveDay(n){const d=new Date(st.date);d.setDate(d.getDate()+n);st.date=d;render();document.getElementById('body').scrollTop=0}
+function go(tab){if(tab==='today')st.date=new Date();st.tab=tab;st.rec=null;render();document.getElementById('body').scrollTop=0}
 function open_(dayIdx,mi){st.rec={dayIdx,mi};if(st.tab==='today')addMenu(DATA.days[dayIdx].menus[mi],true);render();document.getElementById('body').scrollTop=0}
 function addMenu(m,quiet){m.ing.forEach(i=>{if(!cart[i])cart[i]={on:true,qty:1,from:[]};const f=cart[i].from=cart[i].from||[];if(!f.includes(m.name))f.push(m.name)});LS.set('cart',cart)}
 function inCart(m){return m.ing.every(i=>cart[i]&&(cart[i].from||[]).includes(m.name))}
@@ -121,9 +122,9 @@ function render(){
   <h3>⚠ 질환 주의</h3><div class="tx">${m.warn}</div>
   <a class="go" href="${m.url}" target="_blank" rel="noopener">🔗 레시피 자세히 보기</a>
   ${inCart(m)?`<div class="note" style="margin:8px 12px;text-align:center;font-weight:700">✅ 이 메뉴 재료가 장보기에 담겨 있어요</div><div class="row2"><div class="go o" onclick="go('shop')">🛒 장보기 보기</div><div class="go o" style="color:#b4561b;border-color:#b4561b" onclick='removeMenu(DATA.days[${st.rec.dayIdx}].menus[${st.rec.mi}])'>↩ 재료 빼기</div></div>`:`<div class="go o" onclick='addCart(DATA.days[${st.rec.dayIdx}].menus[${st.rec.mi}])'>🛒 장보기에 담기</div>`}`;return}
- if(st.tab==='today'){const d=st.date,di=(d.getDay()+6)%7;applySeason(d);
-  top.innerHTML=`<div class="bar">🏠 오늘의 저녁 식단<span class="r" style="font-size:16px;font-weight:700">${seasonLabel()} 식단</span></div><div class="pill" style="justify-content:center">📅 ${d.getMonth()+1}월 ${d.getDate()}일 (${DOW[d.getDay()]})</div>`;
-  body.innerHTML=`<div class="ask">오늘 저녁 메뉴는 이렇게 어떠세요?<br><span style="font-size:15px;font-weight:400;color:#5d6b63">3가지 중 하나를 고르세요<br>메뉴를 누르면 재료가 장보기에 자동으로 담겨요</span></div>`+
+ if(st.tab==='today'){const d=st.date,di=(d.getDay()+6)%7;applySeason(d);const isToday=d.toDateString()===new Date().toDateString();
+  top.innerHTML=`<div class="bar">🏠 ${isToday?'오늘의 ':''}저녁 식단<span class="r" style="font-size:16px;font-weight:700">${seasonLabel()} 식단</span></div><div class="pill"><b onclick="moveDay(-1)">‹</b>📅 ${d.getMonth()+1}월 ${d.getDate()}일 (${DOW[d.getDay()]})<b onclick="moveDay(1)">›</b></div>`+(isToday?'':`<div class="go o" style="margin:0 12px 8px;padding:7px;font-size:16px;flex:none" onclick="go('today')">↩ 오늘로 돌아가기</div>`);
+  body.innerHTML=`<div class="ask">${isToday?'오늘':'이날'} 저녁 메뉴는 이렇게 어떠세요?<br><span style="font-size:15px;font-weight:400;color:#5d6b63">3가지 중 하나를 고르세요<br>메뉴를 누르면 재료가 장보기에 자동으로 담겨요</span></div>`+
    DATA.days[di].menus.map((m,i)=>`<div class="c" onclick="open_(${di},${i})"><div class="th">${thumb(m)}</div><div style="flex:1"><div class="t">${m.name}</div><div class="s">주재료 : ${m.ing.slice(0,2).join(', ')}</div><span class="chip">${m.level}</span><div class="w">🔸 ${m.warn}</div></div><span>›</span></div>`).join('')+
    `<div class="note">밥은 잡곡밥으로 정해진 양만 드세요. 개인 질환·투약 상태에 따라 의료진·영양사와 상의하세요.</div>`;}
  else if(st.tab==='week'){const s=weekStart(st.weekOff),e=new Date(s);e.setDate(e.getDate()+6);
