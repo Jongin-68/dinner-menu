@@ -55,7 +55,7 @@ h3{font-size:19px;margin:12px 12px 4px;padding:5px 9px;background:#e1f1e3;border
 .cb{width:28px;height:28px;border:2px solid #2f9a3f;border-radius:6px;flex:none;background:#fff;color:#fff;text-align:center;line-height:24px;font-weight:700;cursor:pointer}
 .cb.k{background:#2f9a3f}
 .sh .th{width:44px;height:44px;border-radius:8px;background:#e8f1e0;font-size:26px}
-.sh .n{flex:1;font-size:17px;font-weight:700}.sh .n small{display:block;font-weight:400;color:#666;font-size:12px}
+.sh .n{flex:1;font-size:17px;font-weight:700;word-break:keep-all}.sh .n small{display:block;font-weight:400;color:#666;font-size:12px}
 .sh .p{font-weight:700;text-align:right;font-size:16px}.sh .p small{display:block;font-size:11px;color:#666;font-weight:400}
 .need{color:#b4561b}
 .qty{display:flex;align-items:center;gap:4px;margin-top:3px}
@@ -66,6 +66,11 @@ h3{font-size:19px;margin:12px 12px 4px;padding:5px 9px;background:#e1f1e3;border
 .note{margin:8px 12px;background:#fff3e0;border-radius:10px;padding:9px 11px;font-size:15px;color:#5d4a2a;line-height:1.5}
 .empty{text-align:center;color:#5d6b63;font-size:18px;padding:40px 20px;line-height:1.6}
 .sel{background:#e6f4e8}
+.pk{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid #2f9a3f;background:#fff;color:#fff;text-align:center;line-height:24px}
+.pk.on{background:#2f9a3f}
+.ur{display:flex;gap:4px;justify-content:flex-end;margin-top:4px}
+.ur select,.ur button{font-size:14px;padding:5px;border:2px solid #b4561b;border-radius:8px;background:#fff;color:#1d2b24;font-family:inherit}
+.sh .p small.edit{color:#2f8a3d;cursor:pointer;margin-top:4px}
 .row2{display:flex;gap:8px;margin:0 12px}.row2 .go{flex:1;margin:8px 0}
 </style>
 </head>
@@ -73,10 +78,11 @@ h3{font-size:19px;margin:12px 12px 4px;padding:5px 9px;background:#e1f1e3;border
 <div id="app"><div id="top"></div><div id="body"></div><div class="tabs" id="tabs"></div></div>
 <script>
 function thumb(m){return m.img?`<img src="${m.img}" alt="${m.name}" loading="lazy" onerror="this.replaceWith(document.createTextNode('${m.emoji}'))">`:m.emoji}
-const DATA={"days": [{"day": "월", "menus": [{"name": "무굴국+잡곡밥", "ing": ["굴", "무", "대파"], "how": "멸치다시마 육수에 무를 끓이고 굴은 마지막에 넣어 85℃ 이상 1분 이상 가열", "warn": "소금·국간장 최소화, 굴 완전 가열", "emoji": "🦪", "level": "중간 이하", "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%AC%B4%EA%B5%B4%EA%B5%AD%20%EC%A0%80%EC%97%BC"}, {"name": "두부 표고 조림", "ing": ["두부", "표고", "양파"], "how": "두부를 부쳐 표고·양파와 저염간장 소량 육수에 조림", "warn": "조림장 적게, 두부는 단백질원", "emoji": "🥘", "level": "중간 이하", "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%EC%A1%B0%EB%A6%BC%20%EC%A0%80%EC%97%BC"}, {"name": "닭안심 브로콜리 볶음", "ing": ["닭안심", "브로콜리", "마늘"], "how": "닭안심 삶아 찢고 브로콜리와 올리브유에 볶기", "warn": "껍질 제거(포화지방↓), 간은 후추·마늘 위주", "emoji": "🍗", "level": "중간 이하", "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EC%95%88%EC%8B%AC%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC%20%EB%B3%B6%EC%9D%8C"}]}, {"day": "화", "menus": [{"name": "고등어 무조림(저염)", "ing": ["고등어", "무", "양파"], "how": "무를 먼저 조린 뒤 고등어를 얹어 양념 절반으로 조림", "warn": "양념 줄이고 멸치육수로 보완, 국물은 남기기", "emoji": "🐟", "level": "중간 이하", "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B3%A0%EB%93%B1%EC%96%B4%20%EB%AC%B4%EC%A1%B0%EB%A6%BC"}, {"name": "시금치 달걀볶음", "ing": ["시금치", "달걀", "양파"], "how": "시금치 데쳐 물기 짜고 달걀과 함께 볶기", "warn": "소금 대신 참깨·들기름 소량", "emoji": "🥚", "level": "중간 이하", "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%8B%9C%EA%B8%88%EC%B9%98%20%EB%8B%AC%EA%B1%80%EB%B3%B6%EC%9D%8C"}, {"name": "소고기 무 맑은국", "ing": ["소고기 우둔", "무", "대파"], "how": "핏물 뺀 우둔과 무를 끓여 국간장 소량으로 마무리", "warn": "국물 섭취량 줄이고 건더기 위주", "emoji": "🥩", "level": "중간 이하", "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%AC%B4%EA%B5%AD"}]}, {"day": "수", "menus": [{"name": "대구(생태) 맑은탕", "ing": ["대구", "무", "미나리", "두부"], "how": "무 육수에 생선 넣고 맑게 끓여 미나리 올리기", "warn": "국물 절반만, 고춧가루·젓갈 줄이기", "emoji": "🐟", "level": "중간 이하", "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8C%80%EA%B5%AC%ED%83%95%20%EB%A7%91%EC%9D%80"}, {"name": "콩비지찌개", "ing": ["콩비지", "배추", "표고"], "how": "멸치육수에 비지와 배추를 넣고 약불로 끓이기", "warn": "저염 새우젓·된장 소량", "emoji": "🥘", "level": "중간 이하", "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%BD%A9%EB%B9%84%EC%A7%80%EC%B0%8C%EA%B0%9C"}, {"name": "돼지안심 수육+배추쌈", "ing": ["돼지안심", "배추", "쌈장(저염)"], "how": "안심을 삶아 얇게 썰고 데친 배추에 싸기", "warn": "쌈장 대신 양파·마늘 소스, 지방 적은 부위", "emoji": "🍖", "level": "중간 이하", "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8F%BC%EC%A7%80%EC%95%88%EC%8B%AC%20%EC%88%98%EC%9C%A1"}]}, {"day": "목", "menus": [{"name": "삼치구이+무생채", "ing": ["삼치", "무"], "how": "소금 없이 삼치를 굽고 무생채는 식초·참깨로 무침", "warn": "생채는 설탕 대신 사과즙 소량", "emoji": "🐟", "level": "중간 이하", "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%82%BC%EC%B9%98%EA%B5%AC%EC%9D%B4"}, {"name": "두부 부침+브로콜리 무침", "ing": ["두부", "브로콜리", "들기름"], "how": "두부를 들기름에 부치고 브로콜리는 데쳐 참깨 무침", "warn": "기름 적게", "emoji": "🥘", "level": "중간 이하", "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%EB%B6%80%EC%B9%A8%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC"}, {"name": "닭무조림", "ing": ["닭가슴살", "무", "당근"], "how": "닭과 무를 육수에 약불로 조려 간장 소량", "warn": "양념 절반, 국물 남기기", "emoji": "🍗", "level": "중간 이하", "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%20%EB%AC%B4%20%EC%A1%B0%EB%A6%BC"}]}, {"day": "금", "menus": [{"name": "가자미구이+시금치나물", "ing": ["가자미", "시금치"], "how": "가자미를 오븐/팬에 굽고 시금치는 데쳐 무침", "warn": "나물 양념 최소", "emoji": "🐟", "level": "중간 이하", "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%B0%80%EC%9E%90%EB%AF%B8%EA%B5%AC%EC%9D%B4"}, {"name": "달걀 채소찜", "ing": ["달걀", "당근", "애호박", "새송이"], "how": "달걀물에 다진 채소를 넣고 중탕으로 찌기", "warn": "소금 대신 육수로 희석", "emoji": "🥚", "level": "중간 이하", "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AC%EA%B1%80%EC%B0%9C%20%EC%B1%84%EC%86%8C"}, {"name": "소고기 우엉 채소 볶음", "ing": ["소고기 우둔", "우엉", "파프리카"], "how": "우엉을 먼저 볶은 뒤 소고기와 채소 추가", "warn": "우엉 당질 있으니 양 조절", "emoji": "🥩", "level": "중간 이하", "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EC%9A%B0%EC%97%89%20%EB%B3%B6%EC%9D%8C"}]}, {"day": "토", "menus": [{"name": "꼬막 채소 무침", "ing": ["꼬막", "오이", "양파"], "how": "삶은 꼬막을 식초·고춧가루 약간으로 무침", "warn": "꼬막은 충분히 가열, 양념장 소량", "emoji": "🐚", "level": "중간 이하", "url": "https://www.10000recipe.com/recipe/list.html?q=%EA%BC%AC%EB%A7%89%EB%AC%B4%EC%B9%A8"}, {"name": "두부 배추 된장국", "ing": ["두부", "배추", "저염된장"], "how": "멸치육수에 배추를 익히고 저염된장 풀어 두부 넣기", "warn": "국물 양 줄이기", "emoji": "🥘", "level": "중간 이하", "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%B0%B0%EC%B6%94%EB%90%9C%EC%9E%A5%EA%B5%AD%20%EC%A0%80%EC%97%BC"}, {"name": "닭곰탕(무 듬뿍)", "ing": ["닭", "무", "대파"], "how": "껍질 벗긴 닭과 무를 푹 끓여 기름 걷어내기", "warn": "기름 걷기, 소금 별도 간 금지", "emoji": "🍗", "level": "중간 이하", "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%8B%AD%EA%B3%B0%ED%83%95%20%EA%B8%B0%EB%A6%84%20%EC%A0%9C%EA%B1%B0"}]}, {"day": "일", "menus": [{"name": "방어 무 지리", "ing": ["방어(또는 흰살생선)", "무", "쑥갓"], "how": "무 육수에 생선 넣어 맑게 끓이고 쑥갓 올리기", "warn": "방어는 지방 많아 흰살생선 대체 가능", "emoji": "🐟", "level": "중간 이하", "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%83%9D%EC%84%A0%EC%A7%80%EB%A6%AC"}, {"name": "브로콜리 두부 샐러드", "ing": ["두부", "브로콜리", "달걀"], "how": "데친 브로콜리와 으깬 두부, 삶은 달걀을 올리브유·레몬즙에 버무리기", "warn": "드레싱 소금 없이", "emoji": "🥘", "level": "중간 이하", "url": "https://www.10000recipe.com/recipe/list.html?q=%EB%91%90%EB%B6%80%20%EB%B8%8C%EB%A1%9C%EC%BD%9C%EB%A6%AC%20%EC%83%90%EB%9F%AC%EB%93%9C"}, {"name": "소고기 배추 전골(저염)", "ing": ["소고기 우둔", "배추", "버섯"], "how": "채소를 깔고 육수 자작하게 부어 끓이기", "warn": "국물은 거의 마시지 않기", "emoji": "🥩", "level": "중간 이하", "url": "https://www.10000recipe.com/recipe/list.html?q=%EC%86%8C%EA%B3%A0%EA%B8%B0%20%EB%B0%B0%EC%B6%94%20%EC%A0%84%EA%B3%A8"}]}], "prices": {"무": {"unit": "1개", "won": 1887, "src": "무/전체/상품"}, "배추": {"unit": "1포기", "won": 3246, "src": "배추/전체/상품"}, "양파": {"unit": "1kg", "won": 2423, "src": "양파/전체/상품"}, "대파": {"unit": "1kg", "won": 3383, "src": "파/대파/상품"}, "브로콜리": {"unit": "1개", "won": 2025, "src": "브로콜리(국산)/상품"}, "당근": {"unit": "1kg", "won": 4556, "src": "당근/무세척(국산)/상품"}, "시금치": {"unit": "100g", "won": 1137, "src": "시금치/상품"}, "고등어": {"unit": "1마리", "won": 4736, "src": "고등어/국산(냉장)/大"}, "굴": {"unit": "1kg", "won": 21068, "src": "굴/국산(냉장)"}, "꼬막": {"unit": "1kg", "won": 8373, "src": "꼬막/국산(새꼬막)"}, "마늘": {"unit": "1kg", "won": 10741, "src": "깐마늘(국산)/상품"}, "미나리": {"unit": "100g", "won": 1898, "src": "미나리/상품"}, "삼치": {"unit": "1마리", "won": 7766, "src": "삼치/국산(냉장)/大"}, "새송이": {"unit": "100g", "won": 522, "src": "새송이버섯/상품"}, "애호박": {"unit": "1개", "won": 2823, "src": "호박/애호박/상품"}, "오이": {"unit": "10개", "won": 24327, "src": "오이/가시계통/상품"}, "파프리카": {"unit": "1개", "won": 1553, "src": "파프리카/상품"}}, "emoji": {"무": "🥬", "배추": "🥬", "양파": "🧅", "대파": "🌱", "브로콜리": "🥦", "당근": "🥕", "시금치": "🥬", "고등어": "🐟", "굴": "🦪", "꼬막": "🐚", "마늘": "🧄", "미나리": "🌿", "삼치": "🐟", "새송이": "🍄", "애호박": "🥒", "오이": "🥒", "파프리카": "🫑", "두부": "🧈", "달걀": "🥚", "표고": "🍄", "버섯": "🍄", "가자미": "🐟", "대구": "🐟", "방어(또는 흰살생선)": "🐟", "닭": "🍗", "닭가슴살": "🍗", "닭안심": "🍗", "소고기 우둔": "🥩", "돼지안심": "🥩", "우엉": "🥕", "들기름": "🫒", "쑥갓": "🌿", "콩비지": "🫘", "저염된장": "🥫", "쌈장(저염)": "🥫"}, "priceDate": "2026-12-18", "noPrice": ["가자미", "달걀", "닭", "닭가슴살", "닭안심", "대구", "돼지안심", "두부", "들기름", "방어(또는 흰살생선)", "버섯", "소고기 우둔", "쌈장(저염)", "쑥갓", "우엉", "저염된장", "콩비지", "표고"]};
+const DATA={"days": [], "prices": {"무": {"unit": "1개", "won": 1887, "src": "무/전체/상품"}, "배추": {"unit": "1포기", "won": 3246, "src": "배추/전체/상품"}, "양파": {"unit": "1kg", "won": 2423, "src": "양파/전체/상품"}, "대파": {"unit": "1kg", "won": 3383, "src": "파/대파/상품"}, "브로콜리": {"unit": "1개", "won": 2025, "src": "브로콜리(국산)/상품"}, "당근": {"unit": "1kg", "won": 4556, "src": "당근/무세척(국산)/상품"}, "시금치": {"unit": "100g", "won": 1137, "src": "시금치/상품"}, "고등어": {"unit": "1마리", "won": 4736, "src": "고등어/국산(냉장)/大"}, "굴": {"unit": "1kg", "won": 21068, "src": "굴/국산(냉장)"}, "꼬막": {"unit": "1kg", "won": 8373, "src": "꼬막/국산(새꼬막)"}, "마늘": {"unit": "1kg", "won": 10741, "src": "깐마늘(국산)/상품"}, "미나리": {"unit": "100g", "won": 1898, "src": "미나리/상품"}, "삼치": {"unit": "1마리", "won": 7766, "src": "삼치/국산(냉장)/大"}, "새송이": {"unit": "100g", "won": 522, "src": "새송이버섯/상품"}, "애호박": {"unit": "1개", "won": 2823, "src": "호박/애호박/상품"}, "오이": {"unit": "10개", "won": 24327, "src": "오이/가시계통/상품"}, "파프리카": {"unit": "1개", "won": 1553, "src": "파프리카/상품"}}, "emoji": {"무": "🥬", "배추": "🥬", "양파": "🧅", "대파": "🌱", "브로콜리": "🥦", "당근": "🥕", "시금치": "🥬", "고등어": "🐟", "굴": "🦪", "꼬막": "🐚", "마늘": "🧄", "미나리": "🌿", "삼치": "🐟", "새송이": "🍄", "애호박": "🥒", "오이": "🥒", "파프리카": "🫑", "두부": "🧈", "달걀": "🥚", "표고": "🍄", "버섯": "🍄", "가자미": "🐟", "대구": "🐟", "방어(또는 흰살생선)": "🐟", "닭": "🍗", "닭가슴살": "🍗", "닭안심": "🍗", "소고기 우둔": "🥩", "돼지안심": "🥩", "우엉": "🥕", "들기름": "🫒", "쑥갓": "🌿", "콩비지": "🫘", "저염된장": "🥫", "쌈장(저염)": "🥫"}, "priceDate": "2026-12-18", "noPrice": ["가자미", "달걀", "닭", "닭가슴살", "닭안심", "대구", "돼지안심", "두부", "들기름", "방어(또는 흰살생선)", "버섯", "소고기 우둔", "쌈장(저염)", "쑥갓", "우엉", "저염된장", "콩비지", "표고"], "fetched": "2026-12-21"};
 const DOW=['일','월','화','수','목','금','토'];
 const LS={get(k,d){try{const v=localStorage.getItem('mp_'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('mp_'+k,JSON.stringify(v))}catch(e){}}};
-DATA.seasons={'겨울':{days:DATA.days}};DATA.season='겨울';
+DATA.seasons={};DATA.season='겨울';
+let loadFail=false;
 const SI={'겨울':'❄','봄':'🌸','여름':'☀','가을':'🍂'};
 function seasonOf(d){const m=d.getMonth()+1;const base=[12,1,2].includes(m)?'겨울':[3,4,5].includes(m)?'봄':[6,7,8].includes(m)?'여름':'가을';
  const order={'여름':['여름','봄'],'가을':['가을','겨울'],'봄':['봄'],'겨울':['겨울']}[base];return order.find(s=>DATA.seasons[s])||'겨울'}
@@ -101,7 +107,7 @@ let prices=LS.get('prices',{}); // user typed price overrides {ingredient:number
 const fmt=n=>n.toLocaleString('ko-KR');
 function menusFor(d){return DATA.days[(d.getDay()+6)%7].menus}   // DATA.days: 월..일
 function weekStart(off){const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()-((d.getDay()+6)%7)+off*7);return d}
-function price(ing){const p=DATA.prices[ing];const u=prices[ing];if(u!=null)return{unit:(p&&p.unit)||'1개',won:u,src:'직접 입력'};return p?{unit:p.unit,won:p.won,src:p.src}:null}
+function price(ing){const p=DATA.prices[ing];const u=prices[ing];if(u!=null)return typeof u==='object'?{unit:u.unit,won:u.won,src:'직접 입력'}:{unit:(p&&p.unit)||'1개',won:u,src:'직접 입력'};return p?{unit:p.unit,won:p.won,src:p.src}:null}
 function moveDay(n){const d=new Date(st.date);d.setDate(d.getDate()+n);st.date=d;render();document.getElementById('body').scrollTop=0}
 // 담은 메뉴들의 레시피 분량(3인분)을 합산. 무게↔개수처럼 근거 없는 환산은 하지 않고 null.
 function menuByName(n){for(const s in DATA.seasons)for(const w of weeksOf(s))for(const d of w){const m=d.menus.find(x=>x.name===n);if(m)return m}}
@@ -118,22 +124,34 @@ function unitKg(k){const m=+String(DATA.priceDate).slice(5,7);
  if(k==='양배추')return 3.5;                  // 3.0~4.0
  if(k==='무')return m>=10?1.5:m<=4?1.8:2.25;  // 가을 1.3~1.7 / 월동 1.6~2.0 / 봄·고랭지 2.0~2.5
  return null}
-function needCost(l,p,k){if(!l||!p)return null;const u=p.unit.match(/^(\d+)\s*(kg|g|개|마리|포기)$/);if(!u)return null;const size=+u[1];
+function needCost(l,p,k){if(!l||!p)return null;const u=p.unit.match(/^(\d+)\s*(kg|g|개|마리|포기|모|대|쪽|큰술|토막)$/);if(!u)return null;const size=+u[1];
  if(u[2]==='g'||u[2]==='kg')return l.every(x=>x.g!=null)?p.won*sumBy(l,'g')/(size*(u[2]==='kg'?1000:1)):null;
   const kg=unitKg(k);if(kg&&l.every(x=>x.g!=null))return p.won*sumBy(l,'g')/(size*kg*1000);
  return l.every(x=>x.u===u[2])?p.won*sumBy(l,'n')/size:null}
-function go(tab){if(tab==='today')st.date=new Date();st.tab=tab;st.rec=null;render();document.getElementById('body').scrollTop=0}
-function open_(dayIdx,mi){st.rec={dayIdx,mi};if(st.tab==='today')addMenu(DATA.days[dayIdx].menus[mi],true);render();document.getElementById('body').scrollTop=0}
-function addMenu(m,quiet){m.ing.forEach(i=>{if(!cart[i])cart[i]={on:true,qty:1,from:[]};const f=cart[i].from=cart[i].from||[];if(!f.includes(m.name))f.push(m.name)});LS.set('cart',cart)}
+// 레시피를 열 때 방문 기록을 하나 쌓아, 휴대폰의 뒤로 가기가 목록으로 돌아오게 한다.
+function leaveRec(){st.rec=null;if(history.state&&history.state.rec)history.back()}
+function back(){leaveRec();render()}
+window.addEventListener('popstate',()=>{st.rec=null;render()});
+function go(tab){if(tab==='today')st.date=new Date();st.tab=tab;leaveRec();render();document.getElementById('body').scrollTop=0}
+function open_(dayIdx,mi){st.rec={dayIdx,mi};history.pushState({rec:true},'');render();document.getElementById('body').scrollTop=0}
+function addMenu(m){m.ing.forEach(i=>{if(!cart[i])cart[i]={on:true,qty:1,from:[]};const f=cart[i].from=cart[i].from||[];if(!f.includes(m.name))f.push(m.name)});LS.set('cart',cart)}
 function inCart(m){return m.ing.every(i=>cart[i]&&(cart[i].from||[]).includes(m.name))}
-function addCart(m){addMenu(m);st.tab='shop';st.rec=null;render()}
+function addCart(m){addMenu(m);st.tab='shop';leaveRec();render()}
+// 주간 화면: 요일마다 고른 메뉴 하나씩을 한 번에 담는다.
+const picks={};
+function weekKey(){return DATA.season+DATA.weekNo}
+function pickOf(i){const k=weekKey()+'_'+i;if(picks[k]!=null)return picks[k];const n=DATA.days[i].menus.findIndex(inCart);return n<0?0:n}
+function pick(i,mi){picks[weekKey()+'_'+i]=mi;render()}
+function addWeek(){DATA.days.map((d,i)=>d.menus[pickOf(i)]).forEach(addMenu);go('shop')}
 function removeMenu(m){m.ing.forEach(i=>{const c=cart[i];if(!c)return;c.from=(c.from||[]).filter(n=>n!==m.name);if(!c.from.length)delete cart[i]});LS.set('cart',cart);render()}
 function render(){
  const top=document.getElementById('top'),body=document.getElementById('body'),tabs=document.getElementById('tabs');
  const T=[['today','🏠','오늘'],['shop','🛒','장보기'],['week','📅','주간'],['set','⚙','설정']];
  tabs.innerHTML=T.map(t=>`<div class="${st.tab===t[0]?'on':''}" onclick="go('${t[0]}')">${t[1]}<br>${t[2]}</div>`).join('');
+ if(!Object.keys(DATA.seasons).length){top.innerHTML=`<div class="bar">🏠 저녁 식단</div>`;
+  body.innerHTML=loadFail?`<div class="empty">식단을 불러오지 못했어요.<br>인터넷 연결을 확인해 주세요.</div><div class="go" onclick="loadMenus()">다시 시도</div>`:`<div class="empty">식단을 불러오는 중…</div>`;return}
  if(st.rec){const m=DATA.days[st.rec.dayIdx].menus[st.rec.mi];
-  top.innerHTML=`<div class="bar"><span class="back" onclick="st.rec=null;render()">‹</span>${m.name}</div>`;
+  top.innerHTML=`<div class="bar"><span class="back" onclick="back()">‹</span>${m.name}</div>`;
   const links=m.ing.map(i=>{const p=price(i);return i+(p?'':'')}).join(', ');
   body.innerHTML=`<div class="th hero">${thumb(m)}</div>${m.img?'<div style="font-size:12px;color:#5d6b63;margin:4px 2px 0">※ AI로 만든 예시 이미지입니다. 실제 조리 결과와 다를 수 있습니다.</div>':''}
   <div class="tri"><div>주재료<b>${m.ing.slice(0,2).join('·')}</b></div><div>조리시간<b>${m.minutes?'약 '+m.minutes+'분':'확인 필요'}</b></div><div>난이도<b>${m.level}</b></div></div>
@@ -144,29 +162,29 @@ function render(){
   ${inCart(m)?`<div class="note" style="margin:8px 12px;text-align:center;font-weight:700">✅ 이 메뉴 재료가 장보기에 담겨 있어요</div><div class="row2"><div class="go o" onclick="go('shop')">🛒 장보기 보기</div><div class="go o" style="color:#b4561b;border-color:#b4561b" onclick='removeMenu(DATA.days[${st.rec.dayIdx}].menus[${st.rec.mi}])'>↩ 재료 빼기</div></div>`:`<div class="go o" onclick='addCart(DATA.days[${st.rec.dayIdx}].menus[${st.rec.mi}])'>🛒 장보기에 담기</div>`}`;return}
  if(st.tab==='today'){const d=st.date,di=(d.getDay()+6)%7;applySeason(d);const isToday=d.toDateString()===new Date().toDateString();
   top.innerHTML=`<div class="bar">🏠 ${isToday?'오늘의 ':''}저녁 식단<span class="r" style="font-size:16px;font-weight:700">${seasonLabel()} 식단</span></div><div class="pill"><b onclick="moveDay(-1)">‹</b>📅 ${d.getMonth()+1}월 ${d.getDate()}일 (${DOW[d.getDay()]})<b onclick="moveDay(1)">›</b></div>`+(isToday?'':`<div class="go o" style="margin:0 12px 8px;padding:7px;font-size:16px;flex:none" onclick="go('today')">↩ 오늘로 돌아가기</div>`);
-  body.innerHTML=`<div class="ask">${isToday?'오늘':'이날'} 저녁 메뉴는 이렇게 어떠세요?<br><span style="font-size:15px;font-weight:400;color:#5d6b63">3가지 중 하나를 고르세요<br>메뉴를 누르면 재료가 장보기에 자동으로 담겨요</span></div>`+
-   DATA.days[di].menus.map((m,i)=>`<div class="c" onclick="open_(${di},${i})"><div class="th">${thumb(m)}</div><div style="flex:1"><div class="t">${m.name}</div><div class="s">주재료 : ${m.ing.slice(0,2).join(', ')}</div><span class="chip">${m.level}</span><div class="w">🔸 ${m.warn}</div></div><span>›</span></div>`).join('')+
+  body.innerHTML=`<div class="ask">${isToday?'오늘':'이날'} 저녁 메뉴는 이렇게 어떠세요?<br><span style="font-size:15px;font-weight:400;color:#5d6b63">3가지 중 하나를 고르세요<br>레시피에서 「장보기에 담기」를 누르면 재료가 담겨요</span></div>`+
+   DATA.days[di].menus.map((m,i)=>`<div class="c" onclick="open_(${di},${i})"><div class="th">${thumb(m)}</div><div style="flex:1"><div class="t">${m.name}</div><div class="s">주재료 : ${m.ing.slice(0,2).join(', ')}</div>${m.minutes?`<span class="chip">⏱ 약 ${m.minutes}분</span>`:''}<div class="w">🔸 ${m.warn}</div></div><span>›</span></div>`).join('')+
    `<div class="note">밥은 잡곡밥으로 정해진 양만 드세요. 개인 질환·투약 상태에 따라 의료진·영양사와 상의하세요.</div>`;}
  else if(st.tab==='week'){const s=weekStart(st.weekOff),e=new Date(s);e.setDate(e.getDate()+6);
   const td=new Date();td.setHours(0,0,0,0);applySeason(s);
   top.innerHTML=`<div class="bar">📅 주간 식단 · ${seasonLabel()}<span class="r" onclick="st.weekOff=0;render()">오늘</span></div><div class="pill"><b onclick="st.weekOff--;render()">‹</b>${s.getMonth()+1}월 ${s.getDate()}일 ~ ${e.getMonth()+1}월 ${e.getDate()}일<b onclick="st.weekOff++;render()">›</b></div>`;
-  body.innerHTML=DATA.days.map((dd,i)=>{const d=new Date(s);d.setDate(d.getDate()+i);const t=d.getTime()===td.getTime();
-   return `<div class="wk ${t?'t':''}"><div class="d">${dd.day}<br><small>${d.getMonth()+1}/${d.getDate()}</small></div><div class="n">${dd.menus.map((m,mi)=>`<div class="wm" onclick="open_(${i},${mi})"><div class="th">${thumb(m)}</div><span>${m.name}</span><i>›</i></div>`).join('')}</div></div>`}).join('')+
+  body.innerHTML=`<div class="note">요일마다 ✓ 표시한 메뉴 하나씩을 담습니다. 동그라미를 눌러 바꿀 수 있어요.</div><div class="go" onclick="addWeek()">🛒 일주일치 담기 (7개 메뉴)</div>`+DATA.days.map((dd,i)=>{const d=new Date(s);d.setDate(d.getDate()+i);const t=d.getTime()===td.getTime();
+   return `<div class="wk ${t?'t':''}"><div class="d">${dd.day}<br><small>${d.getMonth()+1}/${d.getDate()}</small></div><div class="n">${dd.menus.map((m,mi)=>`<div class="wm" onclick="open_(${i},${mi})"><b class="pk ${pickOf(i)===mi?'on':''}" role="radio" aria-checked="${pickOf(i)===mi}" aria-label="${m.name} 고르기" onclick="event.stopPropagation();pick(${i},${mi})">${pickOf(i)===mi?'✓':''}</b><div class="th">${thumb(m)}</div><span>${m.name}</span><i>›</i></div>`).join('')}</div></div>`}).join('')+
    `<div class="note">계절은 12·3·6·9월에 바뀌고, 계절의 첫 주는 1주차입니다. 이후 1·2주차가 번갈아 나옵니다. 메뉴를 누르면 그 레시피가 열립니다.</div>`;}
  else if(st.tab==='shop'){
   top.innerHTML=`<div class="bar">🛒 장보기</div><div class="pill" style="justify-content:center;font-size:16px">가격: KAMIS 소매 전국평균 ${DATA.priceDate}</div>`;
   const keys=Object.keys(cart);
-  if(!keys.length){body.innerHTML=`<div class="empty">담긴 재료가 없어요.<br>오늘 탭에서 메뉴를 누르면<br>재료가 자동으로 담겨요.</div>`;return}
+  if(!keys.length){body.innerHTML=`<div class="empty">담긴 재료가 없어요.<br>레시피의 「장보기에 담기」나<br>주간 탭의 「일주일치 담기」를 눌러 주세요.</div>`;return}
   let total=0,miss=0,need=0,needN=0,needMiss=0;
   const rows=keys.map(k=>{const c=cart[k],p=price(k),l=needOf(k),nc=needCost(l,p,k);if(c.on){if(p)total+=p.won*c.qty;else miss++;if(nc!=null){need+=nc;needN++}else needMiss++}
    const nl=l?`<small style="color:#1f6a2c">필요 ${needText(l)}${nc!=null?` · 약 ${fmt(Math.round(nc))}원`:' · 금액 확인 필요'}</small>`:'';
-   const pr=p?`<div class="p">${fmt(p.won)}원<small>${p.unit} · ${p.src==='직접 입력'?'직접 입력':'KAMIS'}</small></div>`:`<div class="p"><input class="pin" inputmode="numeric" placeholder="가격(원)" onchange="setPrice('${k}',this.value)"><small class="need">확인 필요</small></div>`;
+   const pr=p?`<div class="p">${fmt(p.won)}원<small>${p.unit} · ${p.src==='직접 입력'?'직접 입력':'KAMIS'}</small>${p.src==='직접 입력'?`<small class="edit" onclick="delPrice('${k}')">✎ 다시 입력</small>`:''}</div>`:`<div class="p"><input id="pw_${k}" class="pin" inputmode="numeric" placeholder="가격(원)"><div class="ur"><select id="pu_${k}">${unitChoices(l).map(x=>`<option>${x}</option>`).join('')}</select><button onclick="setPrice('${k}')">저장</button></div><small class="need">확인 필요</small></div>`;
    return `<div class="sh"><div class="cb ${c.on?'k':''}" onclick="tog('${k}')">${c.on?'✓':''}</div><div class="th">${DATA.emoji[k]||'🥣'}</div><div class="n">${k}<small>${p?p.unit+' 기준':'단위 직접 확인'}</small>${nl}<div class="qty"><span onclick="qty('${k}',-1)">−</span><em>${c.qty}</em><span onclick="qty('${k}',1)">+</span></div></div>${pr}</div>`}).join('');
   body.innerHTML=rows+`<div class="sum">필요한 분량만큼의 금액 (3인분, 추정)<b>약 ${fmt(Math.round(need))}원</b>${needMiss?`<span class="need" style="font-size:14px">체크한 ${needN+needMiss}개 중 ${needN}개만 계산 · ${needMiss}개는 확인 필요</span>`:''}</div>
   <div class="sum">판매 단위로 살 때 (단가 × 수량)<b>${fmt(total)}원</b>${miss?`<span class="need" style="font-size:14px">가격 없는 ${miss}개는 합계에서 빠집니다</span>`:''}</div>
   <div class="row2"><div class="go o" onclick="clearCart()">비우기</div></div>`;}
  else{top.innerHTML=`<div class="bar">⚙ 설정·안내</div>`;
-  body.innerHTML=`<div class="note"><b>가격 자료</b><br>KAMIS 소매가격 전국 평균, ${DATA.priceDate} 기준(조회 2026-12-21). 가격이 비어 있는 재료는 '확인 필요'이며 장보기 화면에서 직접 입력하면 이 기기에 저장됩니다.</div>
+  body.innerHTML=`<div class="note"><b>가격 자료</b><br>KAMIS 소매가격 전국 평균, ${DATA.priceDate} 기준(조회 ${DATA.fetched}). 가격이 비어 있는 재료는 '확인 필요'이며 장보기 화면에서 직접 입력하면 이 기기에 저장됩니다.</div>
   <div class="note"><b>필요 분량 금액 계산 기준</b><br>무·배추·양배추는 1개(포기) 가격을 무게로 나눠 계산합니다. 적용 무게: 무 ${unitKg('무')}kg, 배추 ${unitKg('배추')}kg, 양배추 ${unitKg('양배추')}kg (<a href="${KG_URL}" target="_blank" rel="noopener">KAMIS 조사기준</a> '상' 등급 범위의 중간값). 실제 무게에 따라 달라지는 추정입니다.</div>
   <div class="note"><b>가격이 없는 재료</b><br>${allIng().filter(x=>!DATA.prices[x]).join(', ')}<br>축산물 소매가격은 축산물품질평가원에서 조회합니다.</div>
   <div class="note"><b>계절별 제철 근거</b><br>${Object.keys(DATA.seasons).map(s=>DATA.seasons[s].note?`${SI[s]} ${s}: ${DATA.seasons[s].note}`:'').filter(Boolean).join('<br><br>')}</div>
@@ -176,18 +194,24 @@ function render(){
 }
 function tog(k){cart[k].on=!cart[k].on;LS.set('cart',cart);render()}
 function qty(k,d){cart[k].qty=Math.max(1,cart[k].qty+d);LS.set('cart',cart);render()}
-function setPrice(k,v){const n=parseInt(String(v).replace(/[^0-9]/g,''),10);if(n>0){prices[k]=n;LS.set('prices',prices)}render()}
+function unitChoices(l){const c=l&&l.every(x=>x.u&&x.u===l[0].u)?'1'+l[0].u:null,g=l&&l.every(x=>x.g!=null);
+ const all=['100g','1kg','1개','1마리','1모'];if(c&&!all.includes(c))all.push(c);
+ const first=g?'100g':c||'1개';return[first,...all.filter(x=>x!==first)]}
+function setPrice(k){const n=parseInt(document.getElementById('pw_'+k).value.replace(/[^0-9]/g,''),10);if(n>0){prices[k]={won:n,unit:document.getElementById('pu_'+k).value};LS.set('prices',prices);render()}}
+function delPrice(k){delete prices[k];LS.set('prices',prices);render()}
 function clearCart(){cart={};LS.set('cart',cart);render()}
-render();
-fetch('menus.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{
- if(!j||!j.seasons)return;
- for(const s in j.seasons)DATA.seasons[s]={days:j.seasons[s].days,weeks:j.seasons[s].weeks,note:j.seasons[s].note};
- Object.assign(DATA.emoji,j.emoji||{});render();
-}).catch(()=>{});
+function loadMenus(){loadFail=false;render();
+ fetch('menus.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{
+  if(!j.seasons)return Promise.reject();
+  for(const s in j.seasons)DATA.seasons[s]={days:j.seasons[s].days,weeks:j.seasons[s].weeks,note:j.seasons[s].note};
+  Object.assign(DATA.emoji,j.emoji||{});render();
+ }).catch(()=>{loadFail=true;render()})}
+loadMenus();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 fetch('prices.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{
  if(!j||!j.items)return;
  for(const k in j.items){const v=j.items[k];DATA.prices[k]={unit:v.unit,won:v.won,src:v.src}}
- DATA.priceDate=j.priceDate;DATA.noPrice=DATA.noPrice.filter(x=>!DATA.prices[x]);render();
+ DATA.priceDate=j.priceDate;DATA.fetched=j.fetched||DATA.fetched;DATA.noPrice=DATA.noPrice.filter(x=>!DATA.prices[x]);render();
 }).catch(()=>{});
 </script>
 </body>
