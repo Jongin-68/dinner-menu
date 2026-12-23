@@ -2,6 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#2f9a3f">
 <link rel="manifest" href="manifest.json">
@@ -101,9 +102,13 @@ function applySeason(d){
  DATA.days=W[n];DATA.season=s;DATA.weekNo=n+1;DATA.weekCnt=W.length}
 function seasonLabel(){return `${SI[DATA.season]} ${DATA.season}`+(DATA.weekCnt>1?` ${DATA.weekNo}주차`:'')}
 function allIng(){const set=new Set();for(const s in DATA.seasons)weeksOf(s).forEach(w=>w.forEach(d=>d.menus.forEach(m=>m.ing.forEach(i=>set.add(i)))));return [...set]}
+// 화면에 innerHTML·onclick으로 넣는 값은 따옴표·꺾쇠·역슬래시를 지우고 쓴다(데이터·저장값이 바뀌어도 코드로 실행되지 않게).
+const BAD=/[<>"'`\\]/g;
+function clean(v){if(typeof v==='string')return /^\s*(javascript|data|vbscript):/i.test(v)?'':v.replace(BAD,'');if(Array.isArray(v))return v.map(clean);
+ if(v&&typeof v==='object')return Object.fromEntries(Object.entries(v).map(([k,x])=>[clean(k),clean(x)]));return v}
 let st={tab:'today',weekOff:0,rec:null,date:new Date()};
-let cart=LS.get('cart',{});     // {ingredient:{on:bool,qty:number}}
-let prices=LS.get('prices',{}); // user typed price overrides {ingredient:number}
+let cart=clean(LS.get('cart',{}));     // {ingredient:{on:bool,qty:number}}
+let prices=clean(LS.get('prices',{})); // user typed price overrides {ingredient:number}
 const fmt=n=>n.toLocaleString('ko-KR');
 function menusFor(d){return DATA.days[(d.getDay()+6)%7].menus}   // DATA.days: 월..일
 function weekStart(off){const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()-((d.getDay()+6)%7)+off*7);return d}
@@ -205,6 +210,7 @@ function clearCart(){cart={};LS.set('cart',cart);render()}
 function loadMenus(){loadFail=false;render();
  fetch('menus.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{
   if(!j.seasons)return Promise.reject();
+  j=clean(j);
   for(const s in j.seasons)DATA.seasons[s]={days:j.seasons[s].days,weeks:j.seasons[s].weeks,note:j.seasons[s].note};
   Object.assign(DATA.emoji,j.emoji||{});render();
  }).catch(()=>{loadFail=true;render()})}
@@ -212,6 +218,7 @@ loadMenus();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 fetch('prices.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{
  if(!j||!j.items)return;
+ j=clean(j);
  for(const k in j.items){const v=j.items[k];DATA.prices[k]={unit:v.unit,won:v.won,src:v.src}}
  DATA.priceDate=j.priceDate;DATA.fetched=j.fetched||DATA.fetched;DATA.noPrice=DATA.noPrice.filter(x=>!DATA.prices[x]);render();
 }).catch(()=>{});
